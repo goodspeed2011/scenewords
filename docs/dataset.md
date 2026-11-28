@@ -39,7 +39,8 @@ All text files are UTF-8.
     "zh": "客户；委托人",
     "ko": "고객, 의뢰인",
     "ja": "顧客、依頼人",
-    "vi": "khách hàng"
+    "vi": "khách hàng",
+    "es": "cliente"
   },
   "sentence": { "text": "A designer is showing some samples to her client.", "target": "client" },
   "scene": "In a bright design studio, a designer in her forties with a short black bob and red glasses sits at a round table and shows a fan of fabric color samples to her client, a middle-aged man with a shaved head who leans forward with interest. A cup of tea sits on the table.",
@@ -65,6 +66,7 @@ All text files are UTF-8.
 | `definition.ko` | string | The same, in Korean. |
 | `definition.ja` | string | The same, in Japanese. |
 | `definition.vi` | string | The same, in Vietnamese. |
+| `definition.es` | string | The same, in neutral Latin American Spanish (since version 1.1.0). |
 | `sentence.text` | string | One sentence that describes the picture. |
 | `sentence.target` | string | The word exactly as it appears in the sentence, which can be a plural, an `-ing` form or a capitalised form (`clapping`, `Pedestrians`). It appears in the sentence exactly once. |
 | `scene` | string | The written scene that the picture was drawn from, in English. |
@@ -75,7 +77,7 @@ All text files are UTF-8.
 | `image.thumb` | string | Path of the 256 px picture. |
 | `image.width`, `image.height` | number | 768 and 768. |
 | `audio.us` | string | Path of the MP3. |
-| `practice` | string | The lesson on dictationtrainer.com that contains this sentence. The `#sentence-N` part jumps to the sentence. The Chinese, Korean and Japanese versions of the lesson are at `/zh/sets/…`, `/ko/sets/…` and `/ja/sets/…`. |
+| `practice` | string | The lesson on dictationtrainer.com that contains this sentence. The `#sentence-N` part jumps to the sentence. The Chinese, Korean, Japanese and Spanish versions of the lesson are at `/zh/sets/…`, `/ko/sets/…`, `/ja/sets/…` and `/es/sets/…`. |
 
 ## The CSV
 
@@ -83,7 +85,7 @@ All text files are UTF-8.
 
 ```
 id, word, pos, ipa_us, ipa_source, definition_en, definition_zh, definition_ko, definition_ja, definition_vi,
-sentence, sentence_target, scene, topic, tsl_headword, tsl_rank, image, thumb, audio_us, practice
+definition_es, sentence, sentence_target, scene, topic, tsl_headword, tsl_rank, image, thumb, audio_us, practice
 ```
 
 ## Topics
@@ -104,7 +106,7 @@ sentence, sentence_target, scene, topic, tsl_headword, tsl_rank, image, thumb, a
 | `health` | Health and medical care | 30 |
 | `leisure` | Leisure, sports and culture | 60 |
 
-Each topic has `id`, `name` (in `en`, `zh`, `ko`, `ja` and `vi`), `count`, and `cover`: the `id` of the entry whose picture stands for the topic.
+Each topic has `id`, `name` (in `en`, `zh`, `ko`, `ja`, `vi` and `es`), `count`, and `cover`: the `id` of the entry whose picture stands for the topic.
 
 ## Pictures and audio
 

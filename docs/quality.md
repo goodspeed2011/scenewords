@@ -10,6 +10,7 @@ How each part was made is in [pipeline.md](pipeline.md). This page says how far 
 | English definitions | Scripts, from the second batch on: no other word from the list | 8 earlier definitions still use one |
 | Pictures | Claude reviewed every picture; the maintainer confirmed the review of 235 | 74 drawn pictures were rejected; 63 words were drawn again |
 | Chinese, Korean, Japanese and Vietnamese definitions | Scripts, for format and punctuation only | Not reviewed by native speakers |
+| Spanish definitions (since 1.1.0) | A second AI review against each sentence; scripts for format, punctuation and Spain-only words | Not reviewed by native speakers |
 | IPA | 527 from the CMU Pronouncing Dictionary, 73 written by Claude | The 73 were not checked against a second source |
 | Audio | Speech recognition on every file, with no hint of the expected word | 578 recognised exactly; the other 22 are homophones |
 | The package | Scripts: allowed files only, a scan for keys and private data, a hash for every file | Run before every release |
@@ -20,7 +21,7 @@ How each part was made is in [pipeline.md](pipeline.md). This page says how far 
 
 **The sentences describe pictures.** About three in four use the present continuous (*A woman is pulling her luggage …*). They show the word in a scene, not the full range of how it is used.
 
-**Definitions in four languages.** They were written by an AI as short glosses and have not been reviewed by native speakers. Some may be stiff, too narrow or slightly off. Corrections are welcome.
+**Definitions in five languages.** They were written by an AI as short glosses and have not been reviewed by native speakers. Some may be stiff, too narrow or slightly off. The Spanish ones aim at neutral Latin American Spanish, so a word may differ from the one used in your country. Corrections are welcome.
 
 **Pictures.** The pictures are AI-generated. Each was checked for text, logos, symbols and anatomy, but small differences from the scene were accepted when they did not change the meaning: an egg box with ten cups for a dozen eggs, a glove held in the other hand, an object in the background that the scene did not ask for. Very faint marks that do not read as anything were accepted too. If you find a hidden letter, a logo or an extra finger, please report it.
 
@@ -34,6 +35,6 @@ How each part was made is in [pipeline.md](pipeline.md). This page says how far 
 
 ## Reporting a problem
 
-Open an issue at https://github.com/goodspeed2011/scenewords/issues with the entry's `id` (for example `client_noun_01`) and what is wrong. For a picture, say where the problem is, such as "on the man's left sleeve". Corrections from native speakers of Chinese, Korean, Japanese or Vietnamese are especially welcome.
+Open an issue at https://github.com/goodspeed2011/scenewords/issues with the entry's `id` (for example `client_noun_01`) and what is wrong. For a picture, say where the problem is, such as "on the man's left sleeve". Corrections from native speakers of Chinese, Korean, Japanese, Vietnamese or Spanish are especially welcome.
 
 An `id` never changes. When a picture or a recording is replaced, the file keeps its name and the release notes say what changed.

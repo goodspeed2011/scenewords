@@ -1,4 +1,4 @@
-[English](README.md) · [中文](README.zh.md) · **한국어** · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
+[English](README.md) · [中文](README.zh.md) · **한국어** · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
 
 <p>
 <a href="https://scenewords.dictationtrainer.com/?lang=ko#dive_verb_01"><img src="media/thumb/dive_verb_01.webp" width="128" alt=""></a>
@@ -21,7 +21,7 @@
 
 단어 목록: TOEIC® Service List 1.2. Dictation Trainer가 만들었습니다.
 
-단어 **600**개 · 그림 **600**장 · 예문 **600**개 · 모든 단어의 미국식 발음 · 뜻풀이: 中文 · 한국어 · 日本語 · Tiếng Việt · CC BY-SA 4.0
+단어 **600**개 · 그림 **600**장 · 예문 **600**개 · 모든 단어의 미국식 발음 · 뜻풀이: 中文 · 한국어 · 日本語 · Tiếng Việt · Español · CC BY-SA 4.0
 
 [그림 둘러보기](https://scenewords.dictationtrainer.com/?lang=ko) · [내려받기](https://github.com/goodspeed2011/scenewords/archive/refs/heads/main.zip) · [Hugging Face](https://huggingface.co/datasets/goodspeed2011/scenewords) · [Anki 덱](https://github.com/goodspeed2011/scenewords/releases/latest) → **[dictationtrainer.com에서 받아쓰기 연습하기](https://dictationtrainer.com/ko/series/picture-words-600?utm_source=scenewords&utm_medium=readme&utm_campaign=open-source)**
 
@@ -45,7 +45,7 @@
 
 - 그림(768 px WebP와 256 px 섬네일)
 - 단어, 품사, 미국식 발음 기호, 영어 뜻풀이, 주제
-- 중국어·한국어·일본어·베트남어 뜻풀이
+- 중국어·한국어·일본어·베트남어·스페인어 뜻풀이
 - 각 그림의 예문
 - 모든 단어의 미국식 발음
 - 각 그림의 바탕이 된 장면 설명
@@ -70,7 +70,7 @@
 ```
 data/words.json          항목 600개, 모든 필드
 data/words.csv           같은 데이터, 단어마다 한 행
-data/topics.json         주제 11개, 5개 언어로 된 이름
+data/topics.json         주제 11개, 6개 언어로 된 이름
 media/img/               768 px WebP, 단어마다 하나
 media/thumb/             256 px WebP
 media/audio/word-us/     MP3, 단어마다 하나

@@ -12,6 +12,7 @@ Scenewords was made by one maintainer working with AI tools. This page says whic
 | Audio | MiniMax speech-2.8-turbo, through fal |
 | Checking the audio | whisper.cpp (large-v3-turbo), run locally |
 | Chinese, Korean, Japanese and Vietnamese definitions | Claude |
+| Spanish definitions (since 1.1.0) | Claude; reviewed by a separate Claude pass |
 | Packaging | Scripts |
 
 ## 1. Choosing the words
@@ -74,6 +75,8 @@ The approved pictures were resized to 768 px (WebP, quality 82) and 256 px (WebP
 
 Claude wrote the Chinese, Korean, Japanese and Vietnamese definitions as short learner glosses of the pictured sense, not as translations of the English definition. Scripts checked their format and punctuation. They have not been reviewed by native speakers.
 
+The Spanish definitions were added in version 1.1.0, in neutral Latin American Spanish (*computadora*, *celular*, *departamento*), for learners across Latin America. Claude wrote them the same way. A separate Claude review then read each one against its English sentence and picture description, and scripts checked their format, punctuation and Spain-only words. They have not been reviewed by native speakers either.
+
 ## 6. Packaging
 
-The repository is built by a script from a list of allowed files; any other file is refused. Before each build is accepted, the script scans every text file for keys, private paths, e-mail addresses and internal names, and checks that every entry has its four definitions, its IPA and its audio. `PUBLIC_MANIFEST.json` records the size and SHA-256 of every file, and `scripts/validate.mjs` checks a copy against it.
+The repository is built by a script from a list of allowed files; any other file is refused. Before each build is accepted, the script scans every text file for keys, private paths, e-mail addresses and internal names, and checks that every entry has its five definitions besides the English one, its IPA and its audio. `PUBLIC_MANIFEST.json` records the size and SHA-256 of every file, and `scripts/validate.mjs` checks a copy against it.

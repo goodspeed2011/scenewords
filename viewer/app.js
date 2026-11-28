@@ -2,11 +2,11 @@
 (() => {
   'use strict';
 
-  const LANGS = ['en', 'zh', 'ko', 'ja', 'vi'];
-  const LANG_NAMES = { en: 'English', zh: '中文', ko: '한국어', ja: '日本語', vi: 'Tiếng Việt' };
-  // dictationtrainer.com has Chinese, Korean and Japanese pages under a prefix; English is unprefixed.
+  const LANGS = ['en', 'zh', 'ko', 'ja', 'vi', 'es'];
+  const LANG_NAMES = { en: 'English', zh: '中文', ko: '한국어', ja: '日本語', vi: 'Tiếng Việt', es: 'Español' };
+  // dictationtrainer.com has Chinese, Korean, Japanese and Spanish pages under a prefix; English is unprefixed.
   // It has no Vietnamese pages, so Vietnamese readers go to the English ones.
-  const SITE_PREFIX = { zh: '/zh', ko: '/ko', ja: '/ja' };
+  const SITE_PREFIX = { zh: '/zh', ko: '/ko', ja: '/ja', es: '/es' };
   const SERIES_URL = 'https://dictationtrainer.com/series/picture-words-600';
   // filled in by scripts/build_public.py once the repository exists; until then the link stays hidden
   const REPO_URL = /^https:/.test('https://github.com/goodspeed2011/scenewords') ? 'https://github.com/goodspeed2011/scenewords' : null;
@@ -20,7 +20,7 @@
       cta: 'Practice dictation on dictationtrainer.com',
       data: 'Download the data',
       search: 'Search 600 words',
-      count: (n) => `${n} words`,
+      count: (n) => (n === 1 ? '1 word' : `${n} words`),
       empty: (q) => `No word matches “${q}”. Try fewer letters.`,
       play: 'Hear the word',
       prompt: 'Which word does this picture show?',
@@ -112,6 +112,26 @@
       license: 'Tranh, dữ liệu từ, câu ví dụ và phát âm: CC BY-SA 4.0, trong phạm vi quyền mà chúng tôi có (tranh và phát âm do AI tạo). Mã nguồn: MIT.',
       credits: 'Danh sách từ: TOEIC® Service List 1.2 của Charles Browne và Brent Culligan, CC BY-SA 4.0. Phiên âm Mỹ: CMU Pronouncing Dictionary.',
       ets: 'TOEIC là nhãn hiệu đã đăng ký của ETS. Dự án này không được ETS xác nhận hay phê duyệt.',
+    },
+    es: {
+      title: 'Scenewords: 600 palabras en inglés, una imagen por palabra',
+      lede: '600 palabras en inglés para el trabajo y la vida diaria. Cada una tiene su propia imagen y una oración que describe lo que se ve en ella.',
+      source: 'Palabras de la TOEIC® Service List 1.2. Creado por Dictation Trainer.',
+      cta: 'Practica el dictado en dictationtrainer.com',
+      data: 'Descarga los datos',
+      search: 'Buscar entre las 600 palabras',
+      count: (n) => (n === 1 ? '1 palabra' : `${n} palabras`),
+      empty: (q) => `Ninguna palabra coincide con “${q}”. Prueba con menos letras.`,
+      play: 'Escuchar la palabra',
+      prompt: '¿Qué palabra muestra esta imagen?',
+      turnBack: 'Ver la palabra', turnFront: 'Ver la imagen', card: 'Tarjeta de vocabulario',
+      dictate: 'Haz este dictado en dictationtrainer.com',
+      prev: 'Palabra anterior', next: 'Palabra siguiente', close: 'Cerrar', topics: 'Temas', language: 'Idioma',
+      toLight: 'Cambiar al modo claro', toDark: 'Cambiar al modo oscuro',
+      pos: { noun: 'sustantivo', verb: 'verbo', adjective: 'adjetivo', adverb: 'adverbio' },
+      license: 'Imágenes, datos de las palabras, oraciones y audio: CC BY-SA 4.0, en la medida en que tengamos derechos sobre ellos (las imágenes y el audio se generaron con IA). Código: MIT.',
+      credits: 'Lista de palabras: TOEIC® Service List 1.2, de Charles Browne y Brent Culligan, CC BY-SA 4.0. Transcripción fonética estadounidense tomada del CMU Pronouncing Dictionary.',
+      ets: 'TOEIC es una marca registrada de ETS. Este proyecto no está avalado ni aprobado por ETS.',
     },
   };
 

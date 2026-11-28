@@ -11,7 +11,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
 const words = read('data/words.json');
 const topics = read('data/topics.json');
-const LANGS = ['en', 'zh', 'ko', 'ja', 'vi'];
+const LANGS = ['en', 'zh', 'ko', 'ja', 'vi', 'es'];
 const POS = new Set(['noun', 'verb', 'adjective', 'adverb']);
 const topicIds = new Set(topics.map((t) => t.id));
 const errors = [];

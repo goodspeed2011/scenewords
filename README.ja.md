@@ -1,4 +1,4 @@
-[English](README.md) · [中文](README.zh.md) · [한국어](README.ko.md) · **日本語** · [Tiếng Việt](README.vi.md)
+[English](README.md) · [中文](README.zh.md) · [한국어](README.ko.md) · **日本語** · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
 
 <p>
 <a href="https://scenewords.dictationtrainer.com/?lang=ja#dive_verb_01"><img src="media/thumb/dive_verb_01.webp" width="128" alt=""></a>
@@ -21,7 +21,7 @@
 
 単語リスト：TOEIC® Service List 1.2。Dictation Trainer が制作。
 
-**600** 語 · イラスト **600** 枚 · 例文 **600** 文 · 全単語の米国式発音音声 · 意味（中文 · 한국어 · 日本語 · Tiếng Việt） · CC BY-SA 4.0
+**600** 語 · イラスト **600** 枚 · 例文 **600** 文 · 全単語の米国式発音音声 · 意味（中文 · 한국어 · 日本語 · Tiếng Việt · Español） · CC BY-SA 4.0
 
 [絵の一覧](https://scenewords.dictationtrainer.com/?lang=ja) · [ダウンロード](https://github.com/goodspeed2011/scenewords/archive/refs/heads/main.zip) · [Hugging Face](https://huggingface.co/datasets/goodspeed2011/scenewords) · [Anki デッキ](https://github.com/goodspeed2011/scenewords/releases/latest) → **[dictationtrainer.com で書き取り練習](https://dictationtrainer.com/ja/series/picture-words-600?utm_source=scenewords&utm_medium=readme&utm_campaign=open-source)**
 
@@ -45,7 +45,7 @@
 
 - イラスト（768 px の WebP と 256 px のサムネイル）
 - 単語、品詞、米国式発音記号、英語での意味、トピック
-- 中国語・韓国語・日本語・ベトナム語の意味
+- 中国語・韓国語・日本語・ベトナム語・スペイン語の意味
 - 各イラストの例文
 - 全単語の米国式発音音声
 - 各イラストのもとになった場面の説明
@@ -70,7 +70,7 @@
 ```
 data/words.json          600 件、全フィールド
 data/words.csv           同じ内容を 1 語 1 行で
-data/topics.json         11 トピックと、その 5 言語の名前
+data/topics.json         11 トピックと、その 6 言語の名前
 media/img/               768 px の WebP、1 語 1 枚
 media/thumb/             256 px の WebP
 media/audio/word-us/     MP3、1 語 1 ファイル

@@ -6,7 +6,7 @@ The code in this repository (`index.html`, `viewer/` apart from the fonts, and `
 
 | Path | What it holds |
 | --- | --- |
-| `data/words.json`, `data/words.csv` | The 600 entries: word, part of speech, US IPA, definitions in English, Chinese, Korean, Japanese and Vietnamese, example sentence, scene description, topic, rank in the word list |
+| `data/words.json`, `data/words.csv` | The 600 entries: word, part of speech, US IPA, definitions in English, Chinese, Korean, Japanese, Vietnamese and Spanish, example sentence, scene description, topic, rank in the word list |
 | `data/topics.json` | The 11 topics and their names |
 | `media/img/`, `media/thumb/` | The illustrations |
 | `media/audio/word-us/` | The pronunciation of each word |

@@ -12,7 +12,8 @@
       "zh": "客户；委托人",
       "ko": "고객, 의뢰인",
       "ja": "顧客、依頼人",
-      "vi": "khách hàng"
+      "vi": "khách hàng",
+      "es": "cliente"
     },
     "sentence": {
       "text": "A designer is showing some samples to her client.",
@@ -48,7 +49,8 @@
       "zh": "电子书",
       "ko": "전자책",
       "ja": "電子書籍",
-      "vi": "sách điện tử"
+      "vi": "sách điện tử",
+      "es": "libro electrónico"
     },
     "sentence": {
       "text": "She is reading an e-book in bed before going to sleep.",
@@ -84,7 +86,8 @@
       "zh": "备忘录；便条",
       "ko": "메모, 회람",
       "ja": "メモ、連絡票",
-      "vi": "bản ghi nhớ"
+      "vi": "bản ghi nhớ",
+      "es": "memorándum, nota"
     },
     "sentence": {
       "text": "A manager is leaving a short memo on each desk.",
@@ -120,7 +123,8 @@
       "zh": "传真",
       "ko": "팩스",
       "ja": "ファックス",
-      "vi": "bản fax"
+      "vi": "bản fax",
+      "es": "fax"
     },
     "sentence": {
       "text": "An assistant is sending a fax to another office.",
@@ -156,7 +160,8 @@
       "zh": "……点钟",
       "ko": "~시 (정각)",
       "ja": "〜時（ちょうど）",
-      "vi": "… giờ (đúng)"
+      "vi": "… giờ (đúng)",
+      "es": "en punto"
     },
     "sentence": {
       "text": "The staff meeting starts at three o'clock this afternoon.",
@@ -192,7 +197,8 @@
       "zh": "截止日期；最后期限",
       "ko": "마감 기한, 마감일",
       "ja": "締め切り",
-      "vi": "hạn chót"
+      "vi": "hạn chót",
+      "es": "fecha límite, plazo"
     },
     "sentence": {
       "text": "The designer is working late to meet the deadline.",
@@ -228,7 +234,8 @@
       "zh": "随信附上；封入",
       "ko": "동봉하다",
       "ja": "同封する",
-      "vi": "gửi kèm"
+      "vi": "gửi kèm",
+      "es": "adjuntar, incluir"
     },
     "sentence": {
       "text": "She is enclosing a photo with her letter.",
@@ -264,7 +271,8 @@
       "zh": "来电者；打电话的人",
       "ko": "전화 건 사람",
       "ja": "電話をかけてきた人",
-      "vi": "người gọi điện"
+      "vi": "người gọi điện",
+      "es": "persona que llama"
     },
     "sentence": {
       "text": "A caller is waiting on the line for someone to answer.",
@@ -300,7 +308,8 @@
       "zh": "接待处；前台",
       "ko": "접수처, 안내 데스크",
       "ja": "受付",
-      "vi": "quầy lễ tân"
+      "vi": "quầy lễ tân",
+      "es": "recepción"
     },
     "sentence": {
       "text": "A visitor is waiting at the reception desk.",
@@ -336,7 +345,8 @@
       "zh": "说明书；手册",
       "ko": "설명서",
       "ja": "説明書、マニュアル",
-      "vi": "sách hướng dẫn"
+      "vi": "sách hướng dẫn",
+      "es": "manual, instructivo"
     },
     "sentence": {
       "text": "He is following the manual to set up the new printer.",
@@ -372,7 +382,8 @@
       "zh": "手机",
       "ko": "휴대폰",
       "ja": "携帯電話",
-      "vi": "điện thoại di động"
+      "vi": "điện thoại di động",
+      "es": "celular"
     },
     "sentence": {
       "text": "A woman is checking her cellphone during a walk in the park.",
@@ -408,7 +419,8 @@
       "zh": "接待员；前台人员",
       "ko": "접수 담당자",
       "ja": "受付係",
-      "vi": "nhân viên lễ tân"
+      "vi": "nhân viên lễ tân",
+      "es": "recepcionista"
     },
     "sentence": {
       "text": "The receptionist is greeting a visitor with a warm smile.",
@@ -444,7 +456,8 @@
       "zh": "柜子；文件柜",
       "ko": "캐비닛, 수납장",
       "ja": "キャビネット、戸棚",
-      "vi": "tủ"
+      "vi": "tủ",
+      "es": "archivador, gabinete"
     },
     "sentence": {
       "text": "An office worker is putting files into a metal cabinet.",
@@ -480,7 +493,8 @@
       "zh": "键盘",
       "ko": "키보드",
       "ja": "キーボード",
-      "vi": "bàn phím"
+      "vi": "bàn phím",
+      "es": "teclado"
     },
     "sentence": {
       "text": "A writer is typing quickly on her keyboard.",
@@ -516,7 +530,8 @@
       "zh": "笔记本电脑",
       "ko": "노트북 컴퓨터",
       "ja": "ノートパソコン",
-      "vi": "máy tính xách tay"
+      "vi": "máy tính xách tay",
+      "es": "computadora portátil, laptop"
     },
     "sentence": {
       "text": "A young man is working on his laptop in a coffee shop.",
@@ -552,7 +567,8 @@
       "zh": "回收利用",
       "ko": "재활용하다",
       "ja": "リサイクルする",
-      "vi": "tái chế"
+      "vi": "tái chế",
+      "es": "reciclar"
     },
     "sentence": {
       "text": "An office worker is recycling empty bottles in the break room.",
@@ -588,7 +604,8 @@
       "zh": "文件夹",
       "ko": "서류철, 폴더",
       "ja": "フォルダー、書類ばさみ",
-      "vi": "bìa hồ sơ"
+      "vi": "bìa hồ sơ",
+      "es": "carpeta"
     },
     "sentence": {
       "text": "She is putting the reports into a blue folder.",
@@ -624,7 +641,8 @@
       "zh": "复印",
       "ko": "복사하다",
       "ja": "コピーする",
-      "vi": "photo, sao chụp"
+      "vi": "photo, sao chụp",
+      "es": "fotocopiar, sacar copias"
     },
     "sentence": {
       "text": "A young worker is photocopying some pages for the meeting.",
@@ -660,7 +678,8 @@
       "zh": "日历；挂历",
       "ko": "달력",
       "ja": "カレンダー",
-      "vi": "lịch"
+      "vi": "lịch",
+      "es": "calendario"
     },
     "sentence": {
       "text": "A woman is hanging a new calendar on the office wall.",
@@ -696,7 +715,8 @@
       "zh": "复印机",
       "ko": "복사기",
       "ja": "コピー機",
-      "vi": "máy photocopy"
+      "vi": "máy photocopy",
+      "es": "fotocopiadora, copiadora"
     },
     "sentence": {
       "text": "A secretary is putting paper into the copier.",
@@ -732,7 +752,8 @@
       "zh": "工作场所",
       "ko": "직장, 일터",
       "ja": "職場",
-      "vi": "nơi làm việc"
+      "vi": "nơi làm việc",
+      "es": "lugar de trabajo"
     },
     "sentence": {
       "text": "Plants and sunlight make this workplace feel calm and pleasant.",
@@ -768,7 +789,8 @@
       "zh": "拨号；拨打",
       "ko": "(전화번호를) 누르다",
       "ja": "（電話番号を）押す、ダイヤルする",
-      "vi": "bấm số (điện thoại)"
+      "vi": "bấm số (điện thoại)",
+      "es": "marcar"
     },
     "sentence": {
       "text": "A man is dialing a number on the office phone.",
@@ -804,7 +826,8 @@
       "zh": "抽屉",
       "ko": "서랍",
       "ja": "引き出し",
-      "vi": "ngăn kéo"
+      "vi": "ngăn kéo",
+      "es": "cajón"
     },
     "sentence": {
       "text": "She is looking for a pen in her desk drawer.",
@@ -840,7 +863,8 @@
       "zh": "公告；通告",
       "ko": "공지, 게시물",
       "ja": "掲示、お知らせ",
-      "vi": "thông báo"
+      "vi": "thông báo",
+      "es": "aviso, anuncio"
     },
     "sentence": {
       "text": "A worker is pinning a bulletin to the board in the hall.",
@@ -876,7 +900,8 @@
       "zh": "加班地；在规定时间以外",
       "ko": "초과 근무로, 야근하여",
       "ja": "残業して、時間外に",
-      "vi": "làm thêm giờ"
+      "vi": "làm thêm giờ",
+      "es": "horas extra, tiempo extra"
     },
     "sentence": {
       "text": "Two engineers are working overtime to finish the project.",
@@ -912,7 +937,8 @@
       "zh": "电池",
       "ko": "배터리, 건전지",
       "ja": "電池",
-      "vi": "pin"
+      "vi": "pin",
+      "es": "pila, batería"
     },
     "sentence": {
       "text": "He is changing the battery in the TV remote.",
@@ -948,7 +974,8 @@
       "zh": "公文包",
       "ko": "서류 가방",
       "ja": "ブリーフケース、書類かばん",
-      "vi": "cặp đựng tài liệu"
+      "vi": "cặp đựng tài liệu",
+      "es": "maletín"
     },
     "sentence": {
       "text": "A man is carrying a brown leather briefcase to work.",
@@ -984,7 +1011,8 @@
       "zh": "墨盒",
       "ko": "(잉크) 카트리지",
       "ja": "インクカートリッジ",
-      "vi": "hộp mực"
+      "vi": "hộp mực",
+      "es": "cartucho"
     },
     "sentence": {
       "text": "An office worker is putting a new cartridge into the printer.",
@@ -1020,7 +1048,8 @@
       "zh": "下载",
       "ko": "다운로드하다, 내려받다",
       "ja": "ダウンロードする",
-      "vi": "tải xuống"
+      "vi": "tải xuống",
+      "es": "descargar, bajar"
     },
     "sentence": {
       "text": "She is downloading a large file before her flight.",
@@ -1056,7 +1085,8 @@
       "zh": "墨水",
       "ko": "잉크",
       "ja": "インク",
-      "vi": "mực"
+      "vi": "mực",
+      "es": "tinta"
     },
     "sentence": {
       "text": "An artist is dipping her pen into a bottle of ink.",
@@ -1092,7 +1122,8 @@
       "zh": "开发人员；开发者",
       "ko": "개발자",
       "ja": "開発者",
-      "vi": "nhà phát triển (phần mềm)"
+      "vi": "nhà phát triển (phần mềm)",
+      "es": "desarrollador/a"
     },
     "sentence": {
       "text": "A software developer is testing a new app on two screens.",
@@ -1128,7 +1159,8 @@
       "zh": "总部",
       "ko": "본사",
       "ja": "本社",
-      "vi": "trụ sở chính"
+      "vi": "trụ sở chính",
+      "es": "sede, oficinas centrales"
     },
     "sentence": {
       "text": "The company's headquarters is in a tall glass building.",
@@ -1164,7 +1196,8 @@
       "zh": "文具",
       "ko": "문구류",
       "ja": "文房具",
-      "vi": "văn phòng phẩm"
+      "vi": "văn phòng phẩm",
+      "es": "útiles de oficina, artículos de papelería"
     },
     "sentence": {
       "text": "The office stationery is arranged by color on one shelf.",
@@ -1200,7 +1233,8 @@
       "zh": "文书工作；文件",
       "ko": "서류 작업, 서류",
       "ja": "書類仕事、事務書類",
-      "vi": "giấy tờ"
+      "vi": "giấy tờ",
+      "es": "papeleo"
     },
     "sentence": {
       "text": "The new manager has a lot of paperwork on her desk.",
@@ -1236,7 +1270,8 @@
       "zh": "迁移；搬迁",
       "ko": "이전하다",
       "ja": "移転する",
-      "vi": "di dời, chuyển địa điểm"
+      "vi": "di dời, chuyển địa điểm",
+      "es": "trasladar, reubicar"
     },
     "sentence": {
       "text": "The company is relocating its office to a bigger building.",
@@ -1272,7 +1307,8 @@
       "zh": "台式电脑",
       "ko": "데스크톱 컴퓨터",
       "ja": "デスクトップパソコン",
-      "vi": "máy tính để bàn"
+      "vi": "máy tính để bàn",
+      "es": "computadora de escritorio"
     },
     "sentence": {
       "text": "An older woman is learning to use a desktop computer.",
@@ -1308,7 +1344,8 @@
       "zh": "无线的",
       "ko": "무선의",
       "ja": "ワイヤレスの、無線の",
-      "vi": "không dây"
+      "vi": "không dây",
+      "es": "inalámbrico"
     },
     "sentence": {
       "text": "He is listening to music with wireless earphones on the train.",
@@ -1344,7 +1381,8 @@
       "zh": "过时的",
       "ko": "구식의, 시대에 뒤떨어진",
       "ja": "時代遅れの、旧式の",
-      "vi": "lỗi thời"
+      "vi": "lỗi thời",
+      "es": "obsoleto, anticuado"
     },
     "sentence": {
       "text": "These outdated computers are being carried out of the office.",
@@ -1380,7 +1418,8 @@
       "zh": "胸牌；徽章",
       "ko": "명찰, 출입증",
       "ja": "名札、バッジ",
-      "vi": "thẻ đeo, phù hiệu"
+      "vi": "thẻ đeo, phù hiệu",
+      "es": "credencial"
     },
     "sentence": {
       "text": "Every visitor must wear a badge inside the factory.",
@@ -1416,7 +1455,8 @@
       "zh": "商界人士；生意人",
       "ko": "사업가",
       "ja": "ビジネスパーソン",
-      "vi": "doanh nhân"
+      "vi": "doanh nhân",
+      "es": "empresario/a, persona de negocios"
     },
     "sentence": {
       "text": "A businessperson is reading the news on her phone at breakfast.",
@@ -1452,7 +1492,8 @@
       "zh": "计划本；日程本",
       "ko": "플래너, 일정 수첩",
       "ja": "手帳、スケジュール帳",
-      "vi": "sổ kế hoạch"
+      "vi": "sổ kế hoạch",
+      "es": "agenda"
     },
     "sentence": {
       "text": "She is checking her plans for the week in her planner.",
@@ -1488,7 +1529,8 @@
       "zh": "程序员",
       "ko": "프로그래머",
       "ja": "プログラマー",
-      "vi": "lập trình viên"
+      "vi": "lập trình viên",
+      "es": "programador/a"
     },
     "sentence": {
       "text": "Two programmers are working together at one computer.",
@@ -1524,7 +1566,8 @@
       "zh": "缺席的",
       "ko": "결석한, 불참한",
       "ja": "欠席の、不在の",
-      "vi": "vắng mặt"
+      "vi": "vắng mặt",
+      "es": "ausente"
     },
     "sentence": {
       "text": "One team member is absent from today's meeting.",
@@ -1560,7 +1603,8 @@
       "zh": "商人；（男）企业家",
       "ko": "사업가 (남성)",
       "ja": "ビジネスマン、実業家",
-      "vi": "doanh nhân (nam)"
+      "vi": "doanh nhân (nam)",
+      "es": "hombre de negocios, empresario"
     },
     "sentence": {
       "text": "A businessman is waving for a taxi outside his hotel.",
@@ -1596,7 +1640,8 @@
       "zh": "夹子；回形针",
       "ko": "클립",
       "ja": "クリップ",
-      "vi": "kẹp (giấy)"
+      "vi": "kẹp (giấy)",
+      "es": "clip"
     },
     "sentence": {
       "text": "He is holding the pages together with a paper clip.",
@@ -1632,7 +1677,8 @@
       "zh": "律师",
       "ko": "변호사",
       "ja": "弁護士",
-      "vi": "luật sư"
+      "vi": "luật sư",
+      "es": "abogado/a"
     },
     "sentence": {
       "text": "An attorney is explaining a contract to an older couple.",
@@ -1668,7 +1714,8 @@
       "zh": "便携的；手提的",
       "ko": "휴대용의",
       "ja": "持ち運びできる、携帯用の",
-      "vi": "di động, xách tay"
+      "vi": "di động, xách tay",
+      "es": "portátil"
     },
     "sentence": {
       "text": "Two friends are playing music on a portable speaker at the beach.",
@@ -1704,7 +1751,8 @@
       "zh": "平板电脑",
       "ko": "태블릿",
       "ja": "タブレット",
-      "vi": "máy tính bảng"
+      "vi": "máy tính bảng",
+      "es": "tableta"
     },
     "sentence": {
       "text": "A florist is checking her orders on a tablet.",
@@ -1740,7 +1788,8 @@
       "zh": "便笺本；拍纸簿",
       "ko": "메모장, 메모 패드",
       "ja": "メモ帳",
-      "vi": "tập giấy ghi chú"
+      "vi": "tập giấy ghi chú",
+      "es": "libreta, bloc de notas"
     },
     "sentence": {
       "text": "A reporter is taking notes on a small pad.",
@@ -1776,7 +1825,8 @@
       "zh": "订书机",
       "ko": "스테이플러",
       "ja": "ホッチキス",
-      "vi": "dập ghim"
+      "vi": "dập ghim",
+      "es": "engrapadora"
     },
     "sentence": {
       "text": "She is using a stapler to join the pages together.",
@@ -1812,7 +1862,8 @@
       "zh": "墨粉；碳粉",
       "ko": "토너",
       "ja": "トナー",
-      "vi": "mực in (dạng bột)"
+      "vi": "mực in (dạng bột)",
+      "es": "tóner"
     },
     "sentence": {
       "text": "The printer has run out of toner again.",
@@ -1848,7 +1899,8 @@
       "zh": "贴纸",
       "ko": "스티커",
       "ja": "ステッカー、シール",
-      "vi": "nhãn dán"
+      "vi": "nhãn dán",
+      "es": "calcomanía, sticker"
     },
     "sentence": {
       "text": "He is putting a bright sticker on his water bottle.",
@@ -1884,7 +1936,8 @@
       "zh": "电线；电源线",
       "ko": "전선, 코드",
       "ja": "コード",
-      "vi": "dây điện"
+      "vi": "dây điện",
+      "es": "cable"
     },
     "sentence": {
       "text": "The power cord is too short to reach the wall.",
@@ -1920,7 +1973,8 @@
       "zh": "头戴式耳机",
       "ko": "헤드폰",
       "ja": "ヘッドホン",
-      "vi": "tai nghe (chụp tai)"
+      "vi": "tai nghe (chụp tai)",
+      "es": "audífonos"
     },
     "sentence": {
       "text": "A student is listening to music with headphones in the library.",
@@ -1956,7 +2010,8 @@
       "zh": "转换插头；适配器",
       "ko": "어댑터",
       "ja": "変換アダプター",
-      "vi": "bộ chuyển đổi (ổ cắm)"
+      "vi": "bộ chuyển đổi (ổ cắm)",
+      "es": "adaptador"
     },
     "sentence": {
       "text": "A tourist is using an adapter to charge her phone.",
@@ -1992,7 +2047,8 @@
       "zh": "档案室；档案馆",
       "ko": "기록 보관소",
       "ja": "資料室、保管庫",
-      "vi": "kho lưu trữ"
+      "vi": "kho lưu trữ",
+      "es": "archivo"
     },
     "sentence": {
       "text": "A man is looking for an old file in the archive.",
@@ -2028,7 +2084,8 @@
       "zh": "调制解调器；猫",
       "ko": "모뎀",
       "ja": "モデム",
-      "vi": "modem"
+      "vi": "modem",
+      "es": "módem"
     },
     "sentence": {
       "text": "He is restarting the modem to fix the connection.",
@@ -2064,7 +2121,8 @@
       "zh": "卫星",
       "ko": "인공위성",
       "ja": "人工衛星",
-      "vi": "vệ tinh"
+      "vi": "vệ tinh",
+      "es": "satélite"
     },
     "sentence": {
       "text": "A satellite is moving slowly around the Earth.",
@@ -2100,7 +2158,8 @@
       "zh": "智能手机",
       "ko": "스마트폰",
       "ja": "スマートフォン",
-      "vi": "điện thoại thông minh"
+      "vi": "điện thoại thông minh",
+      "es": "teléfono inteligente"
     },
     "sentence": {
       "text": "A grandmother is taking a photo with her new smartphone.",
@@ -2136,7 +2195,8 @@
       "zh": "擦掉；抹去",
       "ko": "지우다",
       "ja": "消す",
-      "vi": "xóa, lau sạch"
+      "vi": "xóa, lau sạch",
+      "es": "borrar"
     },
     "sentence": {
       "text": "The teacher is erasing the whiteboard after class.",
@@ -2172,7 +2232,8 @@
       "zh": "主管；监督人",
       "ko": "감독자, 관리자",
       "ja": "監督者、上司",
-      "vi": "người giám sát"
+      "vi": "người giám sát",
+      "es": "supervisor/a"
     },
     "sentence": {
       "text": "The supervisor is showing a new employee how to use the machine.",
@@ -2208,7 +2269,8 @@
       "zh": "发票；账单",
       "ko": "청구서, 송장",
       "ja": "請求書",
-      "vi": "hóa đơn"
+      "vi": "hóa đơn",
+      "es": "factura"
     },
     "sentence": {
       "text": "An office worker is handing an invoice to a customer.",
@@ -2244,7 +2306,8 @@
       "zh": "会计；会计师",
       "ko": "회계사",
       "ja": "会計士",
-      "vi": "kế toán"
+      "vi": "kế toán",
+      "es": "contador/a"
     },
     "sentence": {
       "text": "The accountant is checking the company's accounts at her desk.",
@@ -2280,7 +2343,8 @@
       "zh": "简历",
       "ko": "이력서",
       "ja": "履歴書",
-      "vi": "sơ yếu lý lịch"
+      "vi": "sơ yếu lý lịch",
+      "es": "currículum"
     },
     "sentence": {
       "text": "The interviewer is reading her résumé carefully.",
@@ -2316,7 +2380,8 @@
       "zh": "申请人；求职者",
       "ko": "지원자",
       "ja": "応募者",
-      "vi": "ứng viên"
+      "vi": "ứng viên",
+      "es": "aspirante, solicitante"
     },
     "sentence": {
       "text": "Four applicants are waiting outside the interview room.",
@@ -2352,7 +2417,8 @@
       "zh": "同事",
       "ko": "동료",
       "ja": "同僚",
-      "vi": "đồng nghiệp"
+      "vi": "đồng nghiệp",
+      "es": "compañero/a de trabajo, colega"
     },
     "sentence": {
       "text": "Her coworker is bringing her a cup of tea.",
@@ -2388,7 +2454,8 @@
       "zh": "证书",
       "ko": "증명서, 자격증",
       "ja": "証明書、修了証",
-      "vi": "chứng chỉ"
+      "vi": "chứng chỉ",
+      "es": "certificado"
     },
     "sentence": {
       "text": "She is proudly holding up her new certificate.",
@@ -2424,7 +2491,8 @@
       "zh": "顾问",
       "ko": "고문, 상담사",
       "ja": "アドバイザー、顧問",
-      "vi": "cố vấn"
+      "vi": "cố vấn",
+      "es": "asesor/a"
     },
     "sentence": {
       "text": "A financial advisor is helping an older couple plan their savings.",
@@ -2460,7 +2528,8 @@
       "zh": "审计；查账",
       "ko": "회계 감사",
       "ja": "会計監査",
-      "vi": "kiểm toán"
+      "vi": "kiểm toán",
+      "es": "auditoría"
     },
     "sentence": {
       "text": "Two experts are carrying out an audit in the records room.",
@@ -2496,7 +2565,8 @@
       "zh": "监督；指导",
       "ko": "감독하다",
       "ja": "監督する",
-      "vi": "giám sát"
+      "vi": "giám sát",
+      "es": "supervisar"
     },
     "sentence": {
       "text": "She is supervising two young workers as they plant a tree.",
@@ -2532,7 +2602,8 @@
       "zh": "受训者；见习生",
       "ko": "수습생, 연수생",
       "ja": "研修生、見習い",
-      "vi": "học viên, nhân viên tập sự"
+      "vi": "học viên, nhân viên tập sự",
+      "es": "persona en capacitación"
     },
     "sentence": {
       "text": "The trainee is learning how to make coffee.",
@@ -2568,7 +2639,8 @@
       "zh": "交易",
       "ko": "거래",
       "ja": "取引",
-      "vi": "giao dịch"
+      "vi": "giao dịch",
+      "es": "transacción, operación"
     },
     "sentence": {
       "text": "The customer is completing the transaction with her bank card.",
@@ -2604,7 +2676,8 @@
       "zh": "计算器",
       "ko": "계산기",
       "ja": "電卓",
-      "vi": "máy tính cầm tay"
+      "vi": "máy tính cầm tay",
+      "es": "calculadora"
     },
     "sentence": {
       "text": "He is adding up the bills with a calculator.",
@@ -2640,7 +2713,8 @@
       "zh": "课本；教科书",
       "ko": "교과서",
       "ja": "教科書",
-      "vi": "sách giáo khoa"
+      "vi": "sách giáo khoa",
+      "es": "libro de texto"
     },
     "sentence": {
       "text": "He is studying a thick textbook in the library.",
@@ -2676,7 +2750,8 @@
       "zh": "实习生",
       "ko": "인턴",
       "ja": "インターン、実習生",
-      "vi": "thực tập sinh"
+      "vi": "thực tập sinh",
+      "es": "practicante, pasante"
     },
     "sentence": {
       "text": "The new intern is carrying files for the team.",
@@ -2712,7 +2787,8 @@
       "zh": "祝贺；道喜",
       "ko": "축하 (인사)",
       "ja": "お祝い（の言葉）",
-      "vi": "lời chúc mừng"
+      "vi": "lời chúc mừng",
+      "es": "felicitación"
     },
     "sentence": {
       "text": "The guests are offering their congratulations to the newly married couple.",
@@ -2748,7 +2824,8 @@
       "zh": "银行家；银行职员",
       "ko": "은행가, 은행원",
       "ja": "銀行家、銀行員",
-      "vi": "nhân viên ngân hàng"
+      "vi": "nhân viên ngân hàng",
+      "es": "banquero/a"
     },
     "sentence": {
       "text": "The banker is explaining a home loan to a young couple.",
@@ -2784,7 +2861,8 @@
       "zh": "有礼貌的",
       "ko": "예의 바른, 공손한",
       "ja": "礼儀正しい",
-      "vi": "lịch sự"
+      "vi": "lịch sự",
+      "es": "educado, cortés"
     },
     "sentence": {
       "text": "A polite young man is holding the door for an older woman.",
@@ -2820,7 +2898,8 @@
       "zh": "实习（期）",
       "ko": "인턴십, 인턴 근무",
       "ja": "インターンシップ",
-      "vi": "kỳ thực tập"
+      "vi": "kỳ thực tập",
+      "es": "pasantía, prácticas profesionales"
     },
     "sentence": {
       "text": "She is doing a summer internship at a science laboratory.",
@@ -2856,7 +2935,8 @@
       "zh": "组织者；主办人",
       "ko": "주최자, 기획자",
       "ja": "主催者、まとめ役",
-      "vi": "người tổ chức"
+      "vi": "người tổ chức",
+      "es": "organizador/a"
     },
     "sentence": {
       "text": "The organizer is showing the workers where to put up the tents.",
@@ -2892,7 +2972,8 @@
       "zh": "报名；注册",
       "ko": "등록하다",
       "ja": "登録する、入学する",
-      "vi": "đăng ký (học)"
+      "vi": "đăng ký (học)",
+      "es": "inscribirse, matricularse"
     },
     "sentence": {
       "text": "He is enrolling in an evening cooking class.",
@@ -2928,7 +3009,8 @@
       "zh": "入职培训；迎新介绍",
       "ko": "오리엔테이션",
       "ja": "オリエンテーション",
-      "vi": "buổi định hướng"
+      "vi": "buổi định hướng",
+      "es": "inducción, orientación"
     },
     "sentence": {
       "text": "New employees are taking a tour of the office during orientation.",
@@ -2964,7 +3046,8 @@
       "zh": "合作；配合",
       "ko": "협력하다",
       "ja": "協力する",
-      "vi": "hợp tác, phối hợp"
+      "vi": "hợp tác, phối hợp",
+      "es": "cooperar, colaborar"
     },
     "sentence": {
       "text": "Two workers are cooperating to carry a long table through the door.",
@@ -3000,7 +3083,8 @@
       "zh": "寻找者；求职者",
       "ko": "구하는 사람, 구직자",
       "ja": "探す人、求職者",
-      "vi": "người tìm (việc)"
+      "vi": "người tìm (việc)",
+      "es": "buscador/a, persona que busca"
     },
     "sentence": {
       "text": "The job seeker is looking for work in the city.",
@@ -3036,7 +3120,8 @@
       "zh": "道歉",
       "ko": "사과",
       "ja": "謝罪、おわび",
-      "vi": "lời xin lỗi"
+      "vi": "lời xin lỗi",
+      "es": "disculpa"
     },
     "sentence": {
       "text": "The shop assistant is offering an apology to an upset customer.",
@@ -3072,7 +3157,8 @@
       "zh": "取款",
       "ko": "인출",
       "ja": "（預金の）引き出し",
-      "vi": "việc rút tiền"
+      "vi": "việc rút tiền",
+      "es": "retiro"
     },
     "sentence": {
       "text": "She is making a withdrawal from the cash machine.",
@@ -3108,7 +3194,8 @@
       "zh": "祝贺",
       "ko": "축하하다",
       "ja": "祝う、お祝いを言う",
-      "vi": "chúc mừng"
+      "vi": "chúc mừng",
+      "es": "felicitar"
     },
     "sentence": {
       "text": "The manager is congratulating her on her promotion.",
@@ -3144,7 +3231,8 @@
       "zh": "发言人",
       "ko": "대변인",
       "ja": "広報担当者、報道官",
-      "vi": "người phát ngôn"
+      "vi": "người phát ngôn",
+      "es": "vocero/a, portavoz"
     },
     "sentence": {
       "text": "The spokesperson is answering questions from reporters.",
@@ -3180,7 +3268,8 @@
       "zh": "作品集",
       "ko": "포트폴리오, 작품집",
       "ja": "作品集、ポートフォリオ",
-      "vi": "bộ sưu tập tác phẩm"
+      "vi": "bộ sưu tập tác phẩm",
+      "es": "portafolio"
     },
     "sentence": {
       "text": "She is showing her portfolio to the interviewer.",
@@ -3216,7 +3305,8 @@
       "zh": "毕业典礼；毕业",
       "ko": "졸업식, 졸업",
       "ja": "卒業式",
-      "vi": "lễ tốt nghiệp"
+      "vi": "lễ tốt nghiệp",
+      "es": "graduación"
     },
     "sentence": {
       "text": "The students are throwing their caps into the air at graduation.",
@@ -3252,7 +3342,8 @@
       "zh": "招聘人员",
       "ko": "채용 담당자",
       "ja": "採用担当者",
-      "vi": "nhà tuyển dụng"
+      "vi": "nhà tuyển dụng",
+      "es": "reclutador/a"
     },
     "sentence": {
       "text": "A recruiter is talking with students at a job fair.",
@@ -3288,7 +3379,8 @@
       "zh": "学徒",
       "ko": "견습생, 도제",
       "ja": "見習い、弟子",
-      "vi": "người học việc"
+      "vi": "người học việc",
+      "es": "aprendiz"
     },
     "sentence": {
       "text": "The apprentice is learning how to shape wood.",
@@ -3324,7 +3416,8 @@
       "zh": "导师；指导者",
       "ko": "멘토, 조언자",
       "ja": "指導者、メンター",
-      "vi": "người hướng dẫn, cố vấn"
+      "vi": "người hướng dẫn, cố vấn",
+      "es": "mentor/a"
     },
     "sentence": {
       "text": "His mentor is giving him advice on his designs.",
@@ -3360,7 +3453,8 @@
       "zh": "校园",
       "ko": "캠퍼스, 교정",
       "ja": "キャンパス、構内",
-      "vi": "khuôn viên trường"
+      "vi": "khuôn viên trường",
+      "es": "campus"
     },
     "sentence": {
       "text": "Students are walking across the green campus between classes.",
@@ -3396,7 +3490,8 @@
       "zh": "翻译（笔译人员）",
       "ko": "번역가",
       "ja": "翻訳者",
-      "vi": "biên dịch viên"
+      "vi": "biên dịch viên",
+      "es": "traductor/a"
     },
     "sentence": {
       "text": "A translator is working with a thick dictionary at her desk.",
@@ -3432,7 +3527,8 @@
       "zh": "同学",
       "ko": "반 친구, 급우",
       "ja": "同級生、クラスメート",
-      "vi": "bạn cùng lớp"
+      "vi": "bạn cùng lớp",
+      "es": "compañero/a de clase"
     },
     "sentence": {
       "text": "She is lending a pencil to her classmate.",
@@ -3468,7 +3564,8 @@
       "zh": "（银行）柜员；出纳员",
       "ko": "(은행) 창구 직원",
       "ja": "（銀行の）窓口係",
-      "vi": "giao dịch viên ngân hàng"
+      "vi": "giao dịch viên ngân hàng",
+      "es": "cajero/a de banco"
     },
     "sentence": {
       "text": "The teller is counting money for a customer.",
@@ -3504,7 +3601,8 @@
       "zh": "毕业证书；文凭",
       "ko": "졸업장",
       "ja": "卒業証書",
-      "vi": "bằng tốt nghiệp"
+      "vi": "bằng tốt nghiệp",
+      "es": "diploma, título"
     },
     "sentence": {
       "text": "A young woman is receiving her diploma on stage.",
@@ -3540,7 +3638,8 @@
       "zh": "主席；会议主持人",
       "ko": "의장",
       "ja": "議長",
-      "vi": "chủ tọa"
+      "vi": "chủ tọa",
+      "es": "presidente/a"
     },
     "sentence": {
       "text": "The chairperson is starting the meeting at the head of the table.",
@@ -3576,7 +3675,8 @@
       "zh": "辅导员；顾问",
       "ko": "상담사, 상담 교사",
       "ja": "カウンセラー、相談員",
-      "vi": "người tư vấn"
+      "vi": "người tư vấn",
+      "es": "consejero/a, orientador/a"
     },
     "sentence": {
       "text": "The counselor is listening carefully to a student.",
@@ -3612,7 +3712,8 @@
       "zh": "讲师",
       "ko": "강사",
       "ja": "講師",
-      "vi": "giảng viên"
+      "vi": "giảng viên",
+      "es": "profesor/a universitario/a"
     },
     "sentence": {
       "text": "The lecturer is explaining a drawing on the board.",
@@ -3648,7 +3749,8 @@
       "zh": "告别；送别",
       "ko": "작별, 송별",
       "ja": "別れ、送別",
-      "vi": "lời tạm biệt"
+      "vi": "lời tạm biệt",
+      "es": "despedida, adiós"
     },
     "sentence": {
       "text": "Her colleagues are saying farewell as she leaves the office.",
@@ -3684,7 +3786,8 @@
       "zh": "服装；（正式的）着装",
       "ko": "복장, 옷차림",
       "ja": "服装",
-      "vi": "trang phục"
+      "vi": "trang phục",
+      "es": "atuendo, vestimenta"
     },
     "sentence": {
       "text": "He is checking his formal attire in the mirror.",
@@ -3720,7 +3823,8 @@
       "zh": "审计员；审计师",
       "ko": "회계 감사관",
       "ja": "監査人",
-      "vi": "kiểm toán viên"
+      "vi": "kiểm toán viên",
+      "es": "auditor/a"
     },
     "sentence": {
       "text": "The auditor is checking every page of the record books.",
@@ -3756,7 +3860,8 @@
       "zh": "口译员",
       "ko": "통역사",
       "ja": "通訳者",
-      "vi": "phiên dịch viên"
+      "vi": "phiên dịch viên",
+      "es": "intérprete"
     },
     "sentence": {
       "text": "An interpreter is helping two business partners understand each other.",
@@ -3792,7 +3897,8 @@
       "zh": "工作坊；研讨会",
       "ko": "워크숍",
       "ja": "ワークショップ",
-      "vi": "hội thảo thực hành"
+      "vi": "hội thảo thực hành",
+      "es": "taller"
     },
     "sentence": {
       "text": "Small groups are sharing ideas at the workshop.",
@@ -3828,7 +3934,8 @@
       "zh": "宣传册；小册子",
       "ko": "안내 책자, 브로슈어",
       "ja": "パンフレット",
-      "vi": "tập sách giới thiệu"
+      "vi": "tập sách giới thiệu",
+      "es": "folleto"
     },
     "sentence": {
       "text": "Some brochures have been placed on a stand by the entrance.",
@@ -3864,7 +3971,8 @@
       "zh": "出版",
       "ko": "출판하다",
       "ja": "出版する",
-      "vi": "xuất bản"
+      "vi": "xuất bản",
+      "es": "publicar"
     },
     "sentence": {
       "text": "The company is publishing her first children's book.",
@@ -3900,7 +4008,8 @@
       "zh": "研讨会；讨论课",
       "ko": "세미나",
       "ja": "セミナー",
-      "vi": "hội thảo chuyên đề"
+      "vi": "hội thảo chuyên đề",
+      "es": "seminario"
     },
     "sentence": {
       "text": "A small group is listening to an expert at a seminar.",
@@ -3936,7 +4045,8 @@
       "zh": "椭圆形的",
       "ko": "타원형의",
       "ja": "楕円形の",
-      "vi": "hình bầu dục"
+      "vi": "hình bầu dục",
+      "es": "ovalado, oval"
     },
     "sentence": {
       "text": "The team is meeting around a large oval table.",
@@ -3972,7 +4082,8 @@
       "zh": "推迟；延期",
       "ko": "연기하다",
       "ja": "延期する",
-      "vi": "hoãn lại"
+      "vi": "hoãn lại",
+      "es": "posponer, aplazar"
     },
     "sentence": {
       "text": "The manager is postponing the meeting because of the heavy snow.",
@@ -4008,7 +4119,8 @@
       "zh": "出席者；与会者",
       "ko": "참석자",
       "ja": "出席者、参加者",
-      "vi": "người tham dự"
+      "vi": "người tham dự",
+      "es": "asistente, participante"
     },
     "sentence": {
       "text": "The attendees are listening closely to the speaker.",
@@ -4044,7 +4156,8 @@
       "zh": "宴会",
       "ko": "연회",
       "ja": "宴会、晩餐会",
-      "vi": "yến tiệc"
+      "vi": "yến tiệc",
+      "es": "banquete"
     },
     "sentence": {
       "text": "Many guests are enjoying a banquet in the grand hall.",
@@ -4080,7 +4193,8 @@
       "zh": "场地；举办地点",
       "ko": "장소, 행사장",
       "ja": "会場",
-      "vi": "địa điểm tổ chức"
+      "vi": "địa điểm tổ chức",
+      "es": "lugar del evento, recinto"
     },
     "sentence": {
       "text": "A manager is showing two visitors around the party venue.",
@@ -4116,7 +4230,8 @@
       "zh": "播音员",
       "ko": "아나운서",
       "ja": "アナウンサー",
-      "vi": "phát thanh viên"
+      "vi": "phát thanh viên",
+      "es": "locutor/a"
     },
     "sentence": {
       "text": "The announcer is reading the morning news on the radio.",
@@ -4152,7 +4267,8 @@
       "zh": "茶点；点心饮料",
       "ko": "다과",
       "ja": "軽食、茶菓",
-      "vi": "đồ ăn nhẹ và nước uống"
+      "vi": "đồ ăn nhẹ và nước uống",
+      "es": "refrigerio"
     },
     "sentence": {
       "text": "Refreshments are served in the hall during the break.",
@@ -4188,7 +4304,8 @@
       "zh": "演讲者；主讲人",
       "ko": "발표자",
       "ja": "発表者、プレゼンター",
-      "vi": "người thuyết trình"
+      "vi": "người thuyết trình",
+      "es": "expositor/a, presentador/a"
     },
     "sentence": {
       "text": "The presenter is speaking to a large audience.",
@@ -4224,7 +4341,8 @@
       "zh": "图表；曲线图",
       "ko": "그래프",
       "ja": "グラフ",
-      "vi": "biểu đồ"
+      "vi": "biểu đồ",
+      "es": "gráfico, gráfica"
     },
     "sentence": {
       "text": "He is pointing to the tallest bar on the graph.",
@@ -4260,7 +4378,8 @@
       "zh": "海报",
       "ko": "포스터",
       "ja": "ポスター",
-      "vi": "áp phích"
+      "vi": "áp phích",
+      "es": "póster, cartel"
     },
     "sentence": {
       "text": "He is putting up a poster for the music festival.",
@@ -4296,7 +4415,8 @@
       "zh": "小册子",
       "ko": "소책자",
       "ja": "小冊子",
-      "vi": "cuốn sách nhỏ"
+      "vi": "cuốn sách nhỏ",
+      "es": "cuadernillo, folleto"
     },
     "sentence": {
       "text": "A staff member is handing a booklet to each guest at the door.",
@@ -4332,7 +4452,8 @@
       "zh": "装饰；布置",
       "ko": "장식하다, 꾸미다",
       "ja": "飾る、飾り付ける",
-      "vi": "trang trí"
+      "vi": "trang trí",
+      "es": "decorar, adornar"
     },
     "sentence": {
       "text": "The staff are decorating the hall for the party.",
@@ -4368,7 +4489,8 @@
       "zh": "传单",
       "ko": "전단지",
       "ja": "チラシ",
-      "vi": "tờ rơi"
+      "vi": "tờ rơi",
+      "es": "volante"
     },
     "sentence": {
       "text": "A young man is handing out flyers on the street.",
@@ -4404,7 +4526,8 @@
       "zh": "打断；打扰",
       "ko": "중단시키다, (말을) 가로막다",
       "ja": "中断させる、（話を）さえぎる",
-      "vi": "làm gián đoạn, ngắt lời"
+      "vi": "làm gián đoạn, ngắt lời",
+      "es": "interrumpir"
     },
     "sentence": {
       "text": "A young assistant is interrupting the meeting with a message.",
@@ -4440,7 +4563,8 @@
       "zh": "午宴；午餐会",
       "ko": "오찬, 오찬회",
       "ja": "昼食会、午餐会",
-      "vi": "tiệc trưa"
+      "vi": "tiệc trưa",
+      "es": "almuerzo"
     },
     "sentence": {
       "text": "The guests are enjoying a light luncheon on the terrace.",
@@ -4476,7 +4600,8 @@
       "zh": "麦克风；话筒",
       "ko": "마이크",
       "ja": "マイク",
-      "vi": "micrô"
+      "vi": "micrô",
+      "es": "micrófono"
     },
     "sentence": {
       "text": "She is adjusting the microphone before her speech.",
@@ -4512,7 +4637,8 @@
       "zh": "投影仪",
       "ko": "프로젝터, 영사기",
       "ja": "プロジェクター",
-      "vi": "máy chiếu"
+      "vi": "máy chiếu",
+      "es": "proyector"
     },
     "sentence": {
       "text": "He is setting up the projector before the meeting.",
@@ -4548,7 +4674,8 @@
       "zh": "董事会会议室",
       "ko": "중역 회의실, 이사회실",
       "ja": "役員会議室",
-      "vi": "phòng họp hội đồng quản trị"
+      "vi": "phòng họp hội đồng quản trị",
+      "es": "sala de juntas"
     },
     "sentence": {
       "text": "The boardroom is ready for the afternoon meeting.",
@@ -4584,7 +4711,8 @@
       "zh": "礼堂；会堂",
       "ko": "강당, 공연장",
       "ja": "講堂、ホール",
-      "vi": "khán phòng, hội trường"
+      "vi": "khán phòng, hội trường",
+      "es": "auditorio"
     },
     "sentence": {
       "text": "The auditorium is filling up before the concert.",
@@ -4620,7 +4748,8 @@
       "zh": "展位；摊位",
       "ko": "부스, 전시 공간",
       "ja": "ブース、展示コーナー",
-      "vi": "gian hàng"
+      "vi": "gian hàng",
+      "es": "stand, puesto"
     },
     "sentence": {
       "text": "Visitors are stopping at the booth to look at the new teapots.",
@@ -4656,7 +4785,8 @@
       "zh": "鼓掌；拍手",
       "ko": "박수를 치다",
       "ja": "拍手する",
-      "vi": "vỗ tay"
+      "vi": "vỗ tay",
+      "es": "aplaudir"
     },
     "sentence": {
       "text": "The audience is clapping at the end of the show.",
@@ -4692,7 +4822,8 @@
       "zh": "头脑风暴；集思广益",
       "ko": "브레인스토밍하다, 아이디어를 모으다",
       "ja": "ブレインストーミングする、アイデアを出し合う",
-      "vi": "động não, cùng đưa ra ý tưởng"
+      "vi": "động não, cùng đưa ra ý tưởng",
+      "es": "hacer una lluvia de ideas"
     },
     "sentence": {
       "text": "The team is brainstorming ideas for the new product.",
@@ -4728,7 +4859,8 @@
       "zh": "舞厅；舞会大厅",
       "ko": "무도회장",
       "ja": "ダンスホール、舞踏室",
-      "vi": "phòng khiêu vũ"
+      "vi": "phòng khiêu vũ",
+      "es": "salón de baile"
     },
     "sentence": {
       "text": "Two dancers are practicing in the empty ballroom.",
@@ -4764,7 +4896,8 @@
       "zh": "示意图；图解",
       "ko": "도표, 도해",
       "ja": "図、図解",
-      "vi": "sơ đồ"
+      "vi": "sơ đồ",
+      "es": "diagrama, esquema"
     },
     "sentence": {
       "text": "The engineer is explaining the diagram to her team.",
@@ -4800,7 +4933,8 @@
       "zh": "装饰品；装饰",
       "ko": "장식, 장식품",
       "ja": "飾り、装飾",
-      "vi": "đồ trang trí"
+      "vi": "đồ trang trí",
+      "es": "adorno, decoración"
     },
     "sentence": {
       "text": "Bright decorations are hanging above the tables.",
@@ -4836,7 +4970,8 @@
       "zh": "视频会议",
       "ko": "화상 회의",
       "ja": "ビデオ会議、テレビ会議",
-      "vi": "hội nghị truyền hình, họp trực tuyến"
+      "vi": "hội nghị truyền hình, họp trực tuyến",
+      "es": "videoconferencia"
     },
     "sentence": {
       "text": "The team is talking with another office in a videoconference.",
@@ -4872,7 +5007,8 @@
       "zh": "假期；度假",
       "ko": "휴가",
       "ja": "休暇、バカンス",
-      "vi": "kỳ nghỉ"
+      "vi": "kỳ nghỉ",
+      "es": "vacaciones"
     },
     "sentence": {
       "text": "The couple is relaxing on the beach during their vacation.",
@@ -4908,7 +5044,8 @@
       "zh": "机场",
       "ko": "공항",
       "ja": "空港",
-      "vi": "sân bay"
+      "vi": "sân bay",
+      "es": "aeropuerto"
     },
     "sentence": {
       "text": "A plane is taking off from the busy airport.",
@@ -4944,7 +5081,8 @@
       "zh": "在市中心；往市中心",
       "ko": "시내에서, 시내로",
       "ja": "都心で、都心へ",
-      "vi": "ở trung tâm thành phố, vào trung tâm"
+      "vi": "ở trung tâm thành phố, vào trung tâm",
+      "es": "en el centro, al centro"
     },
     "sentence": {
       "text": "The streets downtown are crowded at midday.",
@@ -4980,7 +5118,8 @@
       "zh": "大堂；大厅",
       "ko": "로비",
       "ja": "ロビー",
-      "vi": "sảnh"
+      "vi": "sảnh",
+      "es": "vestíbulo, lobby"
     },
     "sentence": {
       "text": "Guests are waiting in the hotel lobby.",
@@ -5016,7 +5155,8 @@
       "zh": "车费；票价",
       "ko": "(교통) 요금, 운임",
       "ja": "運賃",
-      "vi": "tiền vé, giá vé"
+      "vi": "tiền vé, giá vé",
+      "es": "pasaje, tarifa"
     },
     "sentence": {
       "text": "She is paying the fare to the bus driver.",
@@ -5052,7 +5192,8 @@
       "zh": "旅行者；旅客",
       "ko": "여행자",
       "ja": "旅行者",
-      "vi": "du khách, người đi du lịch"
+      "vi": "du khách, người đi du lịch",
+      "es": "viajero/a"
     },
     "sentence": {
       "text": "A traveler is looking at a map in the old town square.",
@@ -5088,7 +5229,8 @@
       "zh": "地铁",
       "ko": "지하철",
       "ja": "地下鉄",
-      "vi": "tàu điện ngầm"
+      "vi": "tàu điện ngầm",
+      "es": "metro"
     },
     "sentence": {
       "text": "People are getting on the subway after work.",
@@ -5124,7 +5266,8 @@
       "zh": "行李",
       "ko": "(여행) 짐, 수하물",
       "ja": "荷物、手荷物",
-      "vi": "hành lý"
+      "vi": "hành lý",
+      "es": "equipaje"
     },
     "sentence": {
       "text": "A woman is pulling her luggage past a row of empty seats.",
@@ -5160,7 +5303,8 @@
       "zh": "租赁；出租",
       "ko": "대여, 임대",
       "ja": "レンタル、賃貸",
-      "vi": "việc cho thuê, việc thuê"
+      "vi": "việc cho thuê, việc thuê",
+      "es": "alquiler, renta"
     },
     "sentence": {
       "text": "He is choosing skis at the rental shop.",
@@ -5196,7 +5340,8 @@
       "zh": "自行车",
       "ko": "자전거",
       "ja": "自転車",
-      "vi": "xe đạp"
+      "vi": "xe đạp",
+      "es": "bicicleta"
     },
     "sentence": {
       "text": "She is riding her bicycle along the river.",
@@ -5232,7 +5377,8 @@
       "zh": "服务员；乘务员",
       "ko": "안내원, 승무원",
       "ja": "係員、乗務員",
-      "vi": "nhân viên phục vụ, tiếp viên"
+      "vi": "nhân viên phục vụ, tiếp viên",
+      "es": "auxiliar de vuelo, sobrecargo"
     },
     "sentence": {
       "text": "The flight attendant is serving drinks to the passengers.",
@@ -5268,7 +5414,8 @@
       "zh": "方便的；便利的",
       "ko": "편리한",
       "ja": "便利な",
-      "vi": "thuận tiện, tiện lợi"
+      "vi": "thuận tiện, tiện lợi",
+      "es": "conveniente, práctico"
     },
     "sentence": {
       "text": "The hotel is in a convenient location next to the train station.",
@@ -5304,7 +5451,8 @@
       "zh": "行李箱；手提箱",
       "ko": "여행 가방",
       "ja": "スーツケース",
-      "vi": "va li"
+      "vi": "va li",
+      "es": "maleta"
     },
     "sentence": {
       "text": "He is packing his suitcase for a business trip.",
@@ -5340,7 +5488,8 @@
       "zh": "目的地",
       "ko": "목적지",
       "ja": "目的地、行き先",
-      "vi": "điểm đến"
+      "vi": "điểm đến",
+      "es": "destino"
     },
     "sentence": {
       "text": "The couple has finally reached their destination by the sea.",
@@ -5376,7 +5525,8 @@
       "zh": "小巧的；紧凑的",
       "ko": "소형의, 아담한",
       "ja": "小型の、コンパクトな",
-      "vi": "nhỏ gọn"
+      "vi": "nhỏ gọn",
+      "es": "compacto"
     },
     "sentence": {
       "text": "This compact car is easy to park in the city.",
@@ -5412,7 +5562,8 @@
       "zh": "身份证件；身份证明",
       "ko": "신분증",
       "ja": "身分証明書",
-      "vi": "giấy tờ tùy thân"
+      "vi": "giấy tờ tùy thân",
+      "es": "identificación, documento de identidad"
     },
     "sentence": {
       "text": "The guard is checking her identification at the entrance.",
@@ -5448,7 +5599,8 @@
       "zh": "出发；离开",
       "ko": "출발하다, 떠나다",
       "ja": "出発する",
-      "vi": "khởi hành, rời đi"
+      "vi": "khởi hành, rời đi",
+      "es": "salir, partir"
     },
     "sentence": {
       "text": "The boat is departing from the harbor on time.",
@@ -5484,7 +5636,8 @@
       "zh": "升级；换成更好的",
       "ko": "업그레이드하다, 등급을 올리다",
       "ja": "アップグレードする、格上げする",
-      "vi": "nâng cấp"
+      "vi": "nâng cấp",
+      "es": "subir de categoría, mejorar"
     },
     "sentence": {
       "text": "The agent is upgrading him to a bigger car.",
@@ -5520,7 +5673,8 @@
       "zh": "护照",
       "ko": "여권",
       "ja": "パスポート、旅券",
-      "vi": "hộ chiếu"
+      "vi": "hộ chiếu",
+      "es": "pasaporte"
     },
     "sentence": {
       "text": "She is showing her passport at the check-in counter.",
@@ -5556,7 +5710,8 @@
       "zh": "飞机",
       "ko": "비행기",
       "ja": "飛行機",
-      "vi": "máy bay"
+      "vi": "máy bay",
+      "es": "avión"
     },
     "sentence": {
       "text": "An airplane is flying over the high mountains.",
@@ -5592,7 +5747,8 @@
       "zh": "邮轮旅行；乘船游览",
       "ko": "크루즈 여행, 유람선 여행",
       "ja": "クルーズ、船旅",
-      "vi": "chuyến du thuyền"
+      "vi": "chuyến du thuyền",
+      "es": "crucero"
     },
     "sentence": {
       "text": "An older couple is enjoying a cruise along the coast.",
@@ -5628,7 +5784,8 @@
       "zh": "续期；续办",
       "ko": "갱신하다",
       "ja": "更新する",
-      "vi": "gia hạn"
+      "vi": "gia hạn",
+      "es": "renovar"
     },
     "sentence": {
       "text": "She is renewing her membership at the front desk.",
@@ -5664,7 +5821,8 @@
       "zh": "出发；启程",
       "ko": "출발",
       "ja": "出発",
-      "vi": "sự khởi hành"
+      "vi": "sự khởi hành",
+      "es": "salida, partida"
     },
     "sentence": {
       "text": "People are waiting at the gate before their departure.",
@@ -5700,7 +5858,8 @@
       "zh": "行李",
       "ko": "수하물, (여행) 짐",
       "ja": "手荷物",
-      "vi": "hành lý"
+      "vi": "hành lý",
+      "es": "equipaje"
     },
     "sentence": {
       "text": "People are waiting for their baggage at the carousel.",
@@ -5736,7 +5895,8 @@
       "zh": "公路；高速公路",
       "ko": "고속도로, 간선 도로",
       "ja": "高速道路、幹線道路",
-      "vi": "đường cao tốc, quốc lộ"
+      "vi": "đường cao tốc, quốc lộ",
+      "es": "carretera, autopista"
     },
     "sentence": {
       "text": "Cars are moving fast on the highway.",
@@ -5772,7 +5932,8 @@
       "zh": "询问；打听",
       "ko": "문의하다, 묻다",
       "ja": "問い合わせる、尋ねる",
-      "vi": "hỏi, hỏi thông tin"
+      "vi": "hỏi, hỏi thông tin",
+      "es": "preguntar, informarse"
     },
     "sentence": {
       "text": "A visitor is inquiring about tours at the information desk.",
@@ -5808,7 +5969,8 @@
       "zh": "夜间的；通宵的",
       "ko": "야간의, 밤사이의",
       "ja": "夜行の、夜通しの",
-      "vi": "qua đêm, ban đêm"
+      "vi": "qua đêm, ban đêm",
+      "es": "nocturno, de noche"
     },
     "sentence": {
       "text": "They are taking an overnight train to the coast.",
@@ -5844,7 +6006,8 @@
       "zh": "通勤者；上班族",
       "ko": "통근자",
       "ja": "通勤者",
-      "vi": "người đi làm hằng ngày"
+      "vi": "người đi làm hằng ngày",
+      "es": "persona que viaja a diario al trabajo"
     },
     "sentence": {
       "text": "Commuters are crossing the bridge on their way to work.",
@@ -5880,7 +6043,8 @@
       "zh": "客运站；航站楼",
       "ko": "터미널",
       "ja": "ターミナル",
-      "vi": "bến xe, nhà ga"
+      "vi": "bến xe, nhà ga",
+      "es": "terminal, estación"
     },
     "sentence": {
       "text": "Several buses are waiting at the terminal.",
@@ -5916,7 +6080,8 @@
       "zh": "班车；接驳车",
       "ko": "셔틀버스",
       "ja": "シャトルバス、送迎車",
-      "vi": "xe đưa đón"
+      "vi": "xe đưa đón",
+      "es": "transporte, servicio de traslado"
     },
     "sentence": {
       "text": "The hotel shuttle is picking up guests at the entrance.",
@@ -5952,7 +6117,8 @@
       "zh": "通勤；上下班往返",
       "ko": "통근하다",
       "ja": "通勤する",
-      "vi": "đi làm (hằng ngày)"
+      "vi": "đi làm (hằng ngày)",
+      "es": "viajar a diario al trabajo, ir y venir del trabajo"
     },
     "sentence": {
       "text": "She commutes to work by boat every morning.",
@@ -5988,7 +6154,8 @@
       "zh": "船长；机长",
       "ko": "선장, 기장",
       "ja": "船長、機長",
-      "vi": "thuyền trưởng, cơ trưởng"
+      "vi": "thuyền trưởng, cơ trưởng",
+      "es": "capitán/a"
     },
     "sentence": {
       "text": "The captain is bringing the ship into the harbor.",
@@ -6024,7 +6191,8 @@
       "zh": "汽车",
       "ko": "자동차",
       "ja": "自動車",
-      "vi": "ô tô, xe hơi"
+      "vi": "ô tô, xe hơi",
+      "es": "automóvil, auto"
     },
     "sentence": {
       "text": "An old automobile is on display at the museum.",
@@ -6060,7 +6228,8 @@
       "zh": "套房",
       "ko": "스위트룸",
       "ja": "スイートルーム",
-      "vi": "phòng suite"
+      "vi": "phòng suite",
+      "es": "suite"
     },
     "sentence": {
       "text": "A bellhop is showing the guests into their hotel suite.",
@@ -6096,7 +6265,8 @@
       "zh": "休息室；候机室",
       "ko": "라운지, 휴게실",
       "ja": "ラウンジ、待合室",
-      "vi": "phòng chờ"
+      "vi": "phòng chờ",
+      "es": "sala de espera, sala VIP"
     },
     "sentence": {
       "text": "People are relaxing in the lounge before their flight.",
@@ -6132,7 +6302,8 @@
       "zh": "出租车",
       "ko": "택시",
       "ja": "タクシー",
-      "vi": "taxi"
+      "vi": "taxi",
+      "es": "taxi"
     },
     "sentence": {
       "text": "She is getting into a cab outside the station.",
@@ -6168,7 +6339,8 @@
       "zh": "小木屋",
       "ko": "오두막, 통나무집",
       "ja": "（森や山の）小屋、山小屋",
-      "vi": "nhà gỗ nhỏ"
+      "vi": "nhà gỗ nhỏ",
+      "es": "cabaña"
     },
     "sentence": {
       "text": "They are staying in a small cabin by the lake.",
@@ -6204,7 +6376,8 @@
       "zh": "列车员；检票员",
       "ko": "(열차) 차장",
       "ja": "車掌",
-      "vi": "nhân viên soát vé"
+      "vi": "nhân viên soát vé",
+      "es": "inspector/a de boletos"
     },
     "sentence": {
       "text": "The conductor is checking tickets on the train.",
@@ -6240,7 +6413,8 @@
       "zh": "人行道",
       "ko": "인도, 보도",
       "ja": "歩道",
-      "vi": "vỉa hè"
+      "vi": "vỉa hè",
+      "es": "acera, banqueta, vereda"
     },
     "sentence": {
       "text": "People are walking along the wide sidewalk.",
@@ -6276,7 +6450,8 @@
       "zh": "观光；游览",
       "ko": "관광하다",
       "ja": "観光する",
-      "vi": "tham quan, ngắm cảnh"
+      "vi": "tham quan, ngắm cảnh",
+      "es": "hacer turismo, recorrer lugares turísticos"
     },
     "sentence": {
       "text": "The tourists are sightseeing in the old city.",
@@ -6312,7 +6487,8 @@
       "zh": "公共交通；交通运输",
       "ko": "대중교통",
       "ja": "公共交通機関、交通機関",
-      "vi": "giao thông công cộng"
+      "vi": "giao thông công cộng",
+      "es": "transporte público"
     },
     "sentence": {
       "text": "Many people use public transit in this city.",
@@ -6348,7 +6524,8 @@
       "zh": "喷泉",
       "ko": "분수",
       "ja": "噴水",
-      "vi": "đài phun nước"
+      "vi": "đài phun nước",
+      "es": "fuente"
     },
     "sentence": {
       "text": "People are resting by the fountain in the square.",
@@ -6384,7 +6561,8 @@
       "zh": "小路；乡间小道",
       "ko": "시골길, 좁은 길",
       "ja": "小道、田舎道",
-      "vi": "đường làng, đường nhỏ"
+      "vi": "đường làng, đường nhỏ",
+      "es": "camino rural, camino estrecho"
     },
     "sentence": {
       "text": "A narrow lane winds between the green fields.",
@@ -6420,7 +6598,8 @@
       "zh": "客房服务员；保洁员",
       "ko": "객실 청소 직원, 하우스키퍼",
       "ja": "客室係、ハウスキーパー",
-      "vi": "nhân viên dọn phòng"
+      "vi": "nhân viên dọn phòng",
+      "es": "empleado/a de limpieza de hotel"
     },
     "sentence": {
       "text": "The housekeeper is making the bed in the hotel room.",
@@ -6456,7 +6635,8 @@
       "zh": "喷气式飞机",
       "ko": "제트기",
       "ja": "ジェット機",
-      "vi": "máy bay phản lực"
+      "vi": "máy bay phản lực",
+      "es": "jet, avión a reacción"
     },
     "sentence": {
       "text": "A private jet is waiting on the runway.",
@@ -6492,7 +6672,8 @@
       "zh": "渡轮；渡船",
       "ko": "페리, 연락선",
       "ja": "フェリー、連絡船",
-      "vi": "phà"
+      "vi": "phà",
+      "es": "ferry, transbordador"
     },
     "sentence": {
       "text": "The ferry is crossing the bay to the island.",
@@ -6528,7 +6709,8 @@
       "zh": "无人看管的",
       "ko": "방치된, 주인 없이 놓인",
       "ja": "放置された、置き去りの",
-      "vi": "không có người trông coi"
+      "vi": "không có người trông coi",
+      "es": "sin vigilancia, desatendido"
     },
     "sentence": {
       "text": "A bag has been left unattended in the waiting hall.",
@@ -6564,7 +6746,8 @@
       "zh": "明信片",
       "ko": "엽서, 그림엽서",
       "ja": "はがき、絵はがき",
-      "vi": "bưu thiếp"
+      "vi": "bưu thiếp",
+      "es": "postal, tarjeta postal"
     },
     "sentence": {
       "text": "A tourist is choosing postcards at the gift shop.",
@@ -6600,7 +6783,8 @@
       "zh": "刹车；制动器",
       "ko": "브레이크, 제동 장치",
       "ja": "ブレーキ",
-      "vi": "phanh, thắng"
+      "vi": "phanh, thắng",
+      "es": "freno"
     },
     "sentence": {
       "text": "She is squeezing the brake to slow down.",
@@ -6636,7 +6820,8 @@
       "zh": "短途游览；远足",
       "ko": "짧은 여행, 유람",
       "ja": "小旅行、遠出",
-      "vi": "chuyến tham quan, chuyến đi chơi ngắn"
+      "vi": "chuyến tham quan, chuyến đi chơi ngắn",
+      "es": "excursión, paseo"
     },
     "sentence": {
       "text": "The hotel guests are going on an excursion to the waterfall.",
@@ -6672,7 +6857,8 @@
       "zh": "陪同；护送",
       "ko": "안내하다, 바래다주다, 호위하다",
       "ja": "付き添う、案内する、護衛する",
-      "vi": "dẫn, đưa (ai) đi, hộ tống"
+      "vi": "dẫn, đưa (ai) đi, hộ tống",
+      "es": "acompañar, escoltar"
     },
     "sentence": {
       "text": "A staff member is escorting an older woman to her seat.",
@@ -6708,7 +6894,8 @@
       "zh": "头顶上的；上方的",
       "ko": "머리 위의",
       "ja": "頭上の",
-      "vi": "phía trên đầu, ở trên cao"
+      "vi": "phía trên đầu, ở trên cao",
+      "es": "superior, de arriba"
     },
     "sentence": {
       "text": "She is putting her bag in the overhead bin.",
@@ -6744,7 +6931,8 @@
       "zh": "隧道",
       "ko": "터널",
       "ja": "トンネル",
-      "vi": "đường hầm"
+      "vi": "đường hầm",
+      "es": "túnel"
     },
     "sentence": {
       "text": "The cars are driving into a long tunnel.",
@@ -6780,7 +6968,8 @@
       "zh": "摩托车",
       "ko": "오토바이",
       "ja": "オートバイ、バイク",
-      "vi": "xe mô tô, xe máy"
+      "vi": "xe mô tô, xe máy",
+      "es": "motocicleta, moto"
     },
     "sentence": {
       "text": "He is riding his motorcycle along the coast.",
@@ -6816,7 +7005,8 @@
       "zh": "雕像；塑像",
       "ko": "조각상, 동상",
       "ja": "像、彫像",
-      "vi": "bức tượng"
+      "vi": "bức tượng",
+      "es": "estatua"
     },
     "sentence": {
       "text": "A large stone statue stands in the middle of the park.",
@@ -6852,7 +7042,8 @@
       "zh": "（道路等的）封闭；关闭",
       "ko": "폐쇄, (도로) 통제",
       "ja": "閉鎖、通行止め",
-      "vi": "sự đóng cửa, sự phong tỏa"
+      "vi": "sự đóng cửa, sự phong tỏa",
+      "es": "cierre, clausura"
     },
     "sentence": {
       "text": "A road closure is sending drivers onto another street.",
@@ -6888,7 +7079,8 @@
       "zh": "（交通）堵塞；堵车",
       "ko": "(교통) 체증",
       "ja": "渋滞",
-      "vi": "kẹt xe, tắc đường"
+      "vi": "kẹt xe, tắc đường",
+      "es": "embotellamiento"
     },
     "sentence": {
       "text": "Cars are stuck in a traffic jam on the bridge.",
@@ -6924,7 +7116,8 @@
       "zh": "行人",
       "ko": "보행자",
       "ja": "歩行者",
-      "vi": "người đi bộ"
+      "vi": "người đi bộ",
+      "es": "peatón"
     },
     "sentence": {
       "text": "Pedestrians are crossing the street at the crosswalk.",
@@ -6960,7 +7153,8 @@
       "zh": "汽油",
       "ko": "휘발유, 가솔린",
       "ja": "ガソリン",
-      "vi": "xăng"
+      "vi": "xăng",
+      "es": "gasolina"
     },
     "sentence": {
       "text": "He is putting gasoline in his car at the station.",
@@ -6996,7 +7190,8 @@
       "zh": "安全地；平安地",
       "ko": "안전하게, 무사히",
       "ja": "安全に、無事に",
-      "vi": "(một cách) an toàn, bình an"
+      "vi": "(một cách) an toàn, bình an",
+      "es": "a salvo, sin peligro"
     },
     "sentence": {
       "text": "The swimmer has reached the beach safely.",
@@ -7032,7 +7227,8 @@
       "zh": "系（安全带等）；扣紧",
       "ko": "매다, 채우다",
       "ja": "締める、留める",
-      "vi": "thắt, cài chặt"
+      "vi": "thắt, cài chặt",
+      "es": "abrochar, sujetar"
     },
     "sentence": {
       "text": "He is fastening his seat belt before the plane leaves.",
@@ -7068,7 +7264,8 @@
       "zh": "在（船、飞机、车）上；登上",
       "ko": "(배·비행기 등에) 타고, 승선하여",
       "ja": "（船・飛行機などに）乗って、乗り込んで",
-      "vi": "lên (tàu, máy bay, xe), trên (tàu, xe)"
+      "vi": "lên (tàu, máy bay, xe), trên (tàu, xe)",
+      "es": "a bordo"
     },
     "sentence": {
       "text": "Passengers are walking aboard the large white ship.",
@@ -7104,7 +7301,8 @@
       "zh": "（酒店）礼宾员",
       "ko": "(호텔) 컨시어지, 안내 담당자",
       "ja": "（ホテルの）コンシェルジュ",
-      "vi": "nhân viên hỗ trợ khách (ở khách sạn)"
+      "vi": "nhân viên hỗ trợ khách (ở khách sạn)",
+      "es": "concierge"
     },
     "sentence": {
       "text": "The concierge is showing the guests a good place to eat.",
@@ -7140,7 +7338,8 @@
       "zh": "（房屋外的）木平台；甲板",
       "ko": "(집 밖의) 데크, 갑판",
       "ja": "（屋外の）デッキ、甲板",
-      "vi": "sàn gỗ ngoài trời, boong tàu"
+      "vi": "sàn gỗ ngoài trời, boong tàu",
+      "es": "terraza de madera, cubierta"
     },
     "sentence": {
       "text": "They are having breakfast on the wooden deck.",
@@ -7176,7 +7375,8 @@
       "zh": "俯瞰；（从高处）眺望",
       "ko": "내려다보다",
       "ja": "見下ろす、見渡す",
-      "vi": "nhìn ra, nhìn xuống (từ trên cao)"
+      "vi": "nhìn ra, nhìn xuống (từ trên cao)",
+      "es": "tener vista a, dar a"
     },
     "sentence": {
       "text": "Their hotel room overlooks a quiet harbor.",
@@ -7212,7 +7412,8 @@
       "zh": "拖（车、船）；牵引",
       "ko": "견인하다, 끌다",
       "ja": "牽引する、（車などを）引っぱる",
-      "vi": "kéo (xe, thuyền)"
+      "vi": "kéo (xe, thuyền)",
+      "es": "remolcar, arrastrar"
     },
     "sentence": {
       "text": "A truck is towing a broken car down the road.",
@@ -7248,7 +7449,8 @@
       "zh": "海边；海滨",
       "ko": "바닷가, 해변",
       "ja": "海辺、海岸",
-      "vi": "bờ biển, vùng ven biển"
+      "vi": "bờ biển, vùng ven biển",
+      "es": "orilla del mar, costa"
     },
     "sentence": {
       "text": "The couple is enjoying a walk by the seaside.",
@@ -7284,7 +7486,8 @@
       "zh": "隔层；隔间；（车辆的）行李舱",
       "ko": "칸, 짐칸, 수납공간",
       "ja": "区画、（乗り物の）荷物室",
-      "vi": "ngăn, khoang (chứa đồ)"
+      "vi": "ngăn, khoang (chứa đồ)",
+      "es": "compartimiento"
     },
     "sentence": {
       "text": "The driver is loading bags into the compartment under the bus.",
@@ -7320,7 +7523,8 @@
       "zh": "通行费",
       "ko": "통행료",
       "ja": "通行料",
-      "vi": "phí cầu đường"
+      "vi": "phí cầu đường",
+      "es": "peaje"
     },
     "sentence": {
       "text": "The driver is paying the toll at the bridge.",
@@ -7356,7 +7560,8 @@
       "zh": "步道；栈道",
       "ko": "보행로, 통로",
       "ja": "歩道、通路",
-      "vi": "lối đi bộ"
+      "vi": "lối đi bộ",
+      "es": "pasarela, camino peatonal"
     },
     "sentence": {
       "text": "A long wooden walkway leads to the beach.",
@@ -7392,7 +7597,8 @@
       "zh": "拥堵；拥挤",
       "ko": "혼잡, 정체",
       "ja": "混雑、渋滞",
-      "vi": "sự ùn tắc, tình trạng tắc nghẽn"
+      "vi": "sự ùn tắc, tình trạng tắc nghẽn",
+      "es": "congestión"
     },
     "sentence": {
       "text": "There is heavy congestion on the roads into the city.",
@@ -7428,7 +7634,8 @@
       "zh": "自动扶梯",
       "ko": "에스컬레이터",
       "ja": "エスカレーター",
-      "vi": "thang cuốn"
+      "vi": "thang cuốn",
+      "es": "escalera mecánica, escalera eléctrica"
     },
     "sentence": {
       "text": "People are riding the escalator to the upper floor.",
@@ -7464,7 +7671,8 @@
       "zh": "雾",
       "ko": "안개",
       "ja": "霧",
-      "vi": "sương mù"
+      "vi": "sương mù",
+      "es": "niebla, neblina"
     },
     "sentence": {
       "text": "Thick fog covers the bridge this morning.",
@@ -7500,7 +7708,8 @@
       "zh": "掌舵；操纵（方向）",
       "ko": "조종하다, 방향을 잡다",
       "ja": "操縦する、かじを取る",
-      "vi": "lái, điều khiển (hướng đi)"
+      "vi": "lái, điều khiển (hướng đi)",
+      "es": "dirigir, guiar"
     },
     "sentence": {
       "text": "He is steering the small sailboat toward the shore.",
@@ -7536,7 +7745,8 @@
       "zh": "轻便的；重量轻的",
       "ko": "가벼운, 경량의",
       "ja": "軽量の、軽い",
-      "vi": "nhẹ, gọn nhẹ"
+      "vi": "nhẹ, gọn nhẹ",
+      "es": "ligero, liviano"
     },
     "sentence": {
       "text": "Her new lightweight bike is easy to carry up the stairs.",
@@ -7572,7 +7782,8 @@
       "zh": "骑手；骑马（或骑车）的人",
       "ko": "(말·자전거 등을) 타는 사람, 기수",
       "ja": "（馬・自転車などに）乗る人、騎手",
-      "vi": "người cưỡi (ngựa), người đi (xe)"
+      "vi": "người cưỡi (ngựa), người đi (xe)",
+      "es": "jinete"
     },
     "sentence": {
       "text": "A rider is guiding her horse along the beach.",
@@ -7608,7 +7819,8 @@
       "zh": "地下的",
       "ko": "지하의",
       "ja": "地下の",
-      "vi": "ngầm, dưới lòng đất"
+      "vi": "ngầm, dưới lòng đất",
+      "es": "subterráneo"
     },
     "sentence": {
       "text": "The hotel has a large underground parking lot.",
@@ -7644,7 +7856,8 @@
       "zh": "双肩包；背包",
       "ko": "배낭",
       "ja": "リュックサック、バックパック",
-      "vi": "ba lô"
+      "vi": "ba lô",
+      "es": "mochila"
     },
     "sentence": {
       "text": "She is carrying a heavy backpack up the trail.",
@@ -7680,7 +7893,8 @@
       "zh": "乡村；农村",
       "ko": "시골, 전원",
       "ja": "田舎、田園地帯",
-      "vi": "vùng quê, nông thôn"
+      "vi": "vùng quê, nông thôn",
+      "es": "campo, zona rural"
     },
     "sentence": {
       "text": "They are cycling through the quiet countryside.",
@@ -7716,7 +7930,8 @@
       "zh": "门童；（酒店、大楼的）门卫",
       "ko": "도어맨, 현관 안내원",
       "ja": "ドアマン",
-      "vi": "người gác cửa (khách sạn, tòa nhà)"
+      "vi": "người gác cửa (khách sạn, tòa nhà)",
+      "es": "portero"
     },
     "sentence": {
       "text": "The doorman is opening the door for a guest.",
@@ -7752,7 +7967,8 @@
       "zh": "不耐烦的；没耐心的",
       "ko": "조급한, 참을성 없는",
       "ja": "いらいらした、せっかちな",
-      "vi": "sốt ruột, thiếu kiên nhẫn"
+      "vi": "sốt ruột, thiếu kiên nhẫn",
+      "es": "impaciente"
     },
     "sentence": {
       "text": "An impatient customer is waiting in a long line.",
@@ -7788,7 +8004,8 @@
       "zh": "十字路口；交叉路口",
       "ko": "교차로",
       "ja": "交差点",
-      "vi": "ngã tư, giao lộ"
+      "vi": "ngã tư, giao lộ",
+      "es": "cruce, intersección"
     },
     "sentence": {
       "text": "A police officer is directing traffic at the intersection.",
@@ -7824,7 +8041,8 @@
       "zh": "纪念碑；纪念性建筑",
       "ko": "기념비, 기념물",
       "ja": "記念碑、記念建造物",
-      "vi": "đài tưởng niệm"
+      "vi": "đài tưởng niệm",
+      "es": "monumento"
     },
     "sentence": {
       "text": "Tourists are visiting the tall stone monument.",
@@ -7860,7 +8078,8 @@
       "zh": "使过于拥挤；使人满为患",
       "ko": "지나치게 붐비게 하다, 과밀하게 하다",
       "ja": "過密にする、（人や物を）詰め込みすぎる",
-      "vi": "làm cho quá đông đúc, nhồi nhét quá nhiều"
+      "vi": "làm cho quá đông đúc, nhồi nhét quá nhiều",
+      "es": "abarrotar, saturar"
     },
     "sentence": {
       "text": "The small beach is overcrowded on hot days.",
@@ -7896,7 +8115,8 @@
       "zh": "铲除（积雪）；犁（地）",
       "ko": "(눈을) 치우다, (밭을) 갈다",
       "ja": "除雪する、（畑を）耕す",
-      "vi": "ủi (tuyết), cày (đất)"
+      "vi": "ủi (tuyết), cày (đất)",
+      "es": "quitar la nieve, arar"
     },
     "sentence": {
       "text": "A big truck is plowing snow from the road.",
@@ -7932,7 +8152,8 @@
       "zh": "铁路；铁道",
       "ko": "철도, 철길",
       "ja": "鉄道、線路",
-      "vi": "đường sắt"
+      "vi": "đường sắt",
+      "es": "vía férrea, ferrocarril"
     },
     "sentence": {
       "text": "A railway runs along the rocky coast.",
@@ -7968,7 +8189,8 @@
       "zh": "风景；景色",
       "ko": "경치, 풍경",
       "ja": "景色、風景",
-      "vi": "phong cảnh, cảnh vật"
+      "vi": "phong cảnh, cảnh vật",
+      "es": "paisaje"
     },
     "sentence": {
       "text": "Passengers are enjoying the scenery from the train.",
@@ -8004,7 +8226,8 @@
       "zh": "洗漱用品；个人护理用品",
       "ko": "세면도구, 세면용품",
       "ja": "洗面用具、トイレタリー",
-      "vi": "đồ dùng vệ sinh cá nhân"
+      "vi": "đồ dùng vệ sinh cá nhân",
+      "es": "artículos de aseo, artículos de higiene personal"
     },
     "sentence": {
       "text": "She is packing her toiletries into a small bag.",
@@ -8040,7 +8263,8 @@
       "zh": "热带的",
       "ko": "열대의",
       "ja": "熱帯の",
-      "vi": "(thuộc) nhiệt đới"
+      "vi": "(thuộc) nhiệt đới",
+      "es": "tropical"
     },
     "sentence": {
       "text": "Tropical fruit is sold at the market.",
@@ -8076,7 +8300,8 @@
       "zh": "轿车；三厢车",
       "ko": "세단, 승용차",
       "ja": "セダン",
-      "vi": "xe sedan, xe hơi bốn cửa"
+      "vi": "xe sedan, xe hơi bốn cửa",
+      "es": "sedán"
     },
     "sentence": {
       "text": "A black sedan is waiting in front of the hotel.",
@@ -8112,7 +8337,8 @@
       "zh": "退款",
       "ko": "환불",
       "ja": "返金、払い戻し",
-      "vi": "tiền hoàn lại, khoản hoàn tiền"
+      "vi": "tiền hoàn lại, khoản hoàn tiền",
+      "es": "reembolso, devolución"
     },
     "sentence": {
       "text": "A customer is returning a shirt and getting a refund.",
@@ -8148,7 +8374,8 @@
       "zh": "店员；售货员",
       "ko": "점원, 판매원",
       "ja": "店員",
-      "vi": "nhân viên bán hàng"
+      "vi": "nhân viên bán hàng",
+      "es": "vendedor/a, dependiente/a"
     },
     "sentence": {
       "text": "A clerk is helping a customer find the right size.",
@@ -8184,7 +8411,8 @@
       "zh": "收据；小票",
       "ko": "영수증",
       "ja": "レシート、領収書",
-      "vi": "biên lai, hóa đơn"
+      "vi": "biên lai, hóa đơn",
+      "es": "recibo, comprobante"
     },
     "sentence": {
       "text": "The shop assistant is handing a receipt to a customer.",
@@ -8220,7 +8448,8 @@
       "zh": "保修；保修单",
       "ko": "품질 보증, 보증서",
       "ja": "（製品の）保証、保証書",
-      "vi": "bảo hành, phiếu bảo hành"
+      "vi": "bảo hành, phiếu bảo hành",
+      "es": "garantía"
     },
     "sentence": {
       "text": "She is showing the warranty card to the repair worker.",
@@ -8256,7 +8485,8 @@
       "zh": "商品；货物",
       "ko": "상품, 물품",
       "ja": "商品",
-      "vi": "hàng hóa"
+      "vi": "hàng hóa",
+      "es": "mercancía, mercadería"
     },
     "sentence": {
       "text": "The staff are arranging new merchandise on the shelves.",
@@ -8292,7 +8522,8 @@
       "zh": "优惠券；折价券",
       "ko": "쿠폰, 할인권",
       "ja": "クーポン、割引券",
-      "vi": "phiếu giảm giá"
+      "vi": "phiếu giảm giá",
+      "es": "cupón"
     },
     "sentence": {
       "text": "She is using a coupon at the register.",
@@ -8328,7 +8559,8 @@
       "zh": "（家用）电器；器具",
       "ko": "가전제품, 가정용 기기",
       "ja": "家電製品、電化製品",
-      "vi": "đồ điện gia dụng, thiết bị gia dụng"
+      "vi": "đồ điện gia dụng, thiết bị gia dụng",
+      "es": "electrodoméstico, aparato"
     },
     "sentence": {
       "text": "A couple is shopping for kitchen appliances.",
@@ -8364,7 +8596,8 @@
       "zh": "超市",
       "ko": "슈퍼마켓",
       "ja": "スーパーマーケット、スーパー",
-      "vi": "siêu thị"
+      "vi": "siêu thị",
+      "es": "supermercado"
     },
     "sentence": {
       "text": "People are buying fresh vegetables at the supermarket.",
@@ -8400,7 +8633,8 @@
       "zh": "购物中心；商场",
       "ko": "쇼핑몰",
       "ja": "ショッピングモール",
-      "vi": "trung tâm thương mại, trung tâm mua sắm"
+      "vi": "trung tâm thương mại, trung tâm mua sắm",
+      "es": "centro comercial"
     },
     "sentence": {
       "text": "Many people are shopping at the mall on the weekend.",
@@ -8436,7 +8670,8 @@
       "zh": "（货架或座位间的）过道；通道",
       "ko": "통로",
       "ja": "（棚や座席の間の）通路",
-      "vi": "lối đi (giữa các kệ, dãy ghế)"
+      "vi": "lối đi (giữa các kệ, dãy ghế)",
+      "es": "pasillo"
     },
     "sentence": {
       "text": "A worker is stocking the shelves in the aisle.",
@@ -8472,7 +8707,8 @@
       "zh": "毛衣",
       "ko": "스웨터",
       "ja": "セーター",
-      "vi": "áo len"
+      "vi": "áo len",
+      "es": "suéter"
     },
     "sentence": {
       "text": "He is trying on a warm sweater in the store.",
@@ -8508,7 +8744,8 @@
       "zh": "便利；方便",
       "ko": "편의, 편리",
       "ja": "便利さ、コンビニエンス",
-      "vi": "sự tiện lợi"
+      "vi": "sự tiện lợi",
+      "es": "comodidad, conveniencia"
     },
     "sentence": {
       "text": "He is buying a coffee at the convenience store.",
@@ -8544,7 +8781,8 @@
       "zh": "珠宝；首饰",
       "ko": "보석, 장신구",
       "ja": "宝飾品、ジュエリー",
-      "vi": "đồ trang sức"
+      "vi": "đồ trang sức",
+      "es": "joyas, joyería"
     },
     "sentence": {
       "text": "She is trying on a ring at the jewelry counter.",
@@ -8580,7 +8818,8 @@
       "zh": "购物者；购物的人",
       "ko": "쇼핑객, 물건 사는 사람",
       "ja": "買い物客",
-      "vi": "người mua sắm"
+      "vi": "người mua sắm",
+      "es": "comprador/a"
     },
     "sentence": {
       "text": "The shoppers are carrying many bags down the street.",
@@ -8616,7 +8855,8 @@
       "zh": "购物车；手推车",
       "ko": "쇼핑 카트, 손수레",
       "ja": "ショッピングカート、カート",
-      "vi": "xe đẩy (mua hàng)"
+      "vi": "xe đẩy (mua hàng)",
+      "es": "carrito de compras"
     },
     "sentence": {
       "text": "He is pushing a full cart to the car.",
@@ -8652,7 +8892,8 @@
       "zh": "食品杂货",
       "ko": "식료품, 잡화",
       "ja": "食料品、日用雑貨",
-      "vi": "thực phẩm, hàng tạp hóa"
+      "vi": "thực phẩm, hàng tạp hóa",
+      "es": "comestibles, víveres"
     },
     "sentence": {
       "text": "He is carrying two bags of groceries into the kitchen.",
@@ -8688,7 +8929,8 @@
       "zh": "书店",
       "ko": "서점",
       "ja": "書店、本屋",
-      "vi": "hiệu sách, nhà sách"
+      "vi": "hiệu sách, nhà sách",
+      "es": "librería"
     },
     "sentence": {
       "text": "The bookstore is full of tall shelves of books.",
@@ -8724,7 +8966,8 @@
       "zh": "售货员；销售员",
       "ko": "판매원",
       "ja": "販売員、店員",
-      "vi": "nhân viên bán hàng"
+      "vi": "nhân viên bán hàng",
+      "es": "vendedor/a, asesor/a de ventas"
     },
     "sentence": {
       "text": "The salesperson is helping a young couple choose furniture.",
@@ -8760,7 +9003,8 @@
       "zh": "卖家；卖方",
       "ko": "판매자, 파는 사람",
       "ja": "売り手",
-      "vi": "người bán"
+      "vi": "người bán",
+      "es": "vendedor/a"
     },
     "sentence": {
       "text": "The seller is giving her old bike to a young man.",
@@ -8796,7 +9040,8 @@
       "zh": "钱包；皮夹",
       "ko": "지갑",
       "ja": "財布、札入れ",
-      "vi": "ví (tiền)"
+      "vi": "ví (tiền)",
+      "es": "billetera"
     },
     "sentence": {
       "text": "He is taking a card out of his wallet.",
@@ -8832,7 +9077,8 @@
       "zh": "收银员",
       "ko": "계산원",
       "ja": "レジ係",
-      "vi": "nhân viên thu ngân"
+      "vi": "nhân viên thu ngân",
+      "es": "cajero/a"
     },
     "sentence": {
       "text": "The cashier is giving the customer her change.",
@@ -8868,7 +9114,8 @@
       "zh": "休闲的；非正式的",
       "ko": "캐주얼한, 격식 없는",
       "ja": "カジュアルな、くだけた",
-      "vi": "thường ngày, giản dị"
+      "vi": "thường ngày, giản dị",
+      "es": "informal, casual"
     },
     "sentence": {
       "text": "They are wearing casual clothes on the weekend.",
@@ -8904,7 +9151,8 @@
       "zh": "衣服；服装",
       "ko": "옷, 의복",
       "ja": "衣服、衣類",
-      "vi": "quần áo, đồ may mặc"
+      "vi": "quần áo, đồ may mặc",
+      "es": "prenda de vestir"
     },
     "sentence": {
       "text": "Each garment is cleaned and hung up carefully.",
@@ -8940,7 +9188,8 @@
       "zh": "展厅；陈列室",
       "ko": "쇼룸, 전시장",
       "ja": "ショールーム、展示室",
-      "vi": "phòng trưng bày"
+      "vi": "phòng trưng bày",
+      "es": "sala de exhibición"
     },
     "sentence": {
       "text": "We are looking at new kitchens in the showroom.",
@@ -8976,7 +9225,8 @@
       "zh": "短缺；不足",
       "ko": "부족, 품귀",
       "ja": "不足、品不足",
-      "vi": "sự thiếu hụt"
+      "vi": "sự thiếu hụt",
+      "es": "escasez, falta"
     },
     "sentence": {
       "text": "There is a shortage of bottled water in the shop.",
@@ -9012,7 +9262,8 @@
       "zh": "耐用的；结实的",
       "ko": "내구성이 좋은, 튼튼한",
       "ja": "丈夫な、長持ちする",
-      "vi": "bền, bền chắc"
+      "vi": "bền, bền chắc",
+      "es": "resistente, duradero"
     },
     "sentence": {
       "text": "This hard case is light but very durable.",
@@ -9048,7 +9299,8 @@
       "zh": "手套",
       "ko": "장갑",
       "ja": "手袋",
-      "vi": "găng tay"
+      "vi": "găng tay",
+      "es": "guante"
     },
     "sentence": {
       "text": "She is putting on her warm gloves.",
@@ -9084,7 +9336,8 @@
       "zh": "五金；五金器具",
       "ko": "철물, 공구류",
       "ja": "金物、工具類",
-      "vi": "(đồ) ngũ kim"
+      "vi": "(đồ) ngũ kim",
+      "es": "artículos de ferretería, ferretería"
     },
     "sentence": {
       "text": "He is buying a hammer at the hardware store.",
@@ -9120,7 +9373,8 @@
       "zh": "小贩；摊贩",
       "ko": "노점상, 행상",
       "ja": "露天商、物売り",
-      "vi": "người bán hàng rong"
+      "vi": "người bán hàng rong",
+      "es": "vendedor/a ambulante"
     },
     "sentence": {
       "text": "A vendor is selling hot corn in the park.",
@@ -9156,7 +9410,8 @@
       "zh": "（女式）手提包",
       "ko": "(여성용) 핸드백",
       "ja": "（女性用の）ハンドバッグ",
-      "vi": "túi xách (nữ)"
+      "vi": "túi xách (nữ)",
+      "es": "bolso"
     },
     "sentence": {
       "text": "She is looking for her keys in her purse.",
@@ -9192,7 +9447,8 @@
       "zh": "报刊亭",
       "ko": "신문 가판대",
       "ja": "新聞売店、ニューススタンド",
-      "vi": "sạp báo"
+      "vi": "sạp báo",
+      "es": "kiosco, puesto de periódicos"
     },
     "sentence": {
       "text": "He buys a newspaper at the newsstand every morning.",
@@ -9228,7 +9484,8 @@
       "zh": "架子；挂架",
       "ko": "걸이, 행거",
       "ja": "ラック、掛け台",
-      "vi": "giá (treo đồ), kệ"
+      "vi": "giá (treo đồ), kệ",
+      "es": "perchero, estante"
     },
     "sentence": {
       "text": "She is hanging new dresses on the rack.",
@@ -9264,7 +9521,8 @@
       "zh": "配饰；饰品",
       "ko": "액세서리, 패션 소품",
       "ja": "（服飾）小物、アクセサリー",
-      "vi": "phụ kiện (thời trang)"
+      "vi": "phụ kiện (thời trang)",
+      "es": "accesorio"
     },
     "sentence": {
       "text": "She is choosing a belt and other accessories.",
@@ -9300,7 +9558,8 @@
       "zh": "篮子；筐",
       "ko": "바구니",
       "ja": "かご、バスケット",
-      "vi": "giỏ, rổ"
+      "vi": "giỏ, rổ",
+      "es": "canasta, cesta"
     },
     "sentence": {
       "text": "She is putting fruit into her basket.",
@@ -9336,7 +9595,8 @@
       "zh": "袖子",
       "ko": "소매",
       "ja": "袖",
-      "vi": "tay áo"
+      "vi": "tay áo",
+      "es": "manga"
     },
     "sentence": {
       "text": "The sleeves of this jacket are too long for her.",
@@ -9372,7 +9632,8 @@
       "zh": "拍卖；拍卖会",
       "ko": "경매",
       "ja": "競売、オークション",
-      "vi": "cuộc đấu giá"
+      "vi": "cuộc đấu giá",
+      "es": "subasta, remate"
     },
     "sentence": {
       "text": "The painting is being sold at an auction.",
@@ -9408,7 +9669,8 @@
       "zh": "优雅的；高雅的",
       "ko": "우아한, 품위 있는",
       "ja": "優雅な、上品な",
-      "vi": "thanh lịch, tao nhã"
+      "vi": "thanh lịch, tao nhã",
+      "es": "elegante"
     },
     "sentence": {
       "text": "She looks elegant in her long green dress.",
@@ -9444,7 +9706,8 @@
       "zh": "袜子",
       "ko": "양말",
       "ja": "靴下",
-      "vi": "tất, vớ"
+      "vi": "tất, vớ",
+      "es": "calcetín"
     },
     "sentence": {
       "text": "He is putting on a pair of warm socks.",
@@ -9480,7 +9743,8 @@
       "zh": "收银台；结账处",
       "ko": "계산대",
       "ja": "レジ、会計カウンター",
-      "vi": "quầy thanh toán"
+      "vi": "quầy thanh toán",
+      "es": "caja"
     },
     "sentence": {
       "text": "There is a long line at the checkout.",
@@ -9516,7 +9780,8 @@
       "zh": "围巾",
       "ko": "목도리, 스카프",
       "ja": "マフラー、スカーフ",
-      "vi": "khăn quàng (cổ)"
+      "vi": "khăn quàng (cổ)",
+      "es": "bufanda"
     },
     "sentence": {
       "text": "She is wrapping a scarf around her neck.",
@@ -9552,7 +9817,8 @@
       "zh": "（用机器）售卖；出售",
       "ko": "(자판기로) 팔다, 판매하다",
       "ja": "（自動販売機で）売る、販売する",
-      "vi": "bán (bằng máy bán hàng tự động)"
+      "vi": "bán (bằng máy bán hàng tự động)",
+      "es": "vender, expender"
     },
     "sentence": {
       "text": "This machine vends cold drinks all day.",
@@ -9588,7 +9854,8 @@
       "zh": "化妆品",
       "ko": "화장품",
       "ja": "化粧品",
-      "vi": "mỹ phẩm"
+      "vi": "mỹ phẩm",
+      "es": "cosmético, producto de belleza"
     },
     "sentence": {
       "text": "She is trying cosmetics at the store.",
@@ -9624,7 +9891,8 @@
       "zh": "古董；古玩",
       "ko": "골동품",
       "ja": "骨董品、アンティーク",
-      "vi": "đồ cổ"
+      "vi": "đồ cổ",
+      "es": "antigüedad, pieza antigua"
     },
     "sentence": {
       "text": "This old chair is a fine antique.",
@@ -9660,7 +9928,8 @@
       "zh": "（在店里）随便看看；闲逛",
       "ko": "(가게에서) 구경하다, 둘러보다",
       "ja": "（店の商品を）見て回る、ぶらぶら見る",
-      "vi": "dạo xem (hàng), xem lướt"
+      "vi": "dạo xem (hàng), xem lướt",
+      "es": "curiosear, mirar"
     },
     "sentence": {
       "text": "She likes to browse in small shops.",
@@ -9696,7 +9965,8 @@
       "zh": "布料；织物",
       "ko": "천, 직물",
       "ja": "布地、生地",
-      "vi": "vải"
+      "vi": "vải",
+      "es": "tela"
     },
     "sentence": {
       "text": "She is choosing fabric for new curtains.",
@@ -9732,7 +10002,8 @@
       "zh": "汽车经销店；经销商",
       "ko": "(자동차) 대리점",
       "ja": "（自動車の）販売店、ディーラー",
-      "vi": "đại lý (ô tô)"
+      "vi": "đại lý (ô tô)",
+      "es": "concesionario, agencia de autos"
     },
     "sentence": {
       "text": "She is buying a new car at the dealership.",
@@ -9768,7 +10039,8 @@
       "zh": "平装书；简装书",
       "ko": "페이퍼백, 종이 표지 책",
       "ja": "ペーパーバック、ソフトカバーの本",
-      "vi": "sách bìa mềm"
+      "vi": "sách bìa mềm",
+      "es": "libro de bolsillo, libro de tapa blanda"
     },
     "sentence": {
       "text": "She always takes a paperback to the beach.",
@@ -9804,7 +10076,8 @@
       "zh": "条纹；色条",
       "ko": "줄무늬, 줄",
       "ja": "しま、ストライプ",
-      "vi": "sọc, vệt (màu)"
+      "vi": "sọc, vệt (màu)",
+      "es": "franja, raya"
     },
     "sentence": {
       "text": "He is painting a blue stripe on the wall.",
@@ -9840,7 +10113,8 @@
       "zh": "商人；批发商",
       "ko": "상인",
       "ja": "商人",
-      "vi": "thương nhân, nhà buôn"
+      "vi": "thương nhân, nhà buôn",
+      "es": "comerciante, mercader"
     },
     "sentence": {
       "text": "The spice merchant has many customers today.",
@@ -9876,7 +10150,8 @@
       "zh": "裁缝",
       "ko": "재단사",
       "ja": "仕立屋、テーラー",
-      "vi": "thợ may"
+      "vi": "thợ may",
+      "es": "sastre"
     },
     "sentence": {
       "text": "The tailor is making the trousers shorter.",
@@ -9912,7 +10187,8 @@
       "zh": "（一套）服装；全套衣服",
       "ko": "(한 벌의) 옷, 의상",
       "ja": "衣装一式、コーディネート",
-      "vi": "bộ trang phục, bộ đồ"
+      "vi": "bộ trang phục, bộ đồ",
+      "es": "conjunto, atuendo"
     },
     "sentence": {
       "text": "She is wearing a new outfit to the party.",
@@ -9948,7 +10224,8 @@
       "zh": "项链",
       "ko": "목걸이",
       "ja": "ネックレス",
-      "vi": "dây chuyền, vòng cổ"
+      "vi": "dây chuyền, vòng cổ",
+      "es": "collar"
     },
     "sentence": {
       "text": "Her friend is helping her put on a necklace.",
@@ -9984,7 +10261,8 @@
       "zh": "羊毛",
       "ko": "양모, 양털",
       "ja": "羊毛、ウール",
-      "vi": "len, lông cừu"
+      "vi": "len, lông cừu",
+      "es": "lana"
     },
     "sentence": {
       "text": "The farmer is holding a pile of soft wool.",
@@ -10020,7 +10298,8 @@
       "zh": "钻石",
       "ko": "다이아몬드",
       "ja": "ダイヤモンド",
-      "vi": "kim cương"
+      "vi": "kim cương",
+      "es": "diamante"
     },
     "sentence": {
       "text": "The jeweler is looking closely at a diamond.",
@@ -10056,7 +10335,8 @@
       "zh": "牛仔裤",
       "ko": "청바지",
       "ja": "ジーンズ、ジーパン",
-      "vi": "quần jean, quần bò"
+      "vi": "quần jean, quần bò",
+      "es": "jeans"
     },
     "sentence": {
       "text": "He is folding jeans on the table.",
@@ -10092,7 +10372,8 @@
       "zh": "雨衣",
       "ko": "비옷, 우비",
       "ja": "レインコート",
-      "vi": "áo mưa"
+      "vi": "áo mưa",
+      "es": "impermeable"
     },
     "sentence": {
       "text": "She is wearing a yellow raincoat in the rain.",
@@ -10128,7 +10409,8 @@
       "zh": "美发店；发廊",
       "ko": "미용실",
       "ja": "美容院、ヘアサロン",
-      "vi": "tiệm làm tóc, salon tóc"
+      "vi": "tiệm làm tóc, salon tóc",
+      "es": "salón de belleza, peluquería"
     },
     "sentence": {
       "text": "She is getting her hair cut at the salon.",
@@ -10164,7 +10446,8 @@
       "zh": "缝；缝制",
       "ko": "꿰매다, 바느질하다",
       "ja": "縫う、縫い付ける",
-      "vi": "khâu, may"
+      "vi": "khâu, may",
+      "es": "coser"
     },
     "sentence": {
       "text": "She is sewing a button onto the shirt.",
@@ -10200,7 +10483,8 @@
       "zh": "手表",
       "ko": "손목시계",
       "ja": "腕時計",
-      "vi": "đồng hồ đeo tay"
+      "vi": "đồng hồ đeo tay",
+      "es": "reloj de pulsera, reloj"
     },
     "sentence": {
       "text": "He looks at his wristwatch on the street.",
@@ -10236,7 +10520,8 @@
       "zh": "鞋类",
       "ko": "신발류",
       "ja": "履物、靴類",
-      "vi": "giày dép"
+      "vi": "giày dép",
+      "es": "calzado"
     },
     "sentence": {
       "text": "This shop sells all kinds of footwear.",
@@ -10272,7 +10557,8 @@
       "zh": "预订；预约",
       "ko": "예약",
       "ja": "予約",
-      "vi": "sự đặt chỗ (trước)"
+      "vi": "sự đặt chỗ (trước)",
+      "es": "reserva, reservación"
     },
     "sentence": {
       "text": "We have a reservation for two at eight.",
@@ -10308,7 +10594,8 @@
       "zh": "正午；中午十二点",
       "ko": "정오, 낮 12시",
       "ja": "正午、昼の12時",
-      "vi": "giữa trưa, 12 giờ trưa"
+      "vi": "giữa trưa, 12 giờ trưa",
+      "es": "mediodía"
     },
     "sentence": {
       "text": "The workers have lunch at noon.",
@@ -10344,7 +10631,8 @@
       "zh": "（男）服务员",
       "ko": "웨이터, (남자) 종업원",
       "ja": "ウェイター、（男性の）給仕係",
-      "vi": "bồi bàn (nam), nam phục vụ"
+      "vi": "bồi bàn (nam), nam phục vụ",
+      "es": "mesero"
     },
     "sentence": {
       "text": "The waiter is bringing our food to the table.",
@@ -10380,7 +10668,8 @@
       "zh": "（自助式）食堂；自助餐厅",
       "ko": "구내식당",
       "ja": "（セルフサービスの）食堂、カフェテリア",
-      "vi": "căng tin, nhà ăn"
+      "vi": "căng tin, nhà ăn",
+      "es": "comedor, cafetería"
     },
     "sentence": {
       "text": "Several employees are having lunch together in the company cafeteria.",
@@ -10416,7 +10705,8 @@
       "zh": "厨师；主厨",
       "ko": "요리사, 주방장",
       "ja": "シェフ、料理長",
-      "vi": "đầu bếp"
+      "vi": "đầu bếp",
+      "es": "chef, cocinero/a"
     },
     "sentence": {
       "text": "The chef is cutting vegetables in the restaurant kitchen.",
@@ -10452,7 +10742,8 @@
       "zh": "户外的；露天的",
       "ko": "야외의",
       "ja": "屋外の、野外の",
-      "vi": "ngoài trời"
+      "vi": "ngoài trời",
+      "es": "al aire libre, exterior"
     },
     "sentence": {
       "text": "We are having lunch at an outdoor table.",
@@ -10488,7 +10779,8 @@
       "zh": "用餐；进餐",
       "ko": "식사하다, 정찬을 들다",
       "ja": "食事をする、ディナーをとる",
-      "vi": "dùng bữa (tối)"
+      "vi": "dùng bữa (tối)",
+      "es": "cenar"
     },
     "sentence": {
       "text": "They are dining by candlelight tonight.",
@@ -10524,7 +10816,8 @@
       "zh": "咖啡馆；小餐馆",
       "ko": "카페",
       "ja": "カフェ、喫茶店",
-      "vi": "quán cà phê"
+      "vi": "quán cà phê",
+      "es": "café, cafetería"
     },
     "sentence": {
       "text": "She is reading at a small café by the window.",
@@ -10560,7 +10853,8 @@
       "zh": "三明治",
       "ko": "샌드위치",
       "ja": "サンドイッチ",
-      "vi": "bánh mì kẹp, bánh sandwich"
+      "vi": "bánh mì kẹp, bánh sandwich",
+      "es": "sándwich"
     },
     "sentence": {
       "text": "He is making a big sandwich for lunch.",
@@ -10596,7 +10890,8 @@
       "zh": "零食；小吃",
       "ko": "간식",
       "ja": "軽食、おやつ",
-      "vi": "đồ ăn vặt, bữa ăn nhẹ"
+      "vi": "đồ ăn vặt, bữa ăn nhẹ",
+      "es": "snack, tentempié"
     },
     "sentence": {
       "text": "They are stopping for a snack on the trail.",
@@ -10632,7 +10927,8 @@
       "zh": "饮料",
       "ko": "음료",
       "ja": "飲み物、飲料",
-      "vi": "đồ uống, thức uống"
+      "vi": "đồ uống, thức uống",
+      "es": "bebida"
     },
     "sentence": {
       "text": "Cold beverages are served at the long table.",
@@ -10668,7 +10964,8 @@
       "zh": "饥饿的；饿的",
       "ko": "배고픈",
       "ja": "空腹の、おなかがすいた",
-      "vi": "đói"
+      "vi": "đói",
+      "es": "hambriento, con hambre"
     },
     "sentence": {
       "text": "He is very hungry after a long day.",
@@ -10704,7 +11001,8 @@
       "zh": "（烹饪）原料；食材",
       "ko": "(요리의) 재료",
       "ja": "（料理の）材料",
-      "vi": "nguyên liệu"
+      "vi": "nguyên liệu",
+      "es": "ingrediente"
     },
     "sentence": {
       "text": "All the ingredients for the cake are on the table.",
@@ -10740,7 +11038,8 @@
       "zh": "甜点；甜食",
       "ko": "디저트, 후식",
       "ja": "デザート",
-      "vi": "món tráng miệng"
+      "vi": "món tráng miệng",
+      "es": "postre"
     },
     "sentence": {
       "text": "We are sharing a chocolate dessert after dinner.",
@@ -10776,7 +11075,8 @@
       "zh": "美味的；可口的",
       "ko": "맛있는",
       "ja": "おいしい",
-      "vi": "ngon"
+      "vi": "ngon",
+      "es": "delicioso, rico"
     },
     "sentence": {
       "text": "The stew tastes delicious.",
@@ -10812,7 +11112,8 @@
       "zh": "女服务员",
       "ko": "웨이트리스, 여종업원",
       "ja": "ウェイトレス",
-      "vi": "nữ phục vụ (bàn)"
+      "vi": "nữ phục vụ (bàn)",
+      "es": "mesera"
     },
     "sentence": {
       "text": "The waitress is pouring more coffee.",
@@ -10848,7 +11149,8 @@
       "zh": "味道；口味",
       "ko": "맛, 풍미",
       "ja": "味、風味、フレーバー",
-      "vi": "hương vị"
+      "vi": "hương vị",
+      "es": "sabor"
     },
     "sentence": {
       "text": "She is choosing her favorite flavor.",
@@ -10884,7 +11186,8 @@
       "zh": "野餐",
       "ko": "소풍, 피크닉",
       "ja": "ピクニック",
-      "vi": "buổi dã ngoại, picnic"
+      "vi": "buổi dã ngoại, picnic",
+      "es": "pícnic"
     },
     "sentence": {
       "text": "They are having a picnic under a big tree.",
@@ -10920,7 +11223,8 @@
       "zh": "食谱；菜谱",
       "ko": "요리법, 레시피",
       "ja": "レシピ、作り方",
-      "vi": "công thức nấu ăn"
+      "vi": "công thức nấu ăn",
+      "es": "receta"
     },
     "sentence": {
       "text": "She is teaching him her old family recipe.",
@@ -10956,7 +11260,8 @@
       "zh": "承办餐饮；提供饮食服务",
       "ko": "(행사에) 음식을 제공하다, 출장 요리를 하다",
       "ja": "（宴会などに）料理を提供する、ケータリングする",
-      "vi": "cung cấp đồ ăn uống (cho sự kiện)"
+      "vi": "cung cấp đồ ăn uống (cho sự kiện)",
+      "es": "encargarse del catering, proveer la comida"
     },
     "sentence": {
       "text": "A small company is catering the wedding.",
@@ -10992,7 +11297,8 @@
       "zh": "顾客；主顾",
       "ko": "손님, 고객",
       "ja": "（店の）客、常連客",
-      "vi": "khách hàng, khách quen"
+      "vi": "khách hàng, khách quen",
+      "es": "cliente"
     },
     "sentence": {
       "text": "Patrons are waiting in line outside the restaurant.",
@@ -11028,7 +11334,8 @@
       "zh": "沙拉",
       "ko": "샐러드",
       "ja": "サラダ",
-      "vi": "món salad, rau trộn"
+      "vi": "món salad, rau trộn",
+      "es": "ensalada"
     },
     "sentence": {
       "text": "He is mixing a big bowl of salad.",
@@ -11064,7 +11371,8 @@
       "zh": "自助餐",
       "ko": "뷔페",
       "ja": "ビュッフェ、バイキング",
-      "vi": "tiệc buffet, tiệc tự chọn"
+      "vi": "tiệc buffet, tiệc tự chọn",
+      "es": "bufé"
     },
     "sentence": {
       "text": "The hotel has a big breakfast buffet.",
@@ -11100,7 +11408,8 @@
       "zh": "冰淇淋",
       "ko": "아이스크림",
       "ja": "アイスクリーム",
-      "vi": "kem"
+      "vi": "kem",
+      "es": "helado"
     },
     "sentence": {
       "text": "They are eating ice cream by the sea.",
@@ -11136,7 +11445,8 @@
       "zh": "汤",
       "ko": "수프, 국",
       "ja": "スープ",
-      "vi": "súp, canh"
+      "vi": "súp, canh",
+      "es": "sopa"
     },
     "sentence": {
       "text": "He is having hot soup on a cold day.",
@@ -11172,7 +11482,8 @@
       "zh": "果汁；汁",
       "ko": "주스, 즙",
       "ja": "ジュース、果汁",
-      "vi": "nước ép"
+      "vi": "nước ép",
+      "es": "jugo"
     },
     "sentence": {
       "text": "She is making fresh orange juice.",
@@ -11208,7 +11519,8 @@
       "zh": "小包；小袋",
       "ko": "(작은) 봉지",
       "ja": "小袋",
-      "vi": "gói nhỏ"
+      "vi": "gói nhỏ",
+      "es": "sobre, paquete pequeño"
     },
     "sentence": {
       "text": "She is pouring a packet of sugar into her tea.",
@@ -11244,7 +11556,8 @@
       "zh": "烤箱",
       "ko": "오븐",
       "ja": "オーブン",
-      "vi": "lò nướng"
+      "vi": "lò nướng",
+      "es": "horno"
     },
     "sentence": {
       "text": "He is taking the potatoes out of the oven.",
@@ -11280,7 +11593,8 @@
       "zh": "冰箱",
       "ko": "냉장고",
       "ja": "冷蔵庫",
-      "vi": "tủ lạnh"
+      "vi": "tủ lạnh",
+      "es": "refrigerador"
     },
     "sentence": {
       "text": "She is putting the milk in the refrigerator.",
@@ -11316,7 +11630,8 @@
       "zh": "素食者；吃素的人",
       "ko": "채식주의자",
       "ja": "ベジタリアン、菜食主義者",
-      "vi": "người ăn chay"
+      "vi": "người ăn chay",
+      "es": "vegetariano/a"
     },
     "sentence": {
       "text": "She is a vegetarian, so she does not eat meat.",
@@ -11352,7 +11667,8 @@
       "zh": "餐饮承办人；餐饮服务商",
       "ko": "출장 요리사, 출장 요리 업체",
       "ja": "ケータリング業者、仕出し屋",
-      "vi": "người cung cấp dịch vụ ăn uống"
+      "vi": "người cung cấp dịch vụ ăn uống",
+      "es": "proveedor/a de catering, empresa de banquetes"
     },
     "sentence": {
       "text": "The caterer is packing lunches for a big meeting.",
@@ -11388,7 +11704,8 @@
       "zh": "番茄；西红柿",
       "ko": "토마토",
       "ja": "トマト",
-      "vi": "cà chua"
+      "vi": "cà chua",
+      "es": "tomate, jitomate"
     },
     "sentence": {
       "text": "She is picking ripe tomatoes in the garden.",
@@ -11424,7 +11741,8 @@
       "zh": "托盘",
       "ko": "쟁반",
       "ja": "トレー、お盆",
-      "vi": "khay"
+      "vi": "khay",
+      "es": "bandeja, charola"
     },
     "sentence": {
       "text": "He is bringing her breakfast on a tray.",
@@ -11460,7 +11778,8 @@
       "zh": "比萨饼；披萨",
       "ko": "피자",
       "ja": "ピザ",
-      "vi": "bánh pizza"
+      "vi": "bánh pizza",
+      "es": "pizza"
     },
     "sentence": {
       "text": "The friends are sharing a large pizza.",
@@ -11496,7 +11815,8 @@
       "zh": "烘焙；烤",
       "ko": "(빵 등을) 굽다",
       "ja": "（パンなどを）焼く",
-      "vi": "nướng (bánh)"
+      "vi": "nướng (bánh)",
+      "es": "hornear"
     },
     "sentence": {
       "text": "She baked fresh bread this morning.",
@@ -11532,7 +11852,8 @@
       "zh": "矿物；矿物质",
       "ko": "미네랄, 광물",
       "ja": "ミネラル、鉱物",
-      "vi": "khoáng chất"
+      "vi": "khoáng chất",
+      "es": "mineral"
     },
     "sentence": {
       "text": "He is pouring a glass of mineral water.",
@@ -11568,7 +11889,8 @@
       "zh": "午饭时间；午餐时间",
       "ko": "점심시간",
       "ja": "昼食の時間、昼休み",
-      "vi": "giờ ăn trưa"
+      "vi": "giờ ăn trưa",
+      "es": "hora del almuerzo, hora de comer"
     },
     "sentence": {
       "text": "It is lunchtime, and the office workers are eating together.",
@@ -11604,7 +11926,8 @@
       "zh": "就餐者；用餐的客人",
       "ko": "식사하는 사람, 식사 손님",
       "ja": "（レストランの）食事客",
-      "vi": "thực khách"
+      "vi": "thực khách",
+      "es": "comensal"
     },
     "sentence": {
       "text": "The diners are enjoying dinner by the river.",
@@ -11640,7 +11963,8 @@
       "zh": "苹果",
       "ko": "사과",
       "ja": "りんご",
-      "vi": "quả táo"
+      "vi": "quả táo",
+      "es": "manzana"
     },
     "sentence": {
       "text": "She is peeling an apple in one long strip.",
@@ -11676,7 +12000,8 @@
       "zh": "烹饪的",
       "ko": "요리의",
       "ja": "料理の",
-      "vi": "(thuộc về) ẩm thực, nấu nướng"
+      "vi": "(thuộc về) ẩm thực, nấu nướng",
+      "es": "culinario, de cocina"
     },
     "sentence": {
       "text": "She is a student at a culinary school.",
@@ -11712,7 +12037,8 @@
       "zh": "派；馅饼",
       "ko": "파이",
       "ja": "パイ",
-      "vi": "bánh pie, bánh nướng có nhân"
+      "vi": "bánh pie, bánh nướng có nhân",
+      "es": "tarta"
     },
     "sentence": {
       "text": "She is cutting the warm pie.",
@@ -11748,7 +12074,8 @@
       "zh": "糖果",
       "ko": "사탕",
       "ja": "キャンディー、（甘い）お菓子",
-      "vi": "kẹo"
+      "vi": "kẹo",
+      "es": "dulces, caramelos"
     },
     "sentence": {
       "text": "He is filling a paper bag with candy.",
@@ -11784,7 +12111,8 @@
       "zh": "饼干；曲奇",
       "ko": "쿠키",
       "ja": "クッキー",
-      "vi": "bánh quy"
+      "vi": "bánh quy",
+      "es": "galleta"
     },
     "sentence": {
       "text": "He is dipping a cookie in his milk.",
@@ -11820,7 +12148,8 @@
       "zh": "主菜",
       "ko": "주요리, 메인 요리",
       "ja": "メインディッシュ、主菜",
-      "vi": "món chính"
+      "vi": "món chính",
+      "es": "plato principal, plato fuerte"
     },
     "sentence": {
       "text": "Her entrée is salmon with rice and vegetables.",
@@ -11856,7 +12185,8 @@
       "zh": "炸；煎",
       "ko": "(기름에) 튀기다, 부치다",
       "ja": "（油で）揚げる、炒める",
-      "vi": "chiên, rán"
+      "vi": "chiên, rán",
+      "es": "freír"
     },
     "sentence": {
       "text": "He is frying potatoes in hot oil.",
@@ -11892,7 +12222,8 @@
       "zh": "平底锅；（长柄）锅",
       "ko": "프라이팬, 냄비",
       "ja": "フライパン、片手鍋",
-      "vi": "chảo, nồi (có cán)"
+      "vi": "chảo, nồi (có cán)",
+      "es": "sartén"
     },
     "sentence": {
       "text": "She is flipping a pancake in the pan.",
@@ -11928,7 +12259,8 @@
       "zh": "意大利面；意面",
       "ko": "파스타",
       "ja": "パスタ",
-      "vi": "mì Ý, pasta"
+      "vi": "mì Ý, pasta",
+      "es": "pasta"
     },
     "sentence": {
       "text": "They are making fresh pasta at home.",
@@ -11964,7 +12296,8 @@
       "zh": "洒出；溢出",
       "ko": "엎지르다, 쏟다",
       "ja": "こぼす",
-      "vi": "làm đổ, làm tràn"
+      "vi": "làm đổ, làm tràn",
+      "es": "derramar"
     },
     "sentence": {
       "text": "He spilled his coffee on the table.",
@@ -12000,7 +12333,8 @@
       "zh": "面包店；烘焙坊",
       "ko": "빵집, 제과점",
       "ja": "パン屋、ベーカリー",
-      "vi": "tiệm bánh"
+      "vi": "tiệm bánh",
+      "es": "panadería"
     },
     "sentence": {
       "text": "A customer is buying bread at the bakery.",
@@ -12036,7 +12370,8 @@
       "zh": "纸盒；（食品）包装盒",
       "ko": "(종이) 팩, 상자",
       "ja": "（紙の）パック、箱",
-      "vi": "hộp (giấy)"
+      "vi": "hộp (giấy)",
+      "es": "caja, cartón"
     },
     "sentence": {
       "text": "She is taking an egg out of the carton.",
@@ -12072,7 +12407,8 @@
       "zh": "豆；豆子",
       "ko": "콩",
       "ja": "豆",
-      "vi": "đậu, hạt đậu"
+      "vi": "đậu, hạt đậu",
+      "es": "frijol, poroto"
     },
     "sentence": {
       "text": "She is scooping red beans into a bag.",
@@ -12108,7 +12444,8 @@
       "zh": "口香糖",
       "ko": "껌",
       "ja": "ガム",
-      "vi": "kẹo cao su"
+      "vi": "kẹo cao su",
+      "es": "chicle, goma de mascar"
     },
     "sentence": {
       "text": "She is blowing a bubble with her gum.",
@@ -12144,7 +12481,8 @@
       "zh": "牛排；（鱼、肉的）厚片",
       "ko": "스테이크",
       "ja": "ステーキ",
-      "vi": "bít tết"
+      "vi": "bít tết",
+      "es": "bistec, filete"
     },
     "sentence": {
       "text": "He is cutting his steak.",
@@ -12180,7 +12518,8 @@
       "zh": "烧烤聚会；户外烧烤",
       "ko": "바비큐 (파티)",
       "ja": "バーベキュー",
-      "vi": "tiệc nướng ngoài trời"
+      "vi": "tiệc nướng ngoài trời",
+      "es": "parrillada, asado"
     },
     "sentence": {
       "text": "The neighbors are having a barbecue in the backyard.",
@@ -12216,7 +12555,8 @@
       "zh": "冷藏箱；保温箱",
       "ko": "아이스박스",
       "ja": "クーラーボックス",
-      "vi": "thùng giữ lạnh, thùng đá"
+      "vi": "thùng giữ lạnh, thùng đá",
+      "es": "hielera, caja térmica"
     },
     "sentence": {
       "text": "He is taking a cold drink from the cooler.",
@@ -12252,7 +12592,8 @@
       "zh": "（在烤架上）烤；烧烤",
       "ko": "(그릴에) 굽다",
       "ja": "（網・グリルで）焼く",
-      "vi": "nướng (trên vỉ)"
+      "vi": "nướng (trên vỉ)",
+      "es": "asar a la parrilla"
     },
     "sentence": {
       "text": "She is grilling fish and vegetables.",
@@ -12288,7 +12629,8 @@
       "zh": "计时器；定时器",
       "ko": "타이머",
       "ja": "タイマー",
-      "vi": "đồng hồ hẹn giờ"
+      "vi": "đồng hồ hẹn giờ",
+      "es": "temporizador"
     },
     "sentence": {
       "text": "She is using a timer for her tea.",
@@ -12324,7 +12666,8 @@
       "zh": "汉堡包；汉堡",
       "ko": "햄버거",
       "ja": "ハンバーガー",
-      "vi": "bánh hamburger"
+      "vi": "bánh hamburger",
+      "es": "hamburguesa"
     },
     "sentence": {
       "text": "He is eating a big hamburger.",
@@ -12360,7 +12703,8 @@
       "zh": "爆米花",
       "ko": "팝콘",
       "ja": "ポップコーン",
-      "vi": "bỏng ngô, bắp rang"
+      "vi": "bỏng ngô, bắp rang",
+      "es": "palomitas de maíz"
     },
     "sentence": {
       "text": "They are sharing popcorn at the movies.",
@@ -12396,7 +12740,8 @@
       "zh": "面包师；烘焙师",
       "ko": "제빵사",
       "ja": "パン職人",
-      "vi": "thợ làm bánh"
+      "vi": "thợ làm bánh",
+      "es": "panadero/a"
     },
     "sentence": {
       "text": "The baker starts work before sunrise.",
@@ -12432,7 +12777,8 @@
       "zh": "面粉",
       "ko": "밀가루",
       "ja": "小麦粉",
-      "vi": "bột mì"
+      "vi": "bột mì",
+      "es": "harina"
     },
     "sentence": {
       "text": "She is adding flour to the bowl.",
@@ -12468,7 +12814,8 @@
       "zh": "微波炉",
       "ko": "전자레인지",
       "ja": "電子レンジ",
-      "vi": "lò vi sóng"
+      "vi": "lò vi sóng",
+      "es": "microondas"
     },
     "sentence": {
       "text": "She is warming milk in the microwave.",
@@ -12504,7 +12851,8 @@
       "zh": "酥皮点心；糕点",
       "ko": "페이스트리",
       "ja": "ペストリー、洋菓子",
-      "vi": "bánh ngọt (nhỏ)"
+      "vi": "bánh ngọt (nhỏ)",
+      "es": "pastelito"
     },
     "sentence": {
       "text": "He is filling the pastries with cream.",
@@ -12540,7 +12888,8 @@
       "zh": "海鲜",
       "ko": "해산물",
       "ja": "シーフード、魚介類",
-      "vi": "hải sản"
+      "vi": "hải sản",
+      "es": "mariscos"
     },
     "sentence": {
       "text": "They are sharing a big plate of seafood.",
@@ -12576,7 +12925,8 @@
       "zh": "黄油",
       "ko": "버터",
       "ja": "バター",
-      "vi": "bơ"
+      "vi": "bơ",
+      "es": "mantequilla"
     },
     "sentence": {
       "text": "She is spreading butter on her toast.",
@@ -12612,7 +12962,8 @@
       "zh": "烹饪书",
       "ko": "요리책",
       "ja": "料理本、レシピ本",
-      "vi": "sách dạy nấu ăn"
+      "vi": "sách dạy nấu ăn",
+      "es": "libro de cocina, recetario"
     },
     "sentence": {
       "text": "He is cooking from a new cookbook.",
@@ -12648,7 +12999,8 @@
       "zh": "好吃的；美味的",
       "ko": "맛있는",
       "ja": "おいしい",
-      "vi": "ngon"
+      "vi": "ngon",
+      "es": "sabroso, rico"
     },
     "sentence": {
       "text": "The noodles are very tasty.",
@@ -12684,7 +13036,8 @@
       "zh": "开胃菜；前菜",
       "ko": "애피타이저, 전채 요리",
       "ja": "前菜",
-      "vi": "món khai vị"
+      "vi": "món khai vị",
+      "es": "entrada, aperitivo"
     },
     "sentence": {
       "text": "They are sharing appetizers before dinner.",
@@ -12720,7 +13073,8 @@
       "zh": "甜甜圈",
       "ko": "도넛",
       "ja": "ドーナツ",
-      "vi": "bánh donut, bánh vòng"
+      "vi": "bánh donut, bánh vòng",
+      "es": "dona, rosquilla"
     },
     "sentence": {
       "text": "He is eating a donut on the way to work.",
@@ -12756,7 +13110,8 @@
       "zh": "叉子；餐叉",
       "ko": "포크",
       "ja": "フォーク",
-      "vi": "nĩa"
+      "vi": "nĩa",
+      "es": "tenedor"
     },
     "sentence": {
       "text": "He is putting a fork next to each plate.",
@@ -12792,7 +13147,8 @@
       "zh": "胡椒；胡椒粉",
       "ko": "후추",
       "ja": "コショウ",
-      "vi": "hạt tiêu, tiêu"
+      "vi": "hạt tiêu, tiêu",
+      "es": "pimienta"
     },
     "sentence": {
       "text": "He is putting pepper on his eggs.",
@@ -12828,7 +13184,8 @@
       "zh": "桌布",
       "ko": "식탁보, 테이블보",
       "ja": "テーブルクロス",
-      "vi": "khăn trải bàn"
+      "vi": "khăn trải bàn",
+      "es": "mantel"
     },
     "sentence": {
       "text": "They are spreading a white tablecloth over the table.",
@@ -12864,7 +13221,8 @@
       "zh": "口渴的",
       "ko": "목마른",
       "ja": "のどが渇いた",
-      "vi": "khát nước"
+      "vi": "khát nước",
+      "es": "sediento, con sed"
     },
     "sentence": {
       "text": "He is very thirsty after his run.",
@@ -12900,7 +13258,8 @@
       "zh": "金枪鱼",
       "ko": "참치",
       "ja": "マグロ",
-      "vi": "cá ngừ"
+      "vi": "cá ngừ",
+      "es": "atún"
     },
     "sentence": {
       "text": "The fishermen are lifting a large tuna.",
@@ -12936,7 +13295,8 @@
       "zh": "自制的；家里做的",
       "ko": "집에서 만든, 수제의",
       "ja": "手作りの、自家製の",
-      "vi": "tự làm, nhà làm"
+      "vi": "tự làm, nhà làm",
+      "es": "casero, hecho en casa"
     },
     "sentence": {
       "text": "She is bringing homemade bread to her new neighbor.",
@@ -12972,7 +13332,8 @@
       "zh": "商品；货品",
       "ko": "상품, 물품",
       "ja": "商品、品物",
-      "vi": "hàng hóa"
+      "vi": "hàng hóa",
+      "es": "productos, mercancía"
     },
     "sentence": {
       "text": "The goods on the table are all handmade.",
@@ -13008,7 +13369,8 @@
       "zh": "（一批）货物",
       "ko": "화물, 배송품",
       "ja": "（一度に送られる）荷物、積み荷",
-      "vi": "lô hàng"
+      "vi": "lô hàng",
+      "es": "cargamento, envío"
     },
     "sentence": {
       "text": "A shipment of fruit has just arrived.",
@@ -13044,7 +13406,8 @@
       "zh": "存货清单；（库存）盘点",
       "ko": "재고 목록, 재고 조사",
       "ja": "在庫一覧、棚卸し",
-      "vi": "việc kiểm kê, danh sách hàng tồn kho"
+      "vi": "việc kiểm kê, danh sách hàng tồn kho",
+      "es": "inventario"
     },
     "sentence": {
       "text": "They are taking inventory of the jars.",
@@ -13080,7 +13443,8 @@
       "zh": "仓库",
       "ko": "창고",
       "ja": "倉庫",
-      "vi": "nhà kho"
+      "vi": "nhà kho",
+      "es": "almacén, bodega"
     },
     "sentence": {
       "text": "Boxes have been placed on tall shelves in the warehouse.",
@@ -13116,7 +13480,8 @@
       "zh": "检查；检验",
       "ko": "검사, 점검",
       "ja": "検査、点検",
-      "vi": "sự kiểm tra, cuộc kiểm tra"
+      "vi": "sự kiểm tra, cuộc kiểm tra",
+      "es": "inspección, revisión"
     },
     "sentence": {
       "text": "The officer is doing an inspection of the crates.",
@@ -13152,7 +13517,8 @@
       "zh": "收件人；接受者",
       "ko": "수령인, 받는 사람",
       "ja": "受取人、受け取る人",
-      "vi": "người nhận"
+      "vi": "người nhận",
+      "es": "destinatario/a, receptor/a"
     },
     "sentence": {
       "text": "The recipient is happy with the flowers.",
@@ -13188,7 +13554,8 @@
       "zh": "集装箱",
       "ko": "컨테이너",
       "ja": "コンテナ",
-      "vi": "công-te-nơ"
+      "vi": "công-te-nơ",
+      "es": "contenedor"
     },
     "sentence": {
       "text": "The container is being lifted onto the ship.",
@@ -13224,7 +13591,8 @@
       "zh": "分发；配送",
       "ko": "배송, 유통",
       "ja": "配送、流通",
-      "vi": "sự phân phối"
+      "vi": "sự phân phối",
+      "es": "distribución"
     },
     "sentence": {
       "text": "This is a large distribution center.",
@@ -13260,7 +13628,8 @@
       "zh": "快递员",
       "ko": "택배 기사, 배송 기사",
       "ja": "配達員、宅配業者",
-      "vi": "nhân viên chuyển phát"
+      "vi": "nhân viên chuyển phát",
+      "es": "repartidor/a, mensajero/a"
     },
     "sentence": {
       "text": "The courier is bringing a package to the office.",
@@ -13296,7 +13665,8 @@
       "zh": "装卸平台；码头",
       "ko": "하역장, 부두",
       "ja": "荷積み場、埠頭",
-      "vi": "khu bốc dỡ hàng, bến cảng"
+      "vi": "khu bốc dỡ hàng, bến cảng",
+      "es": "muelle, andén de carga"
     },
     "sentence": {
       "text": "Workers are moving boxes across the loading dock.",
@@ -13332,7 +13702,8 @@
       "zh": "承运人；邮递员",
       "ko": "운송업자, (우편) 집배원",
       "ja": "運送業者、郵便配達員",
-      "vi": "người vận chuyển, người đưa thư"
+      "vi": "người vận chuyển, người đưa thư",
+      "es": "cartero/a, repartidor/a de correo, transportista"
     },
     "sentence": {
       "text": "The mail carrier is putting letters in the box.",
@@ -13368,7 +13739,8 @@
       "zh": "堆叠；摞起来",
       "ko": "쌓다, 포개다",
       "ja": "積み重ねる",
-      "vi": "xếp chồng"
+      "vi": "xếp chồng",
+      "es": "apilar"
     },
     "sentence": {
       "text": "He is stacking clean plates.",
@@ -13404,7 +13776,8 @@
       "zh": "缺陷；瑕疵",
       "ko": "결함, 흠",
       "ja": "欠陥、きず",
-      "vi": "lỗi, khuyết điểm"
+      "vi": "lỗi, khuyết điểm",
+      "es": "defecto, falla"
     },
     "sentence": {
       "text": "The worker found a defect in the bowl.",
@@ -13440,7 +13813,8 @@
       "zh": "有缺陷的；有毛病的",
       "ko": "결함이 있는",
       "ja": "欠陥のある、不良の",
-      "vi": "bị lỗi"
+      "vi": "bị lỗi",
+      "es": "defectuoso"
     },
     "sentence": {
       "text": "The new shoe is defective.",
@@ -13476,7 +13850,8 @@
       "zh": "使自动化",
       "ko": "자동화하다",
       "ja": "自動化する",
-      "vi": "tự động hóa"
+      "vi": "tự động hóa",
+      "es": "automatizar"
     },
     "sentence": {
       "text": "The company has automated its packing line.",
@@ -13512,7 +13887,8 @@
       "zh": "寄件人；发送者",
       "ko": "보내는 사람, 발신인",
       "ja": "差出人、送り主",
-      "vi": "người gửi"
+      "vi": "người gửi",
+      "es": "remitente"
     },
     "sentence": {
       "text": "The sender is dropping a letter into the box.",
@@ -13548,7 +13924,8 @@
       "zh": "（船、飞机等运载的）货物",
       "ko": "화물, 짐",
       "ja": "貨物、積み荷",
-      "vi": "hàng hóa chuyên chở"
+      "vi": "hàng hóa chuyên chở",
+      "es": "carga, cargamento"
     },
     "sentence": {
       "text": "Workers are loading cargo onto the plane.",
@@ -13584,7 +13961,8 @@
       "zh": "机械的",
       "ko": "기계의, 기계적인",
       "ja": "機械の、機械的な",
-      "vi": "(thuộc) cơ khí"
+      "vi": "(thuộc) cơ khí",
+      "es": "mecánico"
     },
     "sentence": {
       "text": "He is oiling the mechanical parts.",
@@ -13620,7 +13998,8 @@
       "zh": "组装；装配",
       "ko": "조립하다",
       "ja": "組み立てる",
-      "vi": "lắp ráp"
+      "vi": "lắp ráp",
+      "es": "armar, ensamblar"
     },
     "sentence": {
       "text": "He is assembling a new desk.",
@@ -13656,7 +14035,8 @@
       "zh": "故障；失灵",
       "ko": "고장, 오작동",
       "ja": "故障、不具合",
-      "vi": "sự cố, trục trặc (máy móc)"
+      "vi": "sự cố, trục trặc (máy móc)",
+      "es": "falla, avería"
     },
     "sentence": {
       "text": "A malfunction has stopped the machine.",
@@ -13692,7 +14072,8 @@
       "zh": "装配；组装过程",
       "ko": "조립",
       "ja": "組み立て",
-      "vi": "sự lắp ráp, việc lắp ráp"
+      "vi": "sự lắp ráp, việc lắp ráp",
+      "es": "ensamblaje, montaje"
     },
     "sentence": {
       "text": "The workers on the assembly line are building chairs.",
@@ -13728,7 +14109,8 @@
       "zh": "货运；（大宗运输的）货物",
       "ko": "화물, 화물 운송",
       "ja": "貨物、貨物輸送",
-      "vi": "hàng hóa vận chuyển, vận tải hàng hóa"
+      "vi": "hàng hóa vận chuyển, vận tải hàng hóa",
+      "es": "carga, flete"
     },
     "sentence": {
       "text": "A long freight train is passing through the fields.",
@@ -13764,7 +14146,8 @@
       "zh": "包裹",
       "ko": "소포",
       "ja": "小包",
-      "vi": "bưu kiện, gói hàng"
+      "vi": "bưu kiện, gói hàng",
+      "es": "paquete, encomienda"
     },
     "sentence": {
       "text": "She is wrapping a parcel in brown paper.",
@@ -13800,7 +14183,8 @@
       "zh": "邮政的",
       "ko": "우편의, 우체국의",
       "ja": "郵便の",
-      "vi": "(thuộc) bưu điện, bưu chính"
+      "vi": "(thuộc) bưu điện, bưu chính",
+      "es": "postal, de correo"
     },
     "sentence": {
       "text": "The postal worker is taking a box from a customer.",
@@ -13836,7 +14220,8 @@
       "zh": "送信人；信使",
       "ko": "배달원, 전달자",
       "ja": "メッセンジャー、使いの者",
-      "vi": "người đưa tin"
+      "vi": "người đưa tin",
+      "es": "mensajero/a"
     },
     "sentence": {
       "text": "The messenger is riding through the city.",
@@ -13872,7 +14257,8 @@
       "zh": "卸（货）；卸下",
       "ko": "(짐을) 내리다",
       "ja": "（荷を）降ろす",
-      "vi": "dỡ (hàng)"
+      "vi": "dỡ (hàng)",
+      "es": "descargar"
     },
     "sentence": {
       "text": "They are unloading furniture from the van.",
@@ -13908,7 +14294,8 @@
       "zh": "货船；货轮",
       "ko": "화물선",
       "ja": "貨物船",
-      "vi": "tàu chở hàng (đường biển)"
+      "vi": "tàu chở hàng (đường biển)",
+      "es": "carguero, buque de carga"
     },
     "sentence": {
       "text": "A large freighter is crossing the ocean.",
@@ -13944,7 +14331,8 @@
       "zh": "精炼厂；炼油厂",
       "ko": "정제 공장, 정유 공장",
       "ja": "精製所、製油所",
-      "vi": "nhà máy tinh chế, nhà máy lọc dầu"
+      "vi": "nhà máy tinh chế, nhà máy lọc dầu",
+      "es": "refinería"
     },
     "sentence": {
       "text": "The refinery turns oil into fuel.",
@@ -13980,7 +14368,8 @@
       "zh": "（公司的）车队；船队",
       "ko": "(회사의) 보유 차량, 선단",
       "ja": "（会社の）保有車両、船団",
-      "vi": "đội xe, đội tàu"
+      "vi": "đội xe, đội tàu",
+      "es": "flota, flotilla"
     },
     "sentence": {
       "text": "The company has a fleet of white trucks.",
@@ -14016,7 +14405,8 @@
       "zh": "储藏室；库房",
       "ko": "보관실, 저장실",
       "ja": "保管室、物置",
-      "vi": "phòng chứa đồ, phòng kho"
+      "vi": "phòng chứa đồ, phòng kho",
+      "es": "bodega, depósito"
     },
     "sentence": {
       "text": "She is taking supplies from the storeroom.",
@@ -14052,7 +14442,8 @@
       "zh": "技术员；技师",
       "ko": "기술자, 기사",
       "ja": "技術者、技師",
-      "vi": "kỹ thuật viên"
+      "vi": "kỹ thuật viên",
+      "es": "técnico/a"
     },
     "sentence": {
       "text": "A technician is repairing the copy machine in the office.",
@@ -14088,7 +14479,8 @@
       "zh": "车库",
       "ko": "차고",
       "ja": "車庫、ガレージ",
-      "vi": "ga-ra, nhà để xe"
+      "vi": "ga-ra, nhà để xe",
+      "es": "garaje, cochera"
     },
     "sentence": {
       "text": "He keeps his tools in the garage.",
@@ -14124,7 +14516,8 @@
       "zh": "翻修工程；整修",
       "ko": "보수 공사, 개조",
       "ja": "改修、改装（工事）",
-      "vi": "sự cải tạo, việc sửa sang"
+      "vi": "sự cải tạo, việc sửa sang",
+      "es": "remodelación, renovación"
     },
     "sentence": {
       "text": "The kitchen is under renovation.",
@@ -14160,7 +14553,8 @@
       "zh": "替换物；替代品",
       "ko": "교체품, 대체물",
       "ja": "交換品、代わりのもの",
-      "vi": "vật thay thế"
+      "vi": "vật thay thế",
+      "es": "reemplazo, repuesto"
     },
     "sentence": {
       "text": "He is putting in a replacement window.",
@@ -14196,7 +14590,8 @@
       "zh": "电的；电气的",
       "ko": "전기의",
       "ja": "電気の",
-      "vi": "(thuộc về) điện"
+      "vi": "(thuộc về) điện",
+      "es": "eléctrico"
     },
     "sentence": {
       "text": "She is fixing the electrical wires.",
@@ -14232,7 +14627,8 @@
       "zh": "出口",
       "ko": "출구",
       "ja": "出口",
-      "vi": "lối ra"
+      "vi": "lối ra",
+      "es": "salida"
     },
     "sentence": {
       "text": "People are leaving through the exit.",
@@ -14268,7 +14664,8 @@
       "zh": "翻修；翻新",
       "ko": "보수하다, 개조하다",
       "ja": "改修する、改装する",
-      "vi": "cải tạo, sửa sang"
+      "vi": "cải tạo, sửa sang",
+      "es": "renovar, restaurar"
     },
     "sentence": {
       "text": "They are renovating the old house.",
@@ -14304,7 +14701,8 @@
       "zh": "仔细检查；查看",
       "ko": "검사하다, 점검하다",
       "ja": "検査する、点検する",
-      "vi": "kiểm tra (kỹ)"
+      "vi": "kiểm tra (kỹ)",
+      "es": "inspeccionar, revisar"
     },
     "sentence": {
       "text": "A worker is inspecting the engine of a delivery truck.",
@@ -14340,7 +14738,8 @@
       "zh": "机修工；汽车修理工",
       "ko": "정비사",
       "ja": "整備士",
-      "vi": "thợ máy, thợ sửa xe"
+      "vi": "thợ máy, thợ sửa xe",
+      "es": "mecánico/a"
     },
     "sentence": {
       "text": "The mechanic is fixing a car.",
@@ -14376,7 +14775,8 @@
       "zh": "建筑师",
       "ko": "건축가",
       "ja": "建築家",
-      "vi": "kiến trúc sư"
+      "vi": "kiến trúc sư",
+      "es": "arquitecto/a"
     },
     "sentence": {
       "text": "The architect is showing a model of the house.",
@@ -14412,7 +14812,8 @@
       "zh": "承包商；承包人",
       "ko": "도급업자, 시공업자",
       "ja": "請負業者、工事業者",
-      "vi": "nhà thầu"
+      "vi": "nhà thầu",
+      "es": "contratista"
     },
     "sentence": {
       "text": "The contractor is shaking hands with the owner.",
@@ -14448,7 +14849,8 @@
       "zh": "清洁工",
       "ko": "청소원, 미화원",
       "ja": "清掃員",
-      "vi": "nhân viên vệ sinh, người dọn dẹp"
+      "vi": "nhân viên vệ sinh, người dọn dẹp",
+      "es": "empleado/a de limpieza, limpiador/a"
     },
     "sentence": {
       "text": "The cleaner is mopping the floor.",
@@ -14484,7 +14886,8 @@
       "zh": "安装",
       "ko": "설치",
       "ja": "設置、取り付け",
-      "vi": "việc lắp đặt"
+      "vi": "việc lắp đặt",
+      "es": "instalación"
     },
     "sentence": {
       "text": "The installation of the solar panels is almost finished.",
@@ -14520,7 +14923,8 @@
       "zh": "机械；机器（总称）",
       "ko": "기계류, (대형) 장비",
       "ja": "機械類",
-      "vi": "máy móc"
+      "vi": "máy móc",
+      "es": "maquinaria"
     },
     "sentence": {
       "text": "Heavy machinery is working at the site.",
@@ -14556,7 +14960,8 @@
       "zh": "油漆工；粉刷工",
       "ko": "도장공, 페인트공",
       "ja": "塗装工、ペンキ屋",
-      "vi": "thợ sơn"
+      "vi": "thợ sơn",
+      "es": "pintor/a"
     },
     "sentence": {
       "text": "The painter is painting the wall green.",
@@ -14592,7 +14997,8 @@
       "zh": "梯子",
       "ko": "사다리",
       "ja": "はしご",
-      "vi": "cái thang"
+      "vi": "cái thang",
+      "es": "escalera de mano"
     },
     "sentence": {
       "text": "He is climbing a ladder to the roof.",
@@ -14628,7 +15034,8 @@
       "zh": "漏洞；漏水处",
       "ko": "새는 곳, 누수",
       "ja": "漏れ、雨漏り",
-      "vi": "chỗ rò rỉ, chỗ dột"
+      "vi": "chỗ rò rỉ, chỗ dột",
+      "es": "gotera, fuga"
     },
     "sentence": {
       "text": "There is a leak in the roof.",
@@ -14664,7 +15071,8 @@
       "zh": "检查员；视察员",
       "ko": "검사관, 조사관",
       "ja": "検査官、調査官",
-      "vi": "thanh tra viên, người kiểm tra"
+      "vi": "thanh tra viên, người kiểm tra",
+      "es": "inspector/a"
     },
     "sentence": {
       "text": "The inspector is checking the new house.",
@@ -14700,7 +15108,8 @@
       "zh": "防护的；保护性的",
       "ko": "보호용의, 보호하는",
       "ja": "保護用の、防護の",
-      "vi": "bảo hộ, để bảo vệ"
+      "vi": "bảo hộ, để bảo vệ",
+      "es": "protector, de protección"
     },
     "sentence": {
       "text": "She is wearing protective glasses.",
@@ -14736,7 +15145,8 @@
       "zh": "钻（孔）；打孔",
       "ko": "(구멍을) 뚫다",
       "ja": "（ドリルで）穴をあける",
-      "vi": "khoan (lỗ)"
+      "vi": "khoan (lỗ)",
+      "es": "taladrar, perforar"
     },
     "sentence": {
       "text": "He is drilling a hole in the wall.",
@@ -14772,7 +15182,8 @@
       "zh": "空调；（空气）调节器",
       "ko": "에어컨, 냉방기",
       "ja": "エアコン、空調機",
-      "vi": "máy điều hòa"
+      "vi": "máy điều hòa",
+      "es": "aire acondicionado, acondicionador de aire"
     },
     "sentence": {
       "text": "The air conditioner keeps the room cool.",
@@ -14808,7 +15219,8 @@
       "zh": "电源插座",
       "ko": "콘센트, 전원 소켓",
       "ja": "コンセント",
-      "vi": "ổ cắm điện"
+      "vi": "ổ cắm điện",
+      "es": "tomacorriente"
     },
     "sentence": {
       "text": "She is using the outlet next to the bed.",
@@ -14844,7 +15256,8 @@
       "zh": "水管工",
       "ko": "배관공",
       "ja": "配管工",
-      "vi": "thợ sửa ống nước"
+      "vi": "thợ sửa ống nước",
+      "es": "plomero/a"
     },
     "sentence": {
       "text": "The plumber is fixing the pipe under the sink.",
@@ -14880,7 +15293,8 @@
       "zh": "方便进出的；无障碍的",
       "ko": "이용하기 쉬운, 접근하기 쉬운",
       "ja": "利用しやすい、バリアフリーの",
-      "vi": "dễ tiếp cận"
+      "vi": "dễ tiếp cận",
+      "es": "accesible"
     },
     "sentence": {
       "text": "The library is accessible to everyone.",
@@ -14916,7 +15330,8 @@
       "zh": "自动的",
       "ko": "자동의",
       "ja": "自動の",
-      "vi": "tự động"
+      "vi": "tự động",
+      "es": "automático"
     },
     "sentence": {
       "text": "The automatic doors open by themselves.",
@@ -14952,7 +15367,8 @@
       "zh": "木匠；木工",
       "ko": "목수",
       "ja": "大工、木工職人",
-      "vi": "thợ mộc"
+      "vi": "thợ mộc",
+      "es": "carpintero/a"
     },
     "sentence": {
       "text": "The carpenter is making a wooden chair.",
@@ -14988,7 +15404,8 @@
       "zh": "电工",
       "ko": "전기 기사, 전기공",
       "ja": "電気技師、電気工事士",
-      "vi": "thợ điện"
+      "vi": "thợ điện",
+      "es": "electricista"
     },
     "sentence": {
       "text": "The electrician is fixing the lights.",
@@ -15024,7 +15441,8 @@
       "zh": "钉子",
       "ko": "못",
       "ja": "くぎ",
-      "vi": "cái đinh"
+      "vi": "cái đinh",
+      "es": "clavo"
     },
     "sentence": {
       "text": "He is hammering a nail into the wall.",
@@ -15060,7 +15478,8 @@
       "zh": "天花板",
       "ko": "천장",
       "ja": "天井",
-      "vi": "trần nhà"
+      "vi": "trần nhà",
+      "es": "techo, cielo raso"
     },
     "sentence": {
       "text": "The ceiling of the old hall is painted like the sky.",
@@ -15096,7 +15515,8 @@
       "zh": "消防员",
       "ko": "소방관",
       "ja": "消防士",
-      "vi": "lính cứu hỏa"
+      "vi": "lính cứu hỏa",
+      "es": "bombero/a"
     },
     "sentence": {
       "text": "The firefighter is putting out the fire.",
@@ -15132,7 +15552,8 @@
       "zh": "小心；谨慎",
       "ko": "조심, 주의",
       "ja": "用心、慎重さ",
-      "vi": "sự thận trọng, sự cẩn thận"
+      "vi": "sự thận trọng, sự cẩn thận",
+      "es": "precaución, cuidado"
     },
     "sentence": {
       "text": "They are crossing the old bridge with caution.",
@@ -15168,7 +15589,8 @@
       "zh": "移走；清除",
       "ko": "제거, 치우기",
       "ja": "撤去、除去",
-      "vi": "việc gỡ bỏ, việc dời đi"
+      "vi": "việc gỡ bỏ, việc dời đi",
+      "es": "retiro, eliminación"
     },
     "sentence": {
       "text": "The removal of the old carpet is almost done.",
@@ -15204,7 +15626,8 @@
       "zh": "工头；领班",
       "ko": "현장 감독, 작업반장",
       "ja": "現場監督、職長",
-      "vi": "quản đốc, đốc công"
+      "vi": "quản đốc, đốc công",
+      "es": "capataz, jefe de obra"
     },
     "sentence": {
       "text": "The foreman is giving the workers their jobs for the day.",
@@ -15240,7 +15663,8 @@
       "zh": "修理工；维修人员",
       "ko": "수리공, 수리 기사",
       "ja": "修理工、修理担当者",
-      "vi": "thợ sửa chữa"
+      "vi": "thợ sửa chữa",
+      "es": "técnico/a de reparaciones, reparador/a"
     },
     "sentence": {
       "text": "An old man is watching the repairperson fix his sink.",
@@ -15276,7 +15700,8 @@
       "zh": "杆子；柱子",
       "ko": "기둥, 장대",
       "ja": "柱、さお",
-      "vi": "cột, cây cột"
+      "vi": "cột, cây cột",
+      "es": "poste, palo"
     },
     "sentence": {
       "text": "The workers are putting up a new wooden pole.",
@@ -15312,7 +15737,8 @@
       "zh": "起重机；吊车",
       "ko": "크레인, 기중기",
       "ja": "クレーン、起重機",
-      "vi": "cần cẩu"
+      "vi": "cần cẩu",
+      "es": "grúa"
     },
     "sentence": {
       "text": "The crane is lifting a steel beam to the top of the building.",
@@ -15348,7 +15774,8 @@
       "zh": "蓝图；设计图",
       "ko": "설계도, 청사진",
       "ja": "設計図、青写真",
-      "vi": "bản vẽ thiết kế"
+      "vi": "bản vẽ thiết kế",
+      "es": "plano"
     },
     "sentence": {
       "text": "They are looking at the blueprint of the new house.",
@@ -15384,7 +15811,8 @@
       "zh": "电路；回路",
       "ko": "회로, 전기 회로",
       "ja": "回路、電気回路",
-      "vi": "mạch điện"
+      "vi": "mạch điện",
+      "es": "circuito"
     },
     "sentence": {
       "text": "When she closes the circuit, the little light comes on.",
@@ -15420,7 +15848,8 @@
       "zh": "发电机",
       "ko": "발전기",
       "ja": "発電機",
-      "vi": "máy phát điện"
+      "vi": "máy phát điện",
+      "es": "generador"
     },
     "sentence": {
       "text": "The generator gives the house power during the storm.",
@@ -15456,7 +15885,8 @@
       "zh": "下水道；污水管",
       "ko": "하수도, 하수관",
       "ja": "下水道、下水管",
-      "vi": "cống ngầm, đường cống"
+      "vi": "cống ngầm, đường cống",
+      "es": "alcantarilla, cloaca"
     },
     "sentence": {
       "text": "A worker is going down into the sewer.",
@@ -15492,7 +15922,8 @@
       "zh": "安全帽；头盔",
       "ko": "안전모, 헬멧",
       "ja": "ヘルメット、安全帽",
-      "vi": "mũ bảo hộ"
+      "vi": "mũ bảo hộ",
+      "es": "casco"
     },
     "sentence": {
       "text": "She puts on her helmet before she goes onto the site.",
@@ -15528,7 +15959,8 @@
       "zh": "撤离；疏散",
       "ko": "대피하다, 대피시키다",
       "ja": "避難する、避難させる",
-      "vi": "sơ tán"
+      "vi": "sơ tán",
+      "es": "evacuar, desalojar"
     },
     "sentence": {
       "text": "The workers are evacuating the building.",
@@ -15564,7 +15996,8 @@
       "zh": "灭火器",
       "ko": "소화기",
       "ja": "消火器",
-      "vi": "bình chữa cháy"
+      "vi": "bình chữa cháy",
+      "es": "extintor"
     },
     "sentence": {
       "text": "She is learning how to use a fire extinguisher.",
@@ -15600,7 +16033,8 @@
       "zh": "拆除；拆毁",
       "ko": "철거하다, 허물다",
       "ja": "取り壊す、解体する",
-      "vi": "phá dỡ, phá bỏ"
+      "vi": "phá dỡ, phá bỏ",
+      "es": "demoler, derribar"
     },
     "sentence": {
       "text": "They are demolishing the old factory.",
@@ -15636,7 +16070,8 @@
       "zh": "固定装置；固定设施",
       "ko": "붙박이 설비, 고정 설비",
       "ja": "備え付けの設備、器具",
-      "vi": "thiết bị cố định (trong nhà)"
+      "vi": "thiết bị cố định (trong nhà)",
+      "es": "accesorio fijo"
     },
     "sentence": {
       "text": "The worker is putting in the new fixtures.",
@@ -15672,7 +16107,8 @@
       "zh": "抹布；擦布",
       "ko": "행주, 걸레",
       "ja": "ふきん、ぞうきん",
-      "vi": "khăn lau, giẻ lau"
+      "vi": "khăn lau, giẻ lau",
+      "es": "trapo, paño"
     },
     "sentence": {
       "text": "She is wiping the table with a wet cloth.",
@@ -15708,7 +16144,8 @@
       "zh": "租约；租赁合同",
       "ko": "임대차 계약서, 임대 계약",
       "ja": "賃貸契約、賃貸契約書",
-      "vi": "hợp đồng thuê (nhà)"
+      "vi": "hợp đồng thuê (nhà)",
+      "es": "contrato de arrendamiento, contrato de alquiler"
     },
     "sentence": {
       "text": "They are signing a lease for the apartment.",
@@ -15744,7 +16181,8 @@
       "zh": "雨伞；伞",
       "ko": "우산",
       "ja": "傘",
-      "vi": "ô, dù"
+      "vi": "ô, dù",
+      "es": "paraguas"
     },
     "sentence": {
       "text": "She is opening her umbrella because it started to rain.",
@@ -15780,7 +16218,8 @@
       "zh": "房客；租户",
       "ko": "세입자",
       "ja": "入居者、借り主",
-      "vi": "người thuê nhà"
+      "vi": "người thuê nhà",
+      "es": "inquilino/a, arrendatario/a"
     },
     "sentence": {
       "text": "The new tenant is moving in today.",
@@ -15816,7 +16255,8 @@
       "zh": "衣柜；壁橱",
       "ko": "옷장, 붙박이장",
       "ja": "クローゼット、物入れ",
-      "vi": "tủ quần áo"
+      "vi": "tủ quần áo",
+      "es": "clóset, armario"
     },
     "sentence": {
       "text": "He is hanging his coat in the closet.",
@@ -15852,7 +16292,8 @@
       "zh": "晴朗的；阳光充足的",
       "ko": "화창한, 햇볕이 잘 드는",
       "ja": "晴れた、日当たりのよい",
-      "vi": "có nắng, nắng đẹp"
+      "vi": "có nắng, nắng đẹp",
+      "es": "soleado"
     },
     "sentence": {
       "text": "It is a sunny day at the beach.",
@@ -15888,7 +16329,8 @@
       "zh": "捐赠物；捐款",
       "ko": "기부품, 기부금",
       "ja": "寄付品、寄付金",
-      "vi": "đồ quyên góp, tiền quyên góp"
+      "vi": "đồ quyên góp, tiền quyên góp",
+      "es": "donación, donativo"
     },
     "sentence": {
       "text": "The volunteers are sorting the donations.",
@@ -15924,7 +16366,8 @@
       "zh": "捐赠；捐献",
       "ko": "기부하다, 기증하다",
       "ja": "寄付する、寄贈する",
-      "vi": "quyên góp, hiến tặng"
+      "vi": "quyên góp, hiến tặng",
+      "es": "donar"
     },
     "sentence": {
       "text": "She is donating her old coats.",
@@ -15960,7 +16403,8 @@
       "zh": "阴天的；多云的",
       "ko": "흐린, 구름이 낀",
       "ja": "曇った、曇りの",
-      "vi": "nhiều mây, âm u"
+      "vi": "nhiều mây, âm u",
+      "es": "nublado"
     },
     "sentence": {
       "text": "It is cloudy, but it is not raining yet.",
@@ -15996,7 +16440,8 @@
       "zh": "沙发",
       "ko": "소파",
       "ja": "ソファ",
-      "vi": "ghế sofa"
+      "vi": "ghế sofa",
+      "es": "sofá"
     },
     "sentence": {
       "text": "They are relaxing on their new sofa.",
@@ -16032,7 +16477,8 @@
       "zh": "午夜；半夜十二点",
       "ko": "자정, 한밤중",
       "ja": "真夜中、午前0時",
-      "vi": "nửa đêm, mười hai giờ đêm"
+      "vi": "nửa đêm, mười hai giờ đêm",
+      "es": "medianoche"
     },
     "sentence": {
       "text": "It is midnight, and she is still awake.",
@@ -16068,7 +16514,8 @@
       "zh": "下雨的；多雨的",
       "ko": "비가 오는, 비가 많은",
       "ja": "雨の、雨降りの",
-      "vi": "mưa, có mưa"
+      "vi": "mưa, có mưa",
+      "es": "lluvioso"
     },
     "sentence": {
       "text": "It is a rainy day, so they are staying inside.",
@@ -16104,7 +16551,8 @@
       "zh": "灯；台灯",
       "ko": "전등, 스탠드",
       "ja": "電気スタンド、明かり",
-      "vi": "đèn, đèn bàn"
+      "vi": "đèn, đèn bàn",
+      "es": "lámpara"
     },
     "sentence": {
       "text": "He turned on the lamp to read.",
@@ -16140,7 +16588,8 @@
       "zh": "生活垃圾；垃圾",
       "ko": "쓰레기, 생활 쓰레기",
       "ja": "ごみ、家庭ごみ",
-      "vi": "rác, rác sinh hoạt"
+      "vi": "rác, rác sinh hoạt",
+      "es": "basura"
     },
     "sentence": {
       "text": "He is taking out the garbage.",
@@ -16176,7 +16625,8 @@
       "zh": "浴室；卫生间",
       "ko": "욕실, 화장실",
       "ja": "浴室、バスルーム",
-      "vi": "phòng tắm"
+      "vi": "phòng tắm",
+      "es": "baño, cuarto de baño"
     },
     "sentence": {
       "text": "He is cleaning the bathroom.",
@@ -16212,7 +16662,8 @@
       "zh": "宠物",
       "ko": "반려동물, 애완동물",
       "ja": "ペット",
-      "vi": "thú cưng"
+      "vi": "thú cưng",
+      "es": "mascota"
     },
     "sentence": {
       "text": "Her pet is sleeping beside her while she reads a book.",
@@ -16248,7 +16699,8 @@
       "zh": "废弃物；垃圾",
       "ko": "쓰레기, 폐기물",
       "ja": "ごみ、くず",
-      "vi": "rác, đồ bỏ đi"
+      "vi": "rác, đồ bỏ đi",
+      "es": "basura"
     },
     "sentence": {
       "text": "Please put your trash in the bin.",
@@ -16284,7 +16736,8 @@
       "zh": "刮风的；风大的",
       "ko": "바람이 많이 부는, 바람이 센",
       "ja": "風の強い",
-      "vi": "có gió to, lộng gió"
+      "vi": "có gió to, lộng gió",
+      "es": "ventoso, con mucho viento"
     },
     "sentence": {
       "text": "It is so windy that her hat blew off.",
@@ -16320,7 +16773,8 @@
       "zh": "宽敞的",
       "ko": "널찍한, 넓은",
       "ja": "広々とした",
-      "vi": "rộng rãi"
+      "vi": "rộng rãi",
+      "es": "espacioso, amplio"
     },
     "sentence": {
       "text": "The new living room is very spacious.",
@@ -16356,7 +16810,8 @@
       "zh": "小睡；打盹",
       "ko": "낮잠",
       "ja": "昼寝、うたた寝",
-      "vi": "giấc ngủ ngắn, giấc chợp mắt"
+      "vi": "giấc ngủ ngắn, giấc chợp mắt",
+      "es": "siesta"
     },
     "sentence": {
       "text": "He is taking a nap in his chair.",
@@ -16392,7 +16847,8 @@
       "zh": "用吸尘器打扫；吸尘",
       "ko": "진공청소기로 청소하다",
       "ja": "掃除機をかける",
-      "vi": "hút bụi"
+      "vi": "hút bụi",
+      "es": "aspirar, pasar la aspiradora"
     },
     "sentence": {
       "text": "She is vacuuming the carpet.",
@@ -16428,7 +16884,8 @@
       "zh": "添置家具；布置家具",
       "ko": "가구를 들이다, 가구를 갖추다",
       "ja": "家具をそろえる、家具を備え付ける",
-      "vi": "sắm sửa đồ đạc, trang bị nội thất"
+      "vi": "sắm sửa đồ đạc, trang bị nội thất",
+      "es": "amueblar"
     },
     "sentence": {
       "text": "They are furnishing their first home.",
@@ -16464,7 +16921,8 @@
       "zh": "待洗的衣物；洗好的衣物",
       "ko": "빨래, 세탁물",
       "ja": "洗濯物",
-      "vi": "đồ giặt, quần áo giặt"
+      "vi": "đồ giặt, quần áo giặt",
+      "es": "ropa lavada, ropa para lavar"
     },
     "sentence": {
       "text": "She is hanging the laundry out to dry.",
@@ -16500,7 +16958,8 @@
       "zh": "住宅的；居住的",
       "ko": "주거의, 주택가의",
       "ja": "住宅の、住宅向けの",
-      "vi": "thuộc khu dân cư, để ở"
+      "vi": "thuộc khu dân cư, để ở",
+      "es": "residencial"
     },
     "sentence": {
       "text": "They live on a quiet residential street.",
@@ -16536,7 +16995,8 @@
       "zh": "毛巾",
       "ko": "수건",
       "ja": "タオル",
-      "vi": "khăn bông, khăn tắm"
+      "vi": "khăn bông, khăn tắm",
+      "es": "toalla"
     },
     "sentence": {
       "text": "He is drying his face with a towel.",
@@ -16572,7 +17032,8 @@
       "zh": "耐心",
       "ko": "인내심, 참을성",
       "ja": "忍耐、根気",
-      "vi": "sự kiên nhẫn"
+      "vi": "sự kiên nhẫn",
+      "es": "paciencia"
     },
     "sentence": {
       "text": "Growing a small tree like this takes patience.",
@@ -16608,7 +17069,8 @@
       "zh": "房地产经纪人；房产中介",
       "ko": "부동산 중개인",
       "ja": "不動産業者",
-      "vi": "người môi giới bất động sản"
+      "vi": "người môi giới bất động sản",
+      "es": "agente inmobiliario/a, agente de bienes raíces"
     },
     "sentence": {
       "text": "The realtor is showing them a house.",
@@ -16644,7 +17106,8 @@
       "zh": "重新布置；重新排列",
       "ko": "재배치하다, 다시 배열하다",
       "ja": "並べ替える、配置を変える",
-      "vi": "sắp xếp lại"
+      "vi": "sắp xếp lại",
+      "es": "reacomodar, reorganizar"
     },
     "sentence": {
       "text": "They are rearranging the furniture.",
@@ -16680,7 +17143,8 @@
       "zh": "肥皂；香皂",
       "ko": "비누",
       "ja": "せっけん",
-      "vi": "xà phòng"
+      "vi": "xà phòng",
+      "es": "jabón"
     },
     "sentence": {
       "text": "She is washing her hands with soap.",
@@ -16716,7 +17180,8 @@
       "zh": "草坪；草地",
       "ko": "잔디밭, 잔디",
       "ja": "芝生",
-      "vi": "bãi cỏ"
+      "vi": "bãi cỏ",
+      "es": "césped, pasto"
     },
     "sentence": {
       "text": "He is mowing the lawn.",
@@ -16752,7 +17217,8 @@
       "zh": "放错地方；忘了放在哪儿",
       "ko": "어디에 두었는지 잊다, 잘못 두다",
       "ja": "置き忘れる、置き場所を忘れる",
-      "vi": "để lạc chỗ, quên chỗ để"
+      "vi": "để lạc chỗ, quên chỗ để",
+      "es": "extraviar, perder"
     },
     "sentence": {
       "text": "She has misplaced her glasses again.",
@@ -16788,7 +17254,8 @@
       "zh": "改造；改建",
       "ko": "개조하다, 리모델링하다",
       "ja": "改装する、リフォームする",
-      "vi": "cải tạo, sửa sang lại"
+      "vi": "cải tạo, sửa sang lại",
+      "es": "remodelar, renovar"
     },
     "sentence": {
       "text": "They are remodeling the attic.",
@@ -16824,7 +17291,8 @@
       "zh": "结冰的",
       "ko": "빙판이 된, 얼음으로 덮인",
       "ja": "凍った、凍りついた",
-      "vi": "đóng băng, phủ băng"
+      "vi": "đóng băng, phủ băng",
+      "es": "congelado, cubierto de hielo"
     },
     "sentence": {
       "text": "The path is icy this morning.",
@@ -16860,7 +17328,8 @@
       "zh": "空着的；无人居住的",
       "ko": "비어 있는, 사람이 살지 않는",
       "ja": "空いている、空き家の",
-      "vi": "bỏ trống, không có người ở"
+      "vi": "bỏ trống, không có người ở",
+      "es": "desocupado, vacío"
     },
     "sentence": {
       "text": "The house next door has been vacant for years.",
@@ -16896,7 +17365,8 @@
       "zh": "往楼下；在楼下",
       "ko": "아래층으로, 아래층에서",
       "ja": "下の階へ、階下で",
-      "vi": "xuống tầng dưới, ở tầng dưới"
+      "vi": "xuống tầng dưới, ở tầng dưới",
+      "es": "abajo, al piso de abajo"
     },
     "sentence": {
       "text": "She is running downstairs to open the door.",
@@ -16932,7 +17402,8 @@
       "zh": "郊区；城郊",
       "ko": "교외, 근교",
       "ja": "郊外",
-      "vi": "vùng ngoại ô"
+      "vi": "vùng ngoại ô",
+      "es": "afueras, zona suburbana"
     },
     "sentence": {
       "text": "They live in a quiet suburb outside the city.",
@@ -16968,7 +17439,8 @@
       "zh": "往楼上；在楼上",
       "ko": "위층으로, 위층에서",
       "ja": "上の階へ、階上で",
-      "vi": "lên tầng trên, ở tầng trên"
+      "vi": "lên tầng trên, ở tầng trên",
+      "es": "arriba, al piso de arriba"
     },
     "sentence": {
       "text": "He is carrying the boxes upstairs.",
@@ -17004,7 +17476,8 @@
       "zh": "房东",
       "ko": "집주인, 임대인",
       "ja": "家主、大家",
-      "vi": "chủ nhà (cho thuê)"
+      "vi": "chủ nhà (cho thuê)",
+      "es": "arrendador/a, dueño/a"
     },
     "sentence": {
       "text": "The landlord is giving him the keys.",
@@ -17040,7 +17513,8 @@
       "zh": "擦亮；打磨",
       "ko": "윤을 내다, 광을 내다",
       "ja": "磨く、つやを出す",
-      "vi": "đánh bóng"
+      "vi": "đánh bóng",
+      "es": "pulir, lustrar"
     },
     "sentence": {
       "text": "He is polishing the old wooden table.",
@@ -17076,7 +17550,8 @@
       "zh": "阳台",
       "ko": "발코니, 베란다",
       "ja": "バルコニー、ベランダ",
-      "vi": "ban công"
+      "vi": "ban công",
+      "es": "balcón"
     },
     "sentence": {
       "text": "She is watering the flowers on her balcony.",
@@ -17112,7 +17587,8 @@
       "zh": "地下室",
       "ko": "지하실",
       "ja": "地下室",
-      "vi": "tầng hầm"
+      "vi": "tầng hầm",
+      "es": "sótano"
     },
     "sentence": {
       "text": "They keep old things in the basement.",
@@ -17148,7 +17624,8 @@
       "zh": "插头",
       "ko": "플러그",
       "ja": "プラグ、差し込み",
-      "vi": "phích cắm"
+      "vi": "phích cắm",
+      "es": "enchufe, clavija"
     },
     "sentence": {
       "text": "He is holding the plug of the fan.",
@@ -17184,7 +17661,8 @@
       "zh": "花瓶",
       "ko": "꽃병",
       "ja": "花瓶",
-      "vi": "bình hoa, lọ hoa"
+      "vi": "bình hoa, lọ hoa",
+      "es": "florero, jarrón"
     },
     "sentence": {
       "text": "She is putting flowers in a vase.",
@@ -17220,7 +17698,8 @@
       "zh": "阳光",
       "ko": "햇빛, 햇살",
       "ja": "日光、日差し",
-      "vi": "ánh nắng"
+      "vi": "ánh nắng",
+      "es": "luz del sol, sol"
     },
     "sentence": {
       "text": "He is enjoying the morning sunshine.",
@@ -17256,7 +17735,8 @@
       "zh": "洗碗机",
       "ko": "식기세척기",
       "ja": "食器洗い機",
-      "vi": "máy rửa bát"
+      "vi": "máy rửa bát",
+      "es": "lavavajillas, lavaplatos"
     },
     "sentence": {
       "text": "He is loading the dishwasher.",
@@ -17292,7 +17772,8 @@
       "zh": "园丁；花匠",
       "ko": "정원사",
       "ja": "庭師",
-      "vi": "người làm vườn"
+      "vi": "người làm vườn",
+      "es": "jardinero/a"
     },
     "sentence": {
       "text": "The gardener is cutting the hedge.",
@@ -17328,7 +17809,8 @@
       "zh": "吵闹的；嘈杂的",
       "ko": "시끄러운, 떠들썩한",
       "ja": "うるさい、騒がしい",
-      "vi": "ồn ào"
+      "vi": "ồn ào",
+      "es": "ruidoso"
     },
     "sentence": {
       "text": "His roommate is very noisy.",
@@ -17364,7 +17846,8 @@
       "zh": "睡着的；熟睡的",
       "ko": "잠든, 자고 있는",
       "ja": "眠っている、寝ている",
-      "vi": "đang ngủ, ngủ say"
+      "vi": "đang ngủ, ngủ say",
+      "es": "dormido"
     },
     "sentence": {
       "text": "She is fast asleep in bed.",
@@ -17400,7 +17883,8 @@
       "zh": "租客；租房者",
       "ko": "세입자, 세 들어 사는 사람",
       "ja": "借り手、賃借人",
-      "vi": "người thuê nhà"
+      "vi": "người thuê nhà",
+      "es": "arrendatario/a, inquilino/a"
     },
     "sentence": {
       "text": "The renter hands her the money.",
@@ -17436,7 +17920,8 @@
       "zh": "整洁的；整齐的",
       "ko": "깔끔한, 잘 정돈된",
       "ja": "きちんとした、整頓された",
-      "vi": "gọn gàng, ngăn nắp"
+      "vi": "gọn gàng, ngăn nắp",
+      "es": "ordenado"
     },
     "sentence": {
       "text": "His room is always tidy.",
@@ -17472,7 +17957,8 @@
       "zh": "下雪的；积雪的",
       "ko": "눈이 내리는, 눈이 많은",
       "ja": "雪の降る、雪の多い",
-      "vi": "có tuyết rơi, nhiều tuyết"
+      "vi": "có tuyết rơi, nhiều tuyết",
+      "es": "nevado, con nieve"
     },
     "sentence": {
       "text": "It is a snowy morning.",
@@ -17508,7 +17994,8 @@
       "zh": "毯子；毛毯",
       "ko": "담요",
       "ja": "毛布、ブランケット",
-      "vi": "chăn, mền"
+      "vi": "chăn, mền",
+      "es": "manta, cobija, frazada"
     },
     "sentence": {
       "text": "They are spreading a blanket on the grass.",
@@ -17544,7 +18031,8 @@
       "zh": "喷；喷洒",
       "ko": "(물 등을) 뿌리다, 분무하다",
       "ja": "（液体を）吹きかける、スプレーする",
-      "vi": "phun, xịt"
+      "vi": "phun, xịt",
+      "es": "rociar"
     },
     "sentence": {
       "text": "She is spraying water on the plants.",
@@ -17580,7 +18068,8 @@
       "zh": "虫子；小昆虫",
       "ko": "벌레, 곤충",
       "ja": "虫、昆虫",
-      "vi": "bọ, côn trùng nhỏ"
+      "vi": "bọ, côn trùng nhỏ",
+      "es": "insecto"
     },
     "sentence": {
       "text": "There is a bug on the window.",
@@ -17616,7 +18105,8 @@
       "zh": "走廊；过道",
       "ko": "복도",
       "ja": "廊下",
-      "vi": "hành lang"
+      "vi": "hành lang",
+      "es": "pasillo, corredor"
     },
     "sentence": {
       "text": "She is walking down the hallway.",
@@ -17652,7 +18142,8 @@
       "zh": "房主；业主",
       "ko": "주택 소유자",
       "ja": "住宅所有者、家の持ち主",
-      "vi": "người sở hữu nhà, chủ nhà"
+      "vi": "người sở hữu nhà, chủ nhà",
+      "es": "propietario/a de vivienda"
     },
     "sentence": {
       "text": "The homeowner is painting her fence.",
@@ -17688,7 +18179,8 @@
       "zh": "枕头",
       "ko": "베개",
       "ja": "枕",
-      "vi": "gối"
+      "vi": "gối",
+      "es": "almohada"
     },
     "sentence": {
       "text": "She is putting the pillows on the bed.",
@@ -17724,7 +18216,8 @@
       "zh": "困倦的；想睡觉的",
       "ko": "졸린",
       "ja": "眠い",
-      "vi": "buồn ngủ"
+      "vi": "buồn ngủ",
+      "es": "con sueño, somnoliento"
     },
     "sentence": {
       "text": "He feels sleepy this morning.",
@@ -17760,7 +18253,8 @@
       "zh": "雷雨；雷暴",
       "ko": "뇌우, 천둥 번개를 동반한 폭풍",
       "ja": "雷雨",
-      "vi": "cơn giông, giông bão"
+      "vi": "cơn giông, giông bão",
+      "es": "tormenta eléctrica, tormenta"
     },
     "sentence": {
       "text": "A thunderstorm is coming.",
@@ -17796,7 +18290,8 @@
       "zh": "公寓楼；（产权自有的）公寓",
       "ko": "(분양) 아파트, 공동 주택",
       "ja": "分譲マンション",
-      "vi": "chung cư, căn hộ sở hữu riêng"
+      "vi": "chung cư, căn hộ sở hữu riêng",
+      "es": "condominio, edificio de departamentos"
     },
     "sentence": {
       "text": "They live in a condominium by the river.",
@@ -17832,7 +18327,8 @@
       "zh": "取暖器；暖气机",
       "ko": "히터, 난방기",
       "ja": "ヒーター、暖房器具",
-      "vi": "máy sưởi"
+      "vi": "máy sưởi",
+      "es": "calefactor, calentador"
     },
     "sentence": {
       "text": "The heater keeps her warm.",
@@ -17868,7 +18364,8 @@
       "zh": "梳子",
       "ko": "빗",
       "ja": "くし",
-      "vi": "lược"
+      "vi": "lược",
+      "es": "peine"
     },
     "sentence": {
       "text": "He is fixing his hair with a comb.",
@@ -17904,7 +18401,8 @@
       "zh": "坐垫；靠垫",
       "ko": "쿠션, 방석",
       "ja": "クッション、座布団",
-      "vi": "đệm ngồi, đệm tựa"
+      "vi": "đệm ngồi, đệm tựa",
+      "es": "cojín, almohadón"
     },
     "sentence": {
       "text": "She is sitting on a big cushion.",
@@ -17940,7 +18438,8 @@
       "zh": "地毯；小块地毯",
       "ko": "러그, 깔개",
       "ja": "ラグ、敷物",
-      "vi": "thảm trải sàn"
+      "vi": "thảm trải sàn",
+      "es": "alfombra, tapete"
     },
     "sentence": {
       "text": "They are rolling out the new rug.",
@@ -17976,7 +18475,8 @@
       "zh": "音响；立体声音响",
       "ko": "오디오, 스테레오",
       "ja": "ステレオ、オーディオ機器",
-      "vi": "dàn âm thanh"
+      "vi": "dàn âm thanh",
+      "es": "estéreo, equipo de sonido"
     },
     "sentence": {
       "text": "He is listening to music on his stereo.",
@@ -18012,7 +18512,8 @@
       "zh": "皱纹；褶皱",
       "ko": "주름",
       "ja": "しわ",
-      "vi": "nếp nhăn"
+      "vi": "nếp nhăn",
+      "es": "arruga"
     },
     "sentence": {
       "text": "There are wrinkles in his shirt.",
@@ -18048,7 +18549,8 @@
       "zh": "扫帚",
       "ko": "빗자루",
       "ja": "ほうき",
-      "vi": "chổi"
+      "vi": "chổi",
+      "es": "escoba"
     },
     "sentence": {
       "text": "He is sweeping the porch with a broom.",
@@ -18084,7 +18586,8 @@
       "zh": "冷飕飕的；阴冷的",
       "ko": "쌀쌀한, 으스스한",
       "ja": "肌寒い、冷え冷えとした",
-      "vi": "se lạnh, lạnh lẽo"
+      "vi": "se lạnh, lạnh lẽo",
+      "es": "frío, fresco"
     },
     "sentence": {
       "text": "It is chilly this morning.",
@@ -18120,7 +18623,8 @@
       "zh": "蚊子",
       "ko": "모기",
       "ja": "蚊",
-      "vi": "muỗi"
+      "vi": "muỗi",
+      "es": "mosquito, zancudo"
     },
     "sentence": {
       "text": "A mosquito is biting his arm.",
@@ -18156,7 +18660,8 @@
       "zh": "停电",
       "ko": "정전",
       "ja": "停電",
-      "vi": "mất điện, cúp điện"
+      "vi": "mất điện, cúp điện",
+      "es": "apagón, corte de luz"
     },
     "sentence": {
       "text": "The outage left the whole street dark.",
@@ -18192,7 +18697,8 @@
       "zh": "瓷砖；地砖",
       "ko": "타일",
       "ja": "タイル",
-      "vi": "gạch lát, gạch men"
+      "vi": "gạch lát, gạch men",
+      "es": "baldosa, azulejo"
     },
     "sentence": {
       "text": "He is laying tiles on the floor.",
@@ -18228,7 +18734,8 @@
       "zh": "灯泡",
       "ko": "전구",
       "ja": "電球",
-      "vi": "bóng đèn"
+      "vi": "bóng đèn",
+      "es": "foco, bombilla"
     },
     "sentence": {
       "text": "She is changing the bulb.",
@@ -18264,7 +18771,8 @@
       "zh": "割草机",
       "ko": "잔디 깎는 기계",
       "ja": "芝刈り機",
-      "vi": "máy cắt cỏ"
+      "vi": "máy cắt cỏ",
+      "es": "cortadora de césped, podadora"
     },
     "sentence": {
       "text": "She is starting the mower.",
@@ -18300,7 +18808,8 @@
       "zh": "书架；书柜",
       "ko": "책장",
       "ja": "本棚、書棚",
-      "vi": "tủ sách, kệ sách"
+      "vi": "tủ sách, kệ sách",
+      "es": "estantería, librero"
     },
     "sentence": {
       "text": "They have a new bookcase.",
@@ -18336,7 +18845,8 @@
       "zh": "拔掉插头",
       "ko": "(전기) 플러그를 뽑다",
       "ja": "（電源の）プラグを抜く",
-      "vi": "rút phích cắm"
+      "vi": "rút phích cắm",
+      "es": "desenchufar, desconectar"
     },
     "sentence": {
       "text": "She is unplugging the kettle.",
@@ -18372,7 +18882,8 @@
       "zh": "牙医",
       "ko": "치과 의사",
       "ja": "歯医者、歯科医",
-      "vi": "nha sĩ"
+      "vi": "nha sĩ",
+      "es": "dentista"
     },
     "sentence": {
       "text": "The dentist is looking at her teeth.",
@@ -18408,7 +18919,8 @@
       "zh": "指导老师；教员",
       "ko": "(운동·기술) 강사, 지도자",
       "ja": "インストラクター、指導員",
-      "vi": "giáo viên hướng dẫn"
+      "vi": "giáo viên hướng dẫn",
+      "es": "instructor/a"
     },
     "sentence": {
       "text": "The instructor is showing them a new pose.",
@@ -18444,7 +18956,8 @@
       "zh": "药物；药",
       "ko": "약, 약물",
       "ja": "薬、薬剤",
-      "vi": "thuốc (điều trị)"
+      "vi": "thuốc (điều trị)",
+      "es": "medicamento, medicación"
     },
     "sentence": {
       "text": "The nurse is giving him his medication.",
@@ -18480,7 +18993,8 @@
       "zh": "实验室",
       "ko": "실험실, 연구실",
       "ja": "実験室、研究室",
-      "vi": "phòng thí nghiệm"
+      "vi": "phòng thí nghiệm",
+      "es": "laboratorio"
     },
     "sentence": {
       "text": "They are working in the lab.",
@@ -18516,7 +19030,8 @@
       "zh": "流感",
       "ko": "독감",
       "ja": "インフルエンザ",
-      "vi": "bệnh cúm"
+      "vi": "bệnh cúm",
+      "es": "gripe, influenza"
     },
     "sentence": {
       "text": "He has the flu.",
@@ -18552,7 +19067,8 @@
       "zh": "健身教练；私人教练",
       "ko": "트레이너, 운동 코치",
       "ja": "トレーナー",
-      "vi": "huấn luyện viên thể hình"
+      "vi": "huấn luyện viên thể hình",
+      "es": "entrenador/a"
     },
     "sentence": {
       "text": "His trainer is helping him lift weights.",
@@ -18588,7 +19104,8 @@
       "zh": "牙齿的；牙科的",
       "ko": "치아의, 치과의",
       "ja": "歯の、歯科の",
-      "vi": "thuộc về răng, nha khoa"
+      "vi": "thuộc về răng, nha khoa",
+      "es": "dental"
     },
     "sentence": {
       "text": "Dental floss cleans between your teeth.",
@@ -18624,7 +19141,8 @@
       "zh": "处方；药方",
       "ko": "처방전",
       "ja": "処方箋",
-      "vi": "đơn thuốc"
+      "vi": "đơn thuốc",
+      "es": "receta médica"
     },
     "sentence": {
       "text": "The doctor is giving her a prescription.",
@@ -18660,7 +19178,8 @@
       "zh": "诊所；门诊部",
       "ko": "진료소, 의원",
       "ja": "診療所、クリニック",
-      "vi": "phòng khám"
+      "vi": "phòng khám",
+      "es": "clínica, consultorio"
     },
     "sentence": {
       "text": "The clinic is busy this morning.",
@@ -18696,7 +19215,8 @@
       "zh": "药店；药房",
       "ko": "약국",
       "ja": "薬局",
-      "vi": "nhà thuốc, hiệu thuốc"
+      "vi": "nhà thuốc, hiệu thuốc",
+      "es": "farmacia"
     },
     "sentence": {
       "text": "She is buying medicine at the pharmacy.",
@@ -18732,7 +19252,8 @@
       "zh": "咨询；问诊",
       "ko": "상담, 진찰",
       "ja": "相談、診察",
-      "vi": "buổi tư vấn"
+      "vi": "buổi tư vấn",
+      "es": "consulta"
     },
     "sentence": {
       "text": "She is having a consultation with the doctor.",
@@ -18768,7 +19289,8 @@
       "zh": "药剂师",
       "ko": "약사",
       "ja": "薬剤師",
-      "vi": "dược sĩ"
+      "vi": "dược sĩ",
+      "es": "farmacéutico/a"
     },
     "sentence": {
       "text": "The pharmacist is getting the medicine ready.",
@@ -18804,7 +19326,8 @@
       "zh": "口罩；面罩",
       "ko": "마스크",
       "ja": "マスク",
-      "vi": "khẩu trang, mặt nạ"
+      "vi": "khẩu trang, mặt nạ",
+      "es": "mascarilla, cubrebocas, tapabocas"
     },
     "sentence": {
       "text": "She is putting on a mask.",
@@ -18840,7 +19363,8 @@
       "zh": "显微镜",
       "ko": "현미경",
       "ja": "顕微鏡",
-      "vi": "kính hiển vi"
+      "vi": "kính hiển vi",
+      "es": "microscopio"
     },
     "sentence": {
       "text": "She is looking through a microscope.",
@@ -18876,7 +19400,8 @@
       "zh": "维生素",
       "ko": "비타민",
       "ja": "ビタミン",
-      "vi": "vitamin"
+      "vi": "vitamin",
+      "es": "vitamina"
     },
     "sentence": {
       "text": "She takes a vitamin every morning.",
@@ -18912,7 +19437,8 @@
       "zh": "头痛；头疼",
       "ko": "두통",
       "ja": "頭痛",
-      "vi": "đau đầu, nhức đầu"
+      "vi": "đau đầu, nhức đầu",
+      "es": "dolor de cabeza"
     },
     "sentence": {
       "text": "She has a bad headache.",
@@ -18948,7 +19474,8 @@
       "zh": "成套用品；工具包",
       "ko": "(도구·용품) 세트, 키트",
       "ja": "道具一式、キット",
-      "vi": "bộ dụng cụ"
+      "vi": "bộ dụng cụ",
+      "es": "kit, botiquín"
     },
     "sentence": {
       "text": "He opens the kit and takes out a bandage.",
@@ -18984,7 +19511,8 @@
       "zh": "医生；内科医生",
       "ko": "의사, 내과 의사",
       "ja": "医師、内科医",
-      "vi": "bác sĩ, bác sĩ nội khoa"
+      "vi": "bác sĩ, bác sĩ nội khoa",
+      "es": "médico/a, doctor/a"
     },
     "sentence": {
       "text": "The physician is listening to his heart.",
@@ -19020,7 +19548,8 @@
       "zh": "按摩",
       "ko": "마사지, 안마",
       "ja": "マッサージ",
-      "vi": "xoa bóp, mát-xa"
+      "vi": "xoa bóp, mát-xa",
+      "es": "masaje"
     },
     "sentence": {
       "text": "She is getting a massage.",
@@ -19056,7 +19585,8 @@
       "zh": "化学",
       "ko": "화학",
       "ja": "化学",
-      "vi": "hóa học"
+      "vi": "hóa học",
+      "es": "química"
     },
     "sentence": {
       "text": "They are doing a chemistry experiment.",
@@ -19092,7 +19622,8 @@
       "zh": "储物柜；更衣柜",
       "ko": "사물함, 로커",
       "ja": "ロッカー",
-      "vi": "tủ đựng đồ (có khóa)"
+      "vi": "tủ đựng đồ (có khóa)",
+      "es": "casillero, locker"
     },
     "sentence": {
       "text": "She is putting her bag in a locker.",
@@ -19128,7 +19659,8 @@
       "zh": "桑拿浴；桑拿房",
       "ko": "사우나",
       "ja": "サウナ",
-      "vi": "phòng xông hơi"
+      "vi": "phòng xông hơi",
+      "es": "sauna"
     },
     "sentence": {
       "text": "They are sitting in the sauna.",
@@ -19164,7 +19696,8 @@
       "zh": "药片；药丸",
       "ko": "알약",
       "ja": "錠剤",
-      "vi": "viên thuốc"
+      "vi": "viên thuốc",
+      "es": "pastilla, píldora"
     },
     "sentence": {
       "text": "He is taking a pill.",
@@ -19200,7 +19733,8 @@
       "zh": "水疗中心；疗养地",
       "ko": "스파, 휴양 시설",
       "ja": "スパ、保養施設",
-      "vi": "spa, khu chăm sóc sức khỏe"
+      "vi": "spa, khu chăm sóc sức khỏe",
+      "es": "spa"
     },
     "sentence": {
       "text": "They are relaxing at the spa.",
@@ -19236,7 +19770,8 @@
       "zh": "体检；健康检查",
       "ko": "건강 검진",
       "ja": "健康診断",
-      "vi": "khám sức khỏe, kiểm tra sức khỏe"
+      "vi": "khám sức khỏe, kiểm tra sức khỏe",
+      "es": "chequeo médico, revisión médica"
     },
     "sentence": {
       "text": "He is having a checkup.",
@@ -19272,7 +19807,8 @@
       "zh": "病房",
       "ko": "병실, 병동",
       "ja": "病室、病棟",
-      "vi": "phòng bệnh, khu điều trị"
+      "vi": "phòng bệnh, khu điều trị",
+      "es": "sala de hospital, pabellón"
     },
     "sentence": {
       "text": "The ward is quiet tonight.",
@@ -19308,7 +19844,8 @@
       "zh": "卫生",
       "ko": "위생",
       "ja": "衛生",
-      "vi": "vệ sinh"
+      "vi": "vệ sinh",
+      "es": "higiene"
     },
     "sentence": {
       "text": "Good hygiene stops germs.",
@@ -19344,7 +19881,8 @@
       "zh": "轮椅",
       "ko": "휠체어",
       "ja": "車いす",
-      "vi": "xe lăn"
+      "vi": "xe lăn",
+      "es": "silla de ruedas"
     },
     "sentence": {
       "text": "The nurse is pushing his wheelchair.",
@@ -19380,7 +19918,8 @@
       "zh": "放松；休息",
       "ko": "휴식, 긴장 완화",
       "ja": "くつろぎ、リラックス",
-      "vi": "sự thư giãn"
+      "vi": "sự thư giãn",
+      "es": "relajación, descanso"
     },
     "sentence": {
       "text": "A hammock is perfect for relaxation.",
@@ -19416,7 +19955,8 @@
       "zh": "过敏；过敏症",
       "ko": "알레르기",
       "ja": "アレルギー",
-      "vi": "dị ứng"
+      "vi": "dị ứng",
+      "es": "alergia"
     },
     "sentence": {
       "text": "She has an allergy to flowers.",
@@ -19452,7 +19992,8 @@
       "zh": "生日",
       "ko": "생일",
       "ja": "誕生日",
-      "vi": "sinh nhật"
+      "vi": "sinh nhật",
+      "es": "cumpleaños"
     },
     "sentence": {
       "text": "Her friends brought a cake for her birthday.",
@@ -19488,7 +20029,8 @@
       "zh": "健康；体能",
       "ko": "체력, 건강",
       "ja": "体力、健康",
-      "vi": "thể lực, sự khỏe mạnh"
+      "vi": "thể lực, sự khỏe mạnh",
+      "es": "condición física, estado físico"
     },
     "sentence": {
       "text": "She exercises at home to keep up her fitness.",
@@ -19524,7 +20066,8 @@
       "zh": "足球",
       "ko": "축구",
       "ja": "サッカー",
-      "vi": "bóng đá"
+      "vi": "bóng đá",
+      "es": "fútbol"
     },
     "sentence": {
       "text": "They play soccer in the park after work.",
@@ -19560,7 +20103,8 @@
       "zh": "室内的",
       "ko": "실내의",
       "ja": "屋内の、室内の",
-      "vi": "trong nhà"
+      "vi": "trong nhà",
+      "es": "techado, cubierto, bajo techo"
     },
     "sentence": {
       "text": "They swim in the indoor pool in winter.",
@@ -19596,7 +20140,8 @@
       "zh": "健身房",
       "ko": "헬스장, 체육관",
       "ja": "ジム",
-      "vi": "phòng tập thể hình, phòng gym"
+      "vi": "phòng tập thể hình, phòng gym",
+      "es": "gimnasio"
     },
     "sentence": {
       "text": "She goes to the gym after work.",
@@ -19632,7 +20177,8 @@
       "zh": "摄影师",
       "ko": "사진작가, 사진사",
       "ja": "写真家、カメラマン",
-      "vi": "nhiếp ảnh gia, thợ chụp ảnh"
+      "vi": "nhiếp ảnh gia, thợ chụp ảnh",
+      "es": "fotógrafo/a"
     },
     "sentence": {
       "text": "The photographer is taking pictures of the couple.",
@@ -19668,7 +20214,8 @@
       "zh": "体育场",
       "ko": "경기장",
       "ja": "スタジアム、競技場",
-      "vi": "sân vận động"
+      "vi": "sân vận động",
+      "es": "estadio"
     },
     "sentence": {
       "text": "The stadium is full tonight.",
@@ -19704,7 +20251,8 @@
       "zh": "徒步旅行；远足",
       "ko": "하이킹하다, 도보 여행을 하다",
       "ja": "ハイキングする、山歩きをする",
-      "vi": "đi bộ đường dài"
+      "vi": "đi bộ đường dài",
+      "es": "hacer senderismo, caminar por la montaña"
     },
     "sentence": {
       "text": "They are hiking up the mountain.",
@@ -19740,7 +20288,8 @@
       "zh": "棒球",
       "ko": "야구",
       "ja": "野球",
-      "vi": "bóng chày"
+      "vi": "bóng chày",
+      "es": "béisbol"
     },
     "sentence": {
       "text": "He loves playing baseball.",
@@ -19776,7 +20325,8 @@
       "zh": "摄影；摄影术",
       "ko": "사진 촬영, 사진술",
       "ja": "写真撮影、写真術",
-      "vi": "nhiếp ảnh, nghệ thuật chụp ảnh"
+      "vi": "nhiếp ảnh, nghệ thuật chụp ảnh",
+      "es": "fotografía"
     },
     "sentence": {
       "text": "He loves black-and-white photography.",
@@ -19812,7 +20362,8 @@
       "zh": "雕塑；雕像",
       "ko": "조각상, 조각 작품",
       "ja": "彫刻、彫像",
-      "vi": "tác phẩm điêu khắc, tượng"
+      "vi": "tác phẩm điêu khắc, tượng",
+      "es": "escultura"
     },
     "sentence": {
       "text": "They are looking at a sculpture of a horse.",
@@ -19848,7 +20399,8 @@
       "zh": "纪念日；周年纪念",
       "ko": "기념일",
       "ja": "記念日",
-      "vi": "ngày kỷ niệm"
+      "vi": "ngày kỷ niệm",
+      "es": "aniversario"
     },
     "sentence": {
       "text": "They are dancing on their wedding anniversary.",
@@ -19884,7 +20436,8 @@
       "zh": "篮球",
       "ko": "농구",
       "ja": "バスケットボール",
-      "vi": "bóng rổ"
+      "vi": "bóng rổ",
+      "es": "básquetbol, baloncesto"
     },
     "sentence": {
       "text": "He is playing basketball with his friends.",
@@ -19920,7 +20473,8 @@
       "zh": "长椅；长凳",
       "ko": "벤치, 긴 의자",
       "ja": "ベンチ、長いす",
-      "vi": "băng ghế, ghế dài"
+      "vi": "băng ghế, ghế dài",
+      "es": "banca, banco"
     },
     "sentence": {
       "text": "Two old friends are sitting on a bench.",
@@ -19956,7 +20510,8 @@
       "zh": "慢跑",
       "ko": "조깅하다",
       "ja": "ジョギングする",
-      "vi": "chạy bộ"
+      "vi": "chạy bộ",
+      "es": "trotar, correr"
     },
     "sentence": {
       "text": "She jogs in the woods every morning.",
@@ -19992,7 +20547,8 @@
       "zh": "图书管理员",
       "ko": "사서",
       "ja": "司書、図書館員",
-      "vi": "thủ thư"
+      "vi": "thủ thư",
+      "es": "bibliotecario/a"
     },
     "sentence": {
       "text": "The librarian is helping him find a book.",
@@ -20028,7 +20584,8 @@
       "zh": "表演者；艺人",
       "ko": "공연자, 연기자",
       "ja": "パフォーマー、演者",
-      "vi": "người biểu diễn, nghệ sĩ biểu diễn"
+      "vi": "người biểu diễn, nghệ sĩ biểu diễn",
+      "es": "artista, intérprete"
     },
     "sentence": {
       "text": "The street performer is juggling balls.",
@@ -20064,7 +20621,8 @@
       "zh": "女演员",
       "ko": "여배우",
       "ja": "女優",
-      "vi": "nữ diễn viên"
+      "vi": "nữ diễn viên",
+      "es": "actriz"
     },
     "sentence": {
       "text": "The actress is taking a bow on the stage.",
@@ -20100,7 +20658,8 @@
       "zh": "爱好；业余爱好",
       "ko": "취미",
       "ja": "趣味",
-      "vi": "sở thích, thú vui"
+      "vi": "sở thích, thú vui",
+      "es": "pasatiempo, hobby"
     },
     "sentence": {
       "text": "His hobby is building model ships.",
@@ -20136,7 +20695,8 @@
       "zh": "动物园",
       "ko": "동물원",
       "ja": "動物園",
-      "vi": "sở thú, vườn thú"
+      "vi": "sở thú, vườn thú",
+      "es": "zoológico"
     },
     "sentence": {
       "text": "They are feeding a giraffe at the zoo.",
@@ -20172,7 +20732,8 @@
       "zh": "名人；明星",
       "ko": "유명인, 유명 인사",
       "ja": "有名人、セレブ",
-      "vi": "người nổi tiếng"
+      "vi": "người nổi tiếng",
+      "es": "celebridad, famoso/a"
     },
     "sentence": {
       "text": "A celebrity is walking along the red carpet.",
@@ -20208,7 +20769,8 @@
       "zh": "野生动物",
       "ko": "야생 동물",
       "ja": "野生動物、野生生物",
-      "vi": "động vật hoang dã"
+      "vi": "động vật hoang dã",
+      "es": "fauna silvestre, vida silvestre"
     },
     "sentence": {
       "text": "They are watching the wildlife by the lake.",
@@ -20244,7 +20806,8 @@
       "zh": "色彩鲜艳的；五颜六色的",
       "ko": "알록달록한, 색이 화려한",
       "ja": "色鮮やかな、カラフルな",
-      "vi": "rực rỡ sắc màu, nhiều màu sắc"
+      "vi": "rực rỡ sắc màu, nhiều màu sắc",
+      "es": "colorido, de colores vivos"
     },
     "sentence": {
       "text": "The houses on this street are very colorful.",
@@ -20280,7 +20843,8 @@
       "zh": "（化装用的）服装；戏服",
       "ko": "의상, 분장 의상",
       "ja": "衣装、仮装",
-      "vi": "trang phục hóa trang"
+      "vi": "trang phục hóa trang",
+      "es": "disfraz"
     },
     "sentence": {
       "text": "He is wearing a dragon costume to the party.",
@@ -20316,7 +20880,8 @@
       "zh": "游行；巡游",
       "ko": "퍼레이드, 행진",
       "ja": "パレード",
-      "vi": "cuộc diễu hành, đoàn diễu hành"
+      "vi": "cuộc diễu hành, đoàn diễu hành",
+      "es": "desfile"
     },
     "sentence": {
       "text": "People are waving at the parade.",
@@ -20352,7 +20917,8 @@
       "zh": "排练；预演",
       "ko": "리허설하다, 예행연습을 하다",
       "ja": "リハーサルする、下稽古をする",
-      "vi": "diễn tập"
+      "vi": "diễn tập",
+      "es": "ensayar"
     },
     "sentence": {
       "text": "The dancers are rehearsing for the show.",
@@ -20388,7 +20954,8 @@
       "zh": "纪录片",
       "ko": "다큐멘터리",
       "ja": "ドキュメンタリー",
-      "vi": "phim tài liệu"
+      "vi": "phim tài liệu",
+      "es": "documental"
     },
     "sentence": {
       "text": "They are watching a documentary about penguins.",
@@ -20424,7 +20991,8 @@
       "zh": "爵士乐",
       "ko": "재즈",
       "ja": "ジャズ",
-      "vi": "nhạc jazz"
+      "vi": "nhạc jazz",
+      "es": "jazz"
     },
     "sentence": {
       "text": "The band plays jazz every Friday night.",
@@ -20460,7 +21028,8 @@
       "zh": "裁判",
       "ko": "심판",
       "ja": "審判、レフェリー",
-      "vi": "trọng tài"
+      "vi": "trọng tài",
+      "es": "árbitro/a"
     },
     "sentence": {
       "text": "The referee is showing the player a yellow card.",
@@ -20496,7 +21065,8 @@
       "zh": "赛跑运动员；跑步者",
       "ko": "달리기 선수, 주자",
       "ja": "ランナー、走者",
-      "vi": "người chạy, vận động viên chạy"
+      "vi": "người chạy, vận động viên chạy",
+      "es": "corredor/a"
     },
     "sentence": {
       "text": "The runner is very fast.",
@@ -20532,7 +21102,8 @@
       "zh": "冲浪",
       "ko": "서핑하다, 파도를 타다",
       "ja": "サーフィンをする、波に乗る",
-      "vi": "lướt sóng"
+      "vi": "lướt sóng",
+      "es": "surfear, hacer surf"
     },
     "sentence": {
       "text": "He is surfing a big wave.",
@@ -20568,7 +21139,8 @@
       "zh": "烟花；烟火",
       "ko": "폭죽, 불꽃놀이",
       "ja": "花火",
-      "vi": "pháo hoa"
+      "vi": "pháo hoa",
+      "es": "fuegos artificiales"
     },
     "sentence": {
       "text": "The fireworks light up the night sky.",
@@ -20604,7 +21176,8 @@
       "zh": "瑜伽",
       "ko": "요가",
       "ja": "ヨガ",
-      "vi": "yoga"
+      "vi": "yoga",
+      "es": "yoga"
     },
     "sentence": {
       "text": "She does yoga by the lake every morning.",
@@ -20640,7 +21213,8 @@
       "zh": "收藏家；收藏者",
       "ko": "수집가",
       "ja": "収集家、コレクター",
-      "vi": "nhà sưu tầm, người sưu tầm"
+      "vi": "nhà sưu tầm, người sưu tầm",
+      "es": "coleccionista"
     },
     "sentence": {
       "text": "The collector is showing one of her many teapots.",
@@ -20676,7 +21250,8 @@
       "zh": "潜水",
       "ko": "잠수하다, 다이빙하다",
       "ja": "潜る、ダイビングする",
-      "vi": "lặn"
+      "vi": "lặn",
+      "es": "bucear"
     },
     "sentence": {
       "text": "They are diving in the clear blue sea.",
@@ -20712,7 +21287,8 @@
       "zh": "管弦乐队",
       "ko": "오케스트라, 관현악단",
       "ja": "オーケストラ、管弦楽団",
-      "vi": "dàn nhạc giao hưởng"
+      "vi": "dàn nhạc giao hưởng",
+      "es": "orquesta"
     },
     "sentence": {
       "text": "The orchestra is playing in the concert hall.",
@@ -20748,7 +21324,8 @@
       "zh": "拼图",
       "ko": "퍼즐, 조각 그림 맞추기",
       "ja": "ジグソーパズル、パズル",
-      "vi": "tranh ghép hình, trò xếp hình"
+      "vi": "tranh ghép hình, trò xếp hình",
+      "es": "rompecabezas"
     },
     "sentence": {
       "text": "They are doing a big puzzle together.",
@@ -20784,7 +21361,8 @@
       "zh": "初学者；新手",
       "ko": "초보자, 초심자",
       "ja": "初心者",
-      "vi": "người mới bắt đầu"
+      "vi": "người mới bắt đầu",
+      "es": "principiante"
     },
     "sentence": {
       "text": "This guitar class is for beginners.",
@@ -20820,7 +21398,8 @@
       "zh": "鲸；鲸鱼",
       "ko": "고래",
       "ja": "クジラ",
-      "vi": "cá voi"
+      "vi": "cá voi",
+      "es": "ballena"
     },
     "sentence": {
       "text": "A whale jumped out of the water.",
@@ -20856,7 +21435,8 @@
       "zh": "气球",
       "ko": "풍선",
       "ja": "風船",
-      "vi": "bóng bay"
+      "vi": "bóng bay",
+      "es": "globo"
     },
     "sentence": {
       "text": "Her balloon is floating up into the sky.",
@@ -20892,7 +21472,8 @@
       "zh": "大象",
       "ko": "코끼리",
       "ja": "ゾウ",
-      "vi": "voi"
+      "vi": "voi",
+      "es": "elefante"
     },
     "sentence": {
       "text": "The elephants are drinking at the river.",
@@ -20928,7 +21509,8 @@
       "zh": "充气；打气",
       "ko": "(공기를 넣어) 부풀리다, 바람을 넣다",
       "ja": "膨らませる、空気を入れる",
-      "vi": "bơm phồng, bơm hơi"
+      "vi": "bơm phồng, bơm hơi",
+      "es": "inflar"
     },
     "sentence": {
       "text": "They are inflating an air mattress.",
@@ -20964,7 +21546,8 @@
       "zh": "陶器；陶艺",
       "ko": "도자기, 도예",
       "ja": "陶器、陶芸",
-      "vi": "đồ gốm, nghề làm gốm"
+      "vi": "đồ gốm, nghề làm gốm",
+      "es": "cerámica, alfarería"
     },
     "sentence": {
       "text": "She is making pottery on a wheel.",
@@ -21000,7 +21583,8 @@
       "zh": "滑冰；溜冰",
       "ko": "스케이트를 타다",
       "ja": "スケートをする",
-      "vi": "trượt băng, trượt patin"
+      "vi": "trượt băng, trượt patin",
+      "es": "patinar"
     },
     "sentence": {
       "text": "They are skating on the frozen pond.",
@@ -21036,7 +21620,8 @@
       "zh": "滑板",
       "ko": "스케이트보드",
       "ja": "スケートボード",
-      "vi": "ván trượt"
+      "vi": "ván trượt",
+      "es": "patineta"
     },
     "sentence": {
       "text": "He is riding his skateboard in the park.",
@@ -21072,7 +21657,8 @@
       "zh": "笼子",
       "ko": "새장, 우리",
       "ja": "鳥かご、おり",
-      "vi": "lồng, chuồng"
+      "vi": "lồng, chuồng",
+      "es": "jaula"
     },
     "sentence": {
       "text": "The parrot is sitting in its cage.",
@@ -21108,7 +21694,8 @@
       "zh": "电影院",
       "ko": "영화관, 극장",
       "ja": "映画館",
-      "vi": "rạp chiếu phim"
+      "vi": "rạp chiếu phim",
+      "es": "cine, sala de cine"
     },
     "sentence": {
       "text": "They are watching a film at the cinema.",
@@ -21144,7 +21731,8 @@
       "zh": "徒步旅行者；远足者",
       "ko": "등산객, 도보 여행자",
       "ja": "ハイカー、ハイキングをする人",
-      "vi": "người đi bộ đường dài"
+      "vi": "người đi bộ đường dài",
+      "es": "excursionista, senderista"
     },
     "sentence": {
       "text": "The hiker is resting at the top of the mountain.",
@@ -21180,7 +21768,8 @@
       "zh": "（久别后的）聚会；团聚",
       "ko": "재회 모임, 동창회",
       "ja": "再会の集まり、同窓会",
-      "vi": "buổi họp mặt, buổi họp lớp"
+      "vi": "buổi họp mặt, buổi họp lớp",
+      "es": "reencuentro, reunión de exalumnos"
     },
     "sentence": {
       "text": "The old school friends are hugging at their reunion.",
@@ -21216,7 +21805,8 @@
       "zh": "小提琴",
       "ko": "바이올린",
       "ja": "バイオリン",
-      "vi": "đàn violin, vĩ cầm"
+      "vi": "đàn violin, vĩ cầm",
+      "es": "violín"
     },
     "sentence": {
       "text": "She is playing the violin by the window.",
@@ -21252,7 +21842,8 @@
       "zh": "鼓",
       "ko": "북, 드럼",
       "ja": "太鼓、ドラム",
-      "vi": "trống"
+      "vi": "trống",
+      "es": "tambor"
     },
     "sentence": {
       "text": "He is playing a big drum.",
@@ -21288,7 +21879,8 @@
       "zh": "观众；旁观者",
       "ko": "관중, 관객",
       "ja": "観客、観衆",
-      "vi": "khán giả, người xem"
+      "vi": "khán giả, người xem",
+      "es": "espectador/a"
     },
     "sentence": {
       "text": "The spectators are watching the tennis match.",
@@ -21324,7 +21916,8 @@
       "zh": "排球",
       "ko": "배구",
       "ja": "バレーボール",
-      "vi": "bóng chuyền"
+      "vi": "bóng chuyền",
+      "es": "voleibol, vóley"
     },
     "sentence": {
       "text": "They are playing volleyball in the park.",
@@ -21360,7 +21953,8 @@
       "zh": "试镜；试演",
       "ko": "오디션",
       "ja": "オーディション",
-      "vi": "buổi thử vai, buổi thử giọng"
+      "vi": "buổi thử vai, buổi thử giọng",
+      "es": "audición"
     },
     "sentence": {
       "text": "She is singing at her audition.",
@@ -21396,7 +21990,8 @@
       "zh": "马戏（表演）；马戏团",
       "ko": "서커스, 서커스단",
       "ja": "サーカス",
-      "vi": "xiếc, đoàn xiếc"
+      "vi": "xiếc, đoàn xiếc",
+      "es": "circo"
     },
     "sentence": {
       "text": "The circus is in town this week.",
@@ -21432,7 +22027,8 @@
       "zh": "救生员",
       "ko": "인명 구조원, 안전 요원",
       "ja": "ライフガード、監視員",
-      "vi": "nhân viên cứu hộ"
+      "vi": "nhân viên cứu hộ",
+      "es": "salvavidas, guardavidas"
     },
     "sentence": {
       "text": "The lifeguard is watching the swimmers.",
@@ -21468,7 +22064,8 @@
       "zh": "画速写；画草图",
       "ko": "스케치하다, 밑그림을 그리다",
       "ja": "スケッチする、素描する",
-      "vi": "phác họa, vẽ phác"
+      "vi": "phác họa, vẽ phác",
+      "es": "bosquejar, hacer un boceto"
     },
     "sentence": {
       "text": "He is sketching the old bridge.",
@@ -21504,7 +22101,8 @@
       "zh": "欢呼；加油",
       "ko": "환호하다, 응원하다",
       "ja": "歓声を上げる、声援を送る",
-      "vi": "reo hò, cổ vũ"
+      "vi": "reo hò, cổ vũ",
+      "es": "animar, vitorear"
     },
     "sentence": {
       "text": "They are cheering for their team.",
@@ -21540,7 +22138,8 @@
       "zh": "防晒霜",
       "ko": "자외선 차단제, 선크림",
       "ja": "日焼け止め",
-      "vi": "kem chống nắng"
+      "vi": "kem chống nắng",
+      "es": "protector solar, bloqueador solar"
     },
     "sentence": {
       "text": "She is putting on sunscreen.",
@@ -21576,7 +22175,8 @@
       "zh": "参赛者；选手",
       "ko": "참가자, 출전자",
       "ja": "出場者、参加者",
-      "vi": "thí sinh, người dự thi"
+      "vi": "thí sinh, người dự thi",
+      "es": "concursante, participante"
     },
     "sentence": {
       "text": "The contestant is showing her cake to the judges.",

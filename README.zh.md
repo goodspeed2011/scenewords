@@ -1,4 +1,4 @@
-[English](README.md) · **中文** · [한국어](README.ko.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
+[English](README.md) · **中文** · [한국어](README.ko.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
 
 <p>
 <a href="https://scenewords.dictationtrainer.com/?lang=zh#dive_verb_01"><img src="media/thumb/dive_verb_01.webp" width="128" alt=""></a>
@@ -21,7 +21,7 @@
 
 Dictation Trainer 制作 · 词表选自 TOEIC® Service List 1.2
 
-**600** 个词 · **600** 幅插画 · **600** 个例句 · 每个词都有美音发音 · 中文、한국어、日本語、Tiếng Việt 释义 · CC BY-SA 4.0
+**600** 个词 · **600** 幅插画 · **600** 个例句 · 每个词都有美音发音 · 中文、한국어、日本語、Tiếng Việt、Español 释义 · CC BY-SA 4.0
 
 [浏览插画](https://scenewords.dictationtrainer.com/?lang=zh) · [下载](https://github.com/goodspeed2011/scenewords/archive/refs/heads/main.zip) · [Hugging Face](https://huggingface.co/datasets/goodspeed2011/scenewords) · [Anki 牌组](https://github.com/goodspeed2011/scenewords/releases/latest) → **[去 dictationtrainer.com 练听写](https://dictationtrainer.com/zh/series/picture-words-600?utm_source=scenewords&utm_medium=readme&utm_campaign=open-source)**
 
@@ -45,7 +45,7 @@ Dictation Trainer 制作 · 词表选自 TOEIC® Service List 1.2
 
 - 插画（768 px WebP 和 256 px 缩略图）
 - 单词、词性、美音音标、英文释义、话题
-- 中文、韩语、日语、越南语释义
+- 中文、韩语、日语、越南语、西班牙语释义
 - 每幅插画配的例句
 - 每个词的美音发音
 - 每幅插画依据的场景描述
@@ -70,7 +70,7 @@ Dictation Trainer 制作 · 词表选自 TOEIC® Service List 1.2
 ```
 data/words.json          600 个词条，含全部字段
 data/words.csv           内容同上，每个词一行
-data/topics.json         11 个话题，有五种语言的名称
+data/topics.json         11 个话题，有六种语言的名称
 media/img/               768 px WebP，每个词一张
 media/thumb/             256 px WebP
 media/audio/word-us/     MP3，每个词一个

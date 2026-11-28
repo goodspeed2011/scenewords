@@ -385,6 +385,14 @@ dialog::backdrop { background: var(--veil); }
 }
 .colophon p { max-width: 46rem; margin: 0 0 .5rem; }
 
+@media (max-width: 640px) {
+  /* six interface languages no longer fit beside the theme button: the button joins the wordmark's row
+     and the languages get a row of their own */
+  .tools { display: contents; }
+  .theme { order: 1; }
+  .langs { order: 2; flex-basis: 100%; gap: .25rem .8rem; font-size: .9rem; }
+}
+
 @media (max-width: 760px) {
   .topics { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .topic { scroll-margin-top: 7rem; }

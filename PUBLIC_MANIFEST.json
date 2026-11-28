@@ -1,6 +1,6 @@
 {
  "name": "scenewords",
- "version": "1.0.0",
+ "version": "1.1.0",
  "files": [
   {
    "path": ".gitignore",
@@ -14,8 +14,8 @@
   },
   {
    "path": "CONTENT_LICENSE.md",
-   "bytes": 5069,
-   "sha256": "2fd3d85f34bd563a58063d776bc6ad2fac79476c5e6afc06011f869fb1ec85de"
+   "bytes": 5078,
+   "sha256": "385c0655f0bbed4f3d06b94acba9c8b49b89cbf0e3c82eda26a1aba84c9cf055"
   },
   {
    "path": "LICENSE",
@@ -23,59 +23,64 @@
    "sha256": "0ac1addc1951ddaa452873cebdd5dcf17e0587ef250f522dd293aac459ce2804"
   },
   {
+   "path": "README.es.md",
+   "bytes": 8466,
+   "sha256": "56cc3de3fe5ac213d42d7ecb10c2cc06fd77c1fb987262a243de9a8f84df0aee"
+  },
+  {
    "path": "README.ja.md",
-   "bytes": 8679,
-   "sha256": "d872470db45faefb4c3d1897bafe53272e03cafbe8799a1497ccabf44529b63e"
+   "bytes": 8737,
+   "sha256": "5711e29453139c77480418bb3c1b29938179f1f06ae1b4df1637b8e5e31553d0"
   },
   {
    "path": "README.ko.md",
-   "bytes": 8357,
-   "sha256": "e684c4ed62bd1ce08b11c924b6154c48c1da26391af7476823ec54083acaa523"
+   "bytes": 8411,
+   "sha256": "ae8991759d4a750cebe4a5292a6e85f15357e426c5567a7d7c07cbbf3f0e20e3"
   },
   {
    "path": "README.md",
-   "bytes": 7696,
-   "sha256": "b439f45a2e719c81b68d5d3a8dcf39286e9d9528bb0fc43933f4926f78d6e067"
+   "bytes": 7817,
+   "sha256": "88c4ab24e6d0f8d93ecf3d93ae8d304607b5554efae3a859bcfd3359568658b3"
   },
   {
    "path": "README.vi.md",
-   "bytes": 8629,
-   "sha256": "15fb3eca865d406ea4d514574f7ba5b130d24ed4574ce86d6c42b78a911efe81"
+   "bytes": 8691,
+   "sha256": "5eaff38eab23770d014db3227d83410c5df7ea663a12ac075690c8600efba029"
   },
   {
    "path": "README.zh.md",
-   "bytes": 7329,
-   "sha256": "72ba41aa9dab9bd4109517c67a4770bb7728b39caa0715fb5c51b8ac24112b1d"
+   "bytes": 7383,
+   "sha256": "fd367e1cb7ef0530aeb93a35cd271edfaf30e570c4425209b099951d648ca26d"
   },
   {
    "path": "data/topics.json",
-   "bytes": 3196,
-   "sha256": "e196cc7ab31246cba9ae45af2507943318f38a7e4d0c5241a36b64ee02c03230"
+   "bytes": 3654,
+   "sha256": "cb2b7291cdf7a21a1a4683b452a0162e3e687d9a80d1cd77133fadd65662f347"
   },
   {
    "path": "data/words.csv",
-   "bytes": 548755,
-   "sha256": "8bd36a695f91fa34fc85e6c6aa530387631316fba368dad907630beed6ee6d0d"
+   "bytes": 558857,
+   "sha256": "f752cf5b07c093d36357b36618f07dfab8e7d39b307140d03884035250260975"
   },
   {
    "path": "data/words.json",
-   "bytes": 847813,
-   "sha256": "2cfaab6cc71d0088ecc0e8f8dd449807b6cb813b8bbbd445e51aebfde894b4e1"
+   "bytes": 866367,
+   "sha256": "03d041b28e6a68d2b1315cda0bdb7a24759d646f1f80a96aa1dd369a4c94baa7"
   },
   {
    "path": "docs/dataset.md",
-   "bytes": 7506,
-   "sha256": "f08f610fa0b69834045a04ecbc9ae0b024156a45d5f55c60ce68120d2e330341"
+   "bytes": 7671,
+   "sha256": "d457a922e6c7ec662d20beaed1741e3220906e6a524d5945550bfd60200360f5"
   },
   {
    "path": "docs/pipeline.md",
-   "bytes": 6284,
-   "sha256": "67d9966682ce5ca2fc0b3a3cac63390fc1dd9c8cda1f5bcff87ba484e3b9b315"
+   "bytes": 6811,
+   "sha256": "16fd15d85b5adf4cf7a70e684f9091e7ad2801eb1d0b8b1d03eb12c5b532d00b"
   },
   {
    "path": "docs/quality.md",
-   "bytes": 3689,
-   "sha256": "90221c9423f6eba812c8e713dc9ce653bd71960ab27154047cc1a823c53cc7df"
+   "bytes": 3979,
+   "sha256": "a7e28db67fd274d03486cc97f822de699266facb824f98a70acefa9c0cb4f0f0"
   },
   {
    "path": "index.html",
@@ -9084,18 +9089,18 @@
   },
   {
    "path": "scripts/validate.mjs",
-   "bytes": 3672,
-   "sha256": "7f113192c58c3840c2b931487501367332d3063b0917974b849c639f22211d3f"
+   "bytes": 3678,
+   "sha256": "af68ef89e8333898ebc26a9fdfc1c322d6d4359b59088fc27b98c7d4d6eec262"
   },
   {
    "path": "viewer/app.js",
-   "bytes": 30133,
-   "sha256": "9f179758974799159113a5cd1517be5eced4a263003537748b458792e6a34862"
+   "bytes": 31839,
+   "sha256": "5345f458e200223363dfe0cb5c6c706eca77e0f6ba2620a05067c415fbaf430e"
   },
   {
    "path": "viewer/data.js",
-   "bytes": 708691,
-   "sha256": "2e412946f1cb5e08f8132df9a362bab5498b5bf50459c493999153c5bed714fb"
+   "bytes": 722815,
+   "sha256": "b3eb2a2f8433abb33d67af4cffe25ae06292e95f3404c08d33dc549c1b381e36"
   },
   {
    "path": "viewer/fonts/OFL.txt",
@@ -9124,8 +9129,8 @@
   },
   {
    "path": "viewer/style.css",
-   "bytes": 18579,
-   "sha256": "f22621761ad0936f947d4213c2cd625661b7563d5964b7f45a3fa4c2ef0c9ee0"
+   "bytes": 18896,
+   "sha256": "2121f612f4f5e17490131fecc27d7be72db5bd95bb3258fc80817f9115c65708"
   }
  ]
 }

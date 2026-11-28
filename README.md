@@ -1,4 +1,4 @@
-**English** · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
+**English** · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
 
 <p>
 <a href="https://scenewords.dictationtrainer.com/#dive_verb_01"><img src="media/thumb/dive_verb_01.webp" width="128" alt=""></a>
@@ -21,7 +21,7 @@
 
 by Dictation Trainer · built on the TOEIC® Service List 1.2
 
-**600** words · **600** illustrations · **600** example sentences · US audio for every word · definitions in 中文 · 한국어 · 日本語 · Tiếng Việt · CC BY-SA 4.0
+**600** words · **600** illustrations · **600** example sentences · US audio for every word · definitions in 中文 · 한국어 · 日本語 · Tiếng Việt · Español · CC BY-SA 4.0
 
 [Browse the pictures](https://scenewords.dictationtrainer.com/) · [Download](https://github.com/goodspeed2011/scenewords/archive/refs/heads/main.zip) · [Hugging Face](https://huggingface.co/datasets/goodspeed2011/scenewords) · [Anki decks](https://github.com/goodspeed2011/scenewords/releases/latest) → **[Practice dictation on dictationtrainer.com](https://dictationtrainer.com/series/picture-words-600?utm_source=scenewords&utm_medium=readme&utm_campaign=open-source)**
 
@@ -29,9 +29,9 @@ by Dictation Trainer · built on the TOEIC® Service List 1.2
 
 | Picture | Word | Sentence | Word card |
 | --- | --- | --- | --- |
-| <img src="media/thumb/deadline_noun_01.webp" width="72" alt="The designer is working late to meet the deadline."> | **deadline** n.<br>/ˈdɛdˌlaɪn/<br>截止日期；最后期限 · 마감 기한, 마감일 · 締め切り · hạn chót | The designer is working late to meet the **deadline**. | [Open](https://scenewords.dictationtrainer.com/#deadline_noun_01) |
-| <img src="media/thumb/luggage_noun_01.webp" width="72" alt="A woman is pulling her luggage past a row of empty seats."> | **luggage** n.<br>/ˈlʌɡədʒ/<br>行李 · (여행) 짐, 수하물 · 荷物、手荷物 · hành lý | A woman is pulling her **luggage** past a row of empty seats. | [Open](https://scenewords.dictationtrainer.com/#luggage_noun_01) |
-| <img src="media/thumb/sunscreen_noun_01.webp" width="72" alt="She is putting on sunscreen."> | **sunscreen** n.<br>/ˈsʌnˌskrin/<br>防晒霜 · 자외선 차단제, 선크림 · 日焼け止め · kem chống nắng | She is putting on **sunscreen**. | [Open](https://scenewords.dictationtrainer.com/#sunscreen_noun_01) |
+| <img src="media/thumb/deadline_noun_01.webp" width="72" alt="The designer is working late to meet the deadline."> | **deadline** n.<br>/ˈdɛdˌlaɪn/<br>截止日期；最后期限 · 마감 기한, 마감일 · 締め切り · hạn chót · fecha límite, plazo | The designer is working late to meet the **deadline**. | [Open](https://scenewords.dictationtrainer.com/#deadline_noun_01) |
+| <img src="media/thumb/luggage_noun_01.webp" width="72" alt="A woman is pulling her luggage past a row of empty seats."> | **luggage** n.<br>/ˈlʌɡədʒ/<br>行李 · (여행) 짐, 수하물 · 荷物、手荷物 · hành lý · equipaje | A woman is pulling her **luggage** past a row of empty seats. | [Open](https://scenewords.dictationtrainer.com/#luggage_noun_01) |
+| <img src="media/thumb/sunscreen_noun_01.webp" width="72" alt="She is putting on sunscreen."> | **sunscreen** n.<br>/ˈsʌnˌskrin/<br>防晒霜 · 자외선 차단제, 선크림 · 日焼け止め · kem chống nắng · protector solar, bloqueador solar | She is putting on **sunscreen**. | [Open](https://scenewords.dictationtrainer.com/#sunscreen_noun_01) |
 
 All 600 are in [the picture browser](https://scenewords.dictationtrainer.com/).
 
@@ -45,7 +45,7 @@ All 600 are in [the picture browser](https://scenewords.dictationtrainer.com/).
 
 - Illustrations (768 px WebP and 256 px thumbnails)
 - Words, part of speech, US IPA, English definitions, topics
-- Definitions in Chinese, Korean, Japanese and Vietnamese
+- Definitions in Chinese, Korean, Japanese, Vietnamese and Spanish
 - The example sentence for each picture
 - US pronunciation of every word
 - The scene description each picture was drawn from
@@ -70,7 +70,7 @@ All 600 are in [the picture browser](https://scenewords.dictationtrainer.com/).
 ```
 data/words.json          600 entries, every field
 data/words.csv           the same, one row per word
-data/topics.json         11 topics, named in five languages
+data/topics.json         11 topics, named in six languages
 media/img/               768 px WebP, one per word
 media/thumb/             256 px WebP
 media/audio/word-us/     MP3, one per word

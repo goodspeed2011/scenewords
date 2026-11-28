@@ -1,4 +1,4 @@
-[English](README.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · **Tiếng Việt**
+[English](README.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · **Tiếng Việt** · [Español](README.es.md)
 
 <p>
 <a href="https://scenewords.dictationtrainer.com/?lang=vi#dive_verb_01"><img src="media/thumb/dive_verb_01.webp" width="128" alt=""></a>
@@ -21,7 +21,7 @@
 
 Danh sách từ: TOEIC® Service List 1.2. Do Dictation Trainer thực hiện.
 
-**600** từ · **600** tranh minh họa · **600** câu ví dụ · phát âm giọng Mỹ cho từng từ · nghĩa bằng 中文 · 한국어 · 日本語 · Tiếng Việt · CC BY-SA 4.0
+**600** từ · **600** tranh minh họa · **600** câu ví dụ · phát âm giọng Mỹ cho từng từ · nghĩa bằng 中文 · 한국어 · 日本語 · Tiếng Việt · Español · CC BY-SA 4.0
 
 [Xem tranh](https://scenewords.dictationtrainer.com/?lang=vi) · [Tải xuống](https://github.com/goodspeed2011/scenewords/archive/refs/heads/main.zip) · [Hugging Face](https://huggingface.co/datasets/goodspeed2011/scenewords) · [Bộ thẻ Anki](https://github.com/goodspeed2011/scenewords/releases/latest) → **[Luyện nghe chép chính tả trên dictationtrainer.com](https://dictationtrainer.com/series/picture-words-600?utm_source=scenewords&utm_medium=readme&utm_campaign=open-source)**
 
@@ -45,7 +45,7 @@ Toàn bộ 600 từ đều có trong [trang xem tranh](https://scenewords.dictat
 
 - Tranh minh họa (WebP 768 px và ảnh thu nhỏ 256 px)
 - Từ, từ loại, phiên âm IPA giọng Mỹ, nghĩa bằng tiếng Anh, chủ đề
-- Nghĩa bằng tiếng Trung, tiếng Hàn, tiếng Nhật và tiếng Việt
+- Nghĩa bằng tiếng Trung, tiếng Hàn, tiếng Nhật, tiếng Việt và tiếng Tây Ban Nha
 - Câu ví dụ đi kèm từng bức tranh
 - Phát âm giọng Mỹ của từng từ
 - Đoạn mô tả cảnh dùng để vẽ từng bức tranh
@@ -70,7 +70,7 @@ Toàn bộ 600 từ đều có trong [trang xem tranh](https://scenewords.dictat
 ```
 data/words.json          600 mục từ, đủ mọi trường
 data/words.csv           dữ liệu như trên, mỗi từ một dòng
-data/topics.json         11 chủ đề, có tên bằng năm thứ tiếng
+data/topics.json         11 chủ đề, có tên bằng sáu thứ tiếng
 media/img/               WebP 768 px, mỗi từ một tệp
 media/thumb/             WebP 256 px
 media/audio/word-us/     MP3, mỗi từ một tệp
