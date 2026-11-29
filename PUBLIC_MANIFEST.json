@@ -1,6 +1,6 @@
 {
  "name": "scenewords",
- "version": "1.1.0",
+ "version": "1.1.1",
  "files": [
   {
    "path": ".gitignore",
@@ -84,8 +84,8 @@
   },
   {
    "path": "index.html",
-   "bytes": 6178,
-   "sha256": "d0162260a466af5257dab305bc422b4c514403ddbb8f48b6c4838fe9011a911a"
+   "bytes": 7290,
+   "sha256": "408329e614f058d0b7b5d53f4a6d5b4b63feeb1065fd51fb07fd7b724f383e09"
   },
   {
    "path": "media/audio/word-us/aboard_adv_01.mp3",
@@ -9126,6 +9126,11 @@
    "path": "viewer/icon.svg",
    "bytes": 306,
    "sha256": "2dbb76a85346c3fceb80f4684a507588ce6cacc20fdcf4ea21cedafd43bf6bf1"
+  },
+  {
+   "path": "viewer/og-image.png",
+   "bytes": 783829,
+   "sha256": "09b90767b2a5dea24fc44a532eb77888613d424957a3094686fb88ac00513db0"
   },
   {
    "path": "viewer/style.css",
