@@ -17,6 +17,24 @@ const topicIds = new Set(topics.map((t) => t.id));
 const errors = [];
 const seen = new Set();
 
+// How often target sits in text as whole words (a word, or a word before 's). The viewer bolds it
+// only where this finds it exactly once; includes() alone would also accept the "pan" of "pancake".
+const WORD = /[A-Za-zÀ-ÿ]+(?:[-'’][A-Za-zÀ-ÿ]+)*/g;
+function wholeWordCount(text, target) {
+  const starts = new Set(), ends = new Set();
+  for (const m of text.matchAll(WORD)) {
+    const end = m.index + m[0].length;
+    starts.add(m.index);
+    ends.add(end);
+    if (/['’]s$/.test(m[0])) ends.add(end - 2);
+  }
+  let n = 0;
+  for (let i = text.indexOf(target); i >= 0; i = text.indexOf(target, i + 1)) {
+    if (starts.has(i) && ends.has(i + target.length)) n++;
+  }
+  return n;
+}
+
 for (const w of words) {
   const at = w.id ?? '(no id)';
   if (!/^[a-z0-9_]+$/.test(w.id ?? '')) errors.push(`${at}: id must be lowercase letters, digits and underscores`);
@@ -27,8 +45,8 @@ for (const w of words) {
   if (!/^\/.+\/$/.test(w.ipa?.us ?? '')) errors.push(`${at}: ipa.us is missing or not written /…/`);
   for (const l of LANGS) if (!w.definition?.[l]) errors.push(`${at}: definition.${l} is missing`);
   if (!w.sentence?.text) errors.push(`${at}: no sentence`);
-  else if (!w.sentence.target || !w.sentence.text.includes(w.sentence.target)) {
-    errors.push(`${at}: sentence.target is not in the sentence`);
+  else if (!w.sentence.target || wholeWordCount(w.sentence.text, w.sentence.target) !== 1) {
+    errors.push(`${at}: sentence.target is not in the sentence exactly once as a whole word`);
   }
   if (!w.scene) errors.push(`${at}: no scene`);
   if (!topicIds.has(w.topic)) errors.push(`${at}: unknown topic "${w.topic}"`);

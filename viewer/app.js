@@ -443,8 +443,26 @@
     if (!visible.length) empty.textContent = T[lang].empty($('q').value.trim());
   }
 
+  // Where the target sits as whole words (a word, or a word before 's), if it is there exactly once;
+  // else -1. indexOf() alone would bold the "pan" of "pancake". scripts/validate.mjs checks the same.
+  const WORD = /[A-Za-zÀ-ÿ]+(?:[-'’][A-Za-zÀ-ÿ]+)*/g;
+  function targetAt(text, target) {
+    const starts = new Set(), ends = new Set();
+    for (const m of text.matchAll(WORD)) {
+      const end = m.index + m[0].length;
+      starts.add(m.index);
+      ends.add(end);
+      if (/['’]s$/.test(m[0])) ends.add(end - 2);
+    }
+    const at = [];
+    for (let i = text.indexOf(target); i >= 0; i = text.indexOf(target, i + 1)) {
+      if (starts.has(i) && ends.has(i + target.length)) at.push(i);
+    }
+    return at.length === 1 ? at[0] : -1;
+  }
+
   function sentenceNodes(text, target) {
-    const i = target ? text.indexOf(target) : -1;
+    const i = target ? targetAt(text, target) : -1;
     if (i < 0) return [document.createTextNode(text)];
     return [document.createTextNode(text.slice(0, i)), el('strong', null, target),
       document.createTextNode(text.slice(i + target.length))];

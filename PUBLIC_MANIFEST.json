@@ -1,6 +1,6 @@
 {
  "name": "scenewords",
- "version": "1.1.1",
+ "version": "1.1.2",
  "files": [
   {
    "path": ".gitignore",
@@ -9089,13 +9089,13 @@
   },
   {
    "path": "scripts/validate.mjs",
-   "bytes": 3678,
-   "sha256": "af68ef89e8333898ebc26a9fdfc1c322d6d4359b59088fc27b98c7d4d6eec262"
+   "bytes": 4412,
+   "sha256": "dac9189ce4a2a929572e0710037949fc428156156bceaf5a9f8442ad76d7e90b"
   },
   {
    "path": "viewer/app.js",
-   "bytes": 31839,
-   "sha256": "5345f458e200223363dfe0cb5c6c706eca77e0f6ba2620a05067c415fbaf430e"
+   "bytes": 32601,
+   "sha256": "a4cf4e371c7b0112fe7760ab3afd6d2a9f7f5c2abacc42343360a721d8a1b91b"
   },
   {
    "path": "viewer/data.js",
